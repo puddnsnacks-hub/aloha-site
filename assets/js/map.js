@@ -3,17 +3,19 @@
 window.WSP = window.WSP || {};
 WSP.map = (function () {
   const CATS = {
-    'tiki':    { label: 'Tiki',         glyph: 'T' },
-    'xmas':    { label: 'Christmas',    glyph: '✶' },
-    'luau':    { label: 'Luaus', glyph: 'L' },
-    'music':   { label: 'Music',        glyph: '♫' },
-    'food':    { label: 'Food',         glyph: 'F' },
-    'nature':  { label: 'Nature',       glyph: 'N' },
-    'stay':    { label: 'Stays',        glyph: 'S' },
-    'airport': { label: 'Airports',     glyph: '✈' },
+    'see':      { label: 'Sights',        glyph: 'S' },
+    'outdoors': { label: 'Beaches and hikes', glyph: 'H' },
+    'boat':     { label: 'Boats',         glyph: 'B' },
+    'food':     { label: 'Food',          glyph: 'F' },
+    'drink':    { label: 'Tiki and bars', glyph: 'T' },
+    'music':    { label: 'Music',         glyph: '♫' },
+    'luau':     { label: 'Luaus',         glyph: 'L' },
+    'xmas':     { label: 'Christmas',     glyph: '✶' },
+    'stay':     { label: 'Stays',         glyph: 'Z' },
+    'getting':  { label: 'Getting there', glyph: '✈' },
   };
-  /* four islands: the map opens on all of them, the chips fly to one */
-  const CITY_VIEWS = { all: [20.6, -157.4, 7], oahu: [21.40, -157.95, 10], maui: [20.80, -156.33, 10], 'big-island': [19.60, -155.50, 9], kauai: [22.06, -159.50, 10] };
+  /* two islands: the map opens on both, the chips fly to one */
+  const CITY_VIEWS = { all: [21.6, -158.7, 8], oahu: [21.40, -157.95, 10], kauai: [22.06, -159.50, 10] };
   let map, miniMap, layerByCat = {}, markersById = {}, active = new Set(Object.keys(CATS)), youMarker;
 
   function cssVar(n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); }
@@ -41,7 +43,7 @@ WSP.map = (function () {
     Object.keys(CATS).forEach(c => { layerByCat[c] = L.layerGroup().addTo(map); });
     locations.forEach(loc => {
       if (typeof loc.lat !== 'number' || typeof loc.lng !== 'number') return;
-      const cat = CATS[loc.category] ? loc.category : 'nature';
+      const cat = CATS[loc.category] ? loc.category : 'see';
       const m = L.marker([loc.lat, loc.lng], { icon: pinIcon(cat), title: loc.name, keyboard: false });
       m.bindPopup(`<b>${esc(loc.name)}</b><br>${esc(loc.blurb ? loc.blurb.slice(0, 110) + (loc.blurb.length > 110 ? '…' : '') : '')}<br>${cat === 'airport' ? '' : `<a href="#" data-open="${esc(loc.id)}">Details</a> · `}<a href="${esc(loc.gmaps_url || gmapsFallback(loc))}" target="_blank" rel="noopener">Maps</a>`);
       m.on('popupopen', (e) => { const a = e.popup.getElement().querySelector('[data-open]'); if (a) a.addEventListener('click', (ev) => { ev.preventDefault(); WSP.sheet.openLocation(loc); }); });
@@ -55,7 +57,7 @@ WSP.map = (function () {
 
   function renderFilters(locations) {
     const wrap = document.getElementById('map-filters'); if (!wrap) return;
-    const counts = {}; locations.forEach(l => { const c = CATS[l.category] ? l.category : 'nature'; counts[c] = (counts[c] || 0) + 1; });
+    const counts = {}; locations.forEach(l => { const c = CATS[l.category] ? l.category : 'see'; counts[c] = (counts[c] || 0) + 1; });
     wrap.innerHTML = `<button class="chip" data-cat="*" aria-pressed="true">All</button>` + Object.keys(CATS).filter(c => counts[c]).map(c =>
       `<button class="chip" data-cat="${c}" aria-pressed="true"><span class="dot" style="--c:var(--wsp-cat-${c})"></span>${CATS[c].label} <span class="muted num">${counts[c]}</span></button>`).join('');
     wrap.addEventListener('click', (e) => {

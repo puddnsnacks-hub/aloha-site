@@ -1,0 +1,3166 @@
+{
+ "days_intro": "Three nights in Honolulu, then a week on Kauaʻi. The days below are a shape, not a booking. Hours and open days changed after the storms, so make the calls first.",
+ "days": [
+  {
+   "date": "2026-12-19",
+   "label": "Sat 19",
+   "where": "Honolulu",
+   "title": "Land, then the first Mai Tai.",
+   "lines": [
+    {
+     "t": "Hanauma Bay is closed Mondays and Tuesdays, so today or tomorrow is the only window. Reservations open two days ahead at 7 AM Hawaii time.",
+     "places": [
+      "hanauma-bay-nature-preserve"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Johnny Stahley plays Hula's from 6 to 9.",
+     "places": [
+      "hulas-johnny-stahley-dec19"
+     ],
+     "time": "6 PM",
+     "key": false
+    },
+    {
+     "t": "The Mai Tai Bar at the Royal Hawaiian has music nightly from 6 to 10.",
+     "places": [
+      "royal-hawaiian-mai-tai-bar"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Skull & Crown is the realistic tiki night, and it takes Resy reservations.",
+     "places": [
+      "skull-and-crown-trading-co"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Honolulu City Lights is up at Honolulu Hale, and it's free.",
+     "places": [
+      "honolulu-city-lights"
+     ],
+     "time": "",
+     "key": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "label": "Sun 20",
+   "where": "Honolulu",
+   "title": "Reef or crater, then Henry Kapono.",
+   "lines": [
+    {
+     "t": "Hanauma Bay if Saturday didn't happen, or Diamond Head with a nonresident reservation.",
+     "places": [
+      "hanauma-bay-nature-preserve",
+      "diamond-head-state-monument"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "The North Shore is for watching this week, not swimming.",
+     "places": [],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Henry Kapono at Duke's, 4 to 6.",
+     "places": [
+      "dukes-on-sunday-henry-kapono"
+     ],
+     "time": "4 PM",
+     "key": false
+    },
+    {
+     "t": "Lewers Lounge jazz, Sunday 8 to 10:30.",
+     "places": [
+      "lewers-lounge"
+     ],
+     "time": "8 PM",
+     "key": false
+    }
+   ],
+   "closed": [
+    "Iolani Palace",
+    "Ono Seafood"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "label": "Mon 21",
+   "where": "Honolulu",
+   "title": "Pearl Harbor and the luau.",
+   "lines": [
+    {
+     "t": "Pearl Harbor and the USS Arizona Memorial. Walk-ups are gone, so get a Recreation.gov ticket. The 24-hour release for today opens Sunday at 3 PM Hawaii time.",
+     "places": [
+      "uss-arizona-memorial"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "The Aha'aina Holiday Luau at the Royal Hawaiian, about $288 standard or $333 premium per adult.",
+     "places": [
+      "ahaaina-royal-hawaiian-luau"
+     ],
+     "time": "Evening",
+     "key": true
+    },
+    {
+     "t": "Senia is open Monday if a quiet dinner beats a luau.",
+     "places": [
+      "senia"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Last time to cancel the Hāʻena shuttle for a refund minus 10% is about 10:20 AM.",
+     "places": [
+      "haena-shuttle"
+     ],
+     "time": "",
+     "key": false
+    }
+   ],
+   "closed": [
+    "Hanauma Bay",
+    "Iolani Palace",
+    "Honolulu Museum of Art",
+    "Ono Seafood",
+    "Skull & Crown",
+    "La Mer",
+    "Bar Leather Apron"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "label": "Tue 22",
+   "where": "Honolulu to Kauaʻi",
+   "title": "Poke for the road, then north.",
+   "lines": [
+    {
+     "t": "Ono Seafood in the morning. It's probably open Tuesday through Saturday, 9 to 4, so call first.",
+     "places": [
+      "ono-seafood"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Southwest to Līhuʻe. Times and bag fees weren't found, so check the confirmation.",
+     "places": [
+      "southwest-hnl-lih"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Pick up the car and fill the tank in Līhuʻe. Fuel on the north shore was limited in October.",
+     "places": [
+      "lihue-airport"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "The Waipā Farmers Market runs Tuesdays from 2 PM to dusk, next to the shuttle lot.",
+     "places": [
+      "waipa-farmers-market"
+     ],
+     "time": "2 PM",
+     "key": false
+    },
+    {
+     "t": "Sleep in Princeville or Hanalei, and turn in early.",
+     "places": [],
+     "time": "",
+     "key": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "label": "Wed 23",
+   "where": "Kauaʻi, north shore",
+   "title": "Hāʻena, all day.",
+   "lines": [
+    {
+     "t": "Park at Waipā by about 9:45 with photo ID and the ticket PDF saved offline. The Lumahai lane closure can add time.",
+     "places": [
+      "waipa-park-and-ride"
+     ],
+     "time": "9:45 AM",
+     "key": false
+    },
+    {
+     "t": "The shuttle leaves at 10:20 and takes about 30 minutes.",
+     "places": [
+      "haena-shuttle"
+     ],
+     "time": "10:20 AM",
+     "key": true
+    },
+    {
+     "t": "Two miles to Hanakāpīʻai Beach, and start back by about 2 PM. Stay out of the water.",
+     "places": [
+      "kalalau-trail-to-hanakapiai"
+     ],
+     "time": "11:10 AM",
+     "key": false
+    },
+    {
+     "t": "Kēʻē Beach is a walk and a picnic this week, not a swim.",
+     "places": [
+      "kee-beach"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "The last pickup at the park is 5:40 PM, before sunset.",
+     "places": [
+      "haena-shuttle"
+     ],
+     "time": "5:40 PM",
+     "key": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "label": "Thu 24",
+   "where": "Kauaʻi, north shore",
+   "title": "Lighthouse, then Christmas Eve.",
+   "lines": [
+    {
+     "t": "Kīlauea Point is open Wednesday through Saturday, 10 to 4, with a Recreation.gov reservation. Today is the best day for it.",
+     "places": [
+      "kilauea-point-nwr"
+     ],
+     "time": "10 AM",
+     "key": false
+    },
+    {
+     "t": "Christmas Eve dinner at 1 Kitchen, 5 to 9, $185 per adult plus tax and service.",
+     "places": [
+      "one-kitchen-christmas-eve"
+     ],
+     "time": "5 PM",
+     "key": true
+    },
+    {
+     "t": "Merriman's posted a $120 prix fixe for Dec 24 and 25 in November. The December check found no dates, so call.",
+     "places": [
+      "merrimans-holiday-prix-fixe"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Shop for tomorrow. Many stores close or cut hours on the 25th.",
+     "places": [],
+     "time": "",
+     "key": false
+    }
+   ],
+   "closed": [
+    "Limahuli Garden"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "label": "Fri 25",
+   "where": "Kauaʻi",
+   "title": "Christmas, easy.",
+   "lines": [
+    {
+     "t": "1 Kitchen serves a Christmas Day meal from 12:30 to 8. The price isn't posted.",
+     "places": [
+      "one-kitchen-christmas-day"
+     ],
+     "time": "12:30 PM",
+     "key": false
+    },
+    {
+     "t": "A long breakfast, a beach walk, and the drive to the east side if this is moving day.",
+     "places": [],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "The 24-hour free-cancel window for a Dec 26 boat lands today, so check the surf forecast.",
+     "places": [],
+     "time": "",
+     "key": false
+    }
+   ],
+   "closed": [
+    "Kīlauea Point",
+    "Limahuli Garden"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "label": "Sat 26",
+   "where": "Kauaʻi, west side",
+   "title": "Nā Pali by boat.",
+   "lines": [
+    {
+     "t": "The main boat day, in the morning. Catamaran check-ins run about 7:15 to 8:15 at Port Allen, and the Capt Andy's raft meets at Kikiaola in Kekaha around 9:30.",
+     "places": [
+      "capt-andys-star-snorkel-bbq-sail",
+      "capt-andys-raft-day-expedition",
+      "holo-holo-na-pali-snorkel-excursion"
+     ],
+     "time": "Morning",
+     "key": true
+    },
+    {
+     "t": "Call the operator the evening before.",
+     "places": [],
+     "time": "",
+     "key": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "label": "Sun 27",
+   "where": "Kauaʻi",
+   "title": "The spare day.",
+   "lines": [
+    {
+     "t": "The rain date if Saturday's boat cancels.",
+     "places": [],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Otherwise Waimea Canyon and Kōkeʻe, which reopened Nov 7 with some trails still closed.",
+     "places": [
+      "waimea-canyon-lookout",
+      "kokee-state-park"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Kilohana is the other easy outing.",
+     "places": [
+      "kilohana-plantation"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Release the Dec 28 backup boat today if Saturday went well.",
+     "places": [],
+     "time": "",
+     "key": false
+    }
+   ],
+   "closed": [
+    "Allerton Garden",
+    "McBryde Garden"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "label": "Mon 28",
+   "where": "Kauaʻi",
+   "title": "The backup boat, then Smith's.",
+   "lines": [
+    {
+     "t": "The backup boat in the morning, if Saturday and Sunday both cancel.",
+     "places": [],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Smith's luau runs Monday, Wednesday and Friday. It's the research's top pick.",
+     "places": [
+      "smiths-luau"
+     ],
+     "time": "Evening",
+     "key": true
+    },
+    {
+     "t": "Sleep near Līhuʻe tonight.",
+     "places": [],
+     "time": "",
+     "key": false
+    }
+   ],
+   "closed": [
+    "Allerton Garden",
+    "McBryde Garden"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "label": "Tue 29",
+   "where": "Kauaʻi to Houston",
+   "title": "Home.",
+   "lines": [
+    {
+     "t": "The Southwest schedule home wasn't found, so check the confirmation.",
+     "places": [
+      "lihue-airport"
+     ],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Be at the airport two hours ahead with a full tank.",
+     "places": [],
+     "time": "",
+     "key": false
+    },
+    {
+     "t": "Pre-dawn lane closures between Līhuʻe and Princeville have run on Tuesday nights, 1 to 6:30 AM.",
+     "places": [],
+     "time": "",
+     "key": false
+    }
+   ]
+  }
+ ],
+ "first_sources": [
+  "https://1hotels.com/hanalei-bay/do/events/christmas-day-at-1-kitchen",
+  "https://1hotels.com/hanalei-bay/do/events/christmas-eve-dinner-at-1-kitchen",
+  "https://adventureinhawaii.com/kauai/blue-ocean-adventures",
+  "https://beatofhawaii.com/na-pali-tours-upended-as-two-kauai-harbors-stay-closed/",
+  "https://cocowire.com",
+  "https://dlnr.hawaii.gov/dsp/home/haena-napali-access",
+  "https://dlnr.hawaii.gov/dsp/important-park-notices",
+  "https://dlnr.hawaii.gov/dsp/parks/Kauai/haena-state-park/",
+  "https://dlnr.hawaii.gov/dsp/parks/kauai/haena-state-park",
+  "https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/",
+  "https://forecast.weather.gov/product.php?site=HFO&issuedby=HFO&product=AFD",
+  "https://forecast.weather.gov/product.php?site=HFO&issuedby=HFO&product=CWF",
+  "https://forecast.weather.gov/product.php?site=HFO&issuedby=HFO&product=SRF",
+  "https://gasprices.aaa.com/?state=HI",
+  "https://gohaena.com",
+  "https://gohaena.com/?p=2689",
+  "https://gohaena.com/?p=58",
+  "https://gohaena.com/info-faqs/",
+  "https://gohaena.com/shuttle-schedule-stops/",
+  "https://gostateparks.hawaii.gov/diamondhead/about",
+  "https://gostateparks.hawaii.gov/diamondhead/faq",
+  "https://hawaii.com/kauai/luau",
+  "https://hidot.hawaii.gov/highways/roadwork/",
+  "https://hidot.hawaii.gov/highways/roadwork/kauai/",
+  "https://holoholocharters.com/faq/",
+  "https://holoholocharters.com/tour/napali-coast-snorkel-excursion/",
+  "https://kauaiseatours.com/faqs/",
+  "https://luaukahikina.com",
+  "https://ntbg.org/gardens/allerton/",
+  "https://ntbg.org/gardens/limahuli",
+  "https://ntbg.org/gardens/mcbryde/",
+  "https://safebeachday.com/county/kauai",
+  "https://skullandcrowntrading.com",
+  "https://surfjack.com/offers",
+  "https://weather.gov/hfo",
+  "https://www.fws.gov/refuge/kilauea-point/visit-us",
+  "https://www.halekulani.com/dining/la-mer/",
+  "https://www.hawaiiactivities.com/en/hawaii/oahu/a/209232",
+  "https://www.hawaiinewsnow.com/2026/10/02/poipu-resort-recovery-major-resort-vacation-rentals-face-extensive-damage-hurricane-lowell/",
+  "https://www.honolulu.gov/dpr/hanauma-bay-nature-preserve/",
+  "https://www.kilohanakauai.com/luau",
+  "https://www.kualoa.com/faq",
+  "https://www.napali.com/",
+  "https://www.nps.gov/perl/uss-arizona-memorial-programs.htm",
+  "https://www.openkauai.org",
+  "https://www.opentable.com/blog/alan-wongs-honolulu/",
+  "https://www.opentable.com/la-mer-at-halekulani-reservations-honolulu",
+  "https://www.opentable.com/r/senia-honolulu",
+  "https://www.recreation.gov/ticket/facility/300018",
+  "https://www.royal-hawaiian.com/dining-overview/ahaaina-luau/",
+  "https://www.smithskauai.com/luau",
+  "https://www.stormsurf.com/page2/forecast/shortcast/hawaii.html",
+  "https://www.thegardenisland.com/2026/12/06/hawaii-news/road-closures-for-the-week-of-december-5-11/",
+  "https://www.travelpulse.com/news/impacting-travel/hawaii-travel-update-latest-on-kauai-reopening-plans",
+  "https://www.weather.gov/hfo/"
+ ],
+ "napali_sources": [
+  "https://adventureinhawaii.com/kauai/blue-ocean-adventures",
+  "https://hawaii-guide.com/kauai/kauai-driving-times",
+  "https://hawaii.com/kauai/things-to-do/boat-tours",
+  "https://hidot.hawaii.gov/highways/roadwork/kauai/",
+  "https://holoholocharters.com/faq/",
+  "https://holoholocharters.com/tour/napali-coast-snorkel-excursion/",
+  "https://howtoliveinhawaii.com/napali-kauai-zodiac-raft-charter-port-allen-launch/",
+  "https://kauaiseatours.com/faqs/",
+  "https://makanacharters.com/about/faq/",
+  "https://thehawaiivacationguide.com/best-hawaii-helicopter-tours/",
+  "https://thehawaiivacationguide.com/best-napali-coast-boat-tours/",
+  "https://www.hawaii-guide.com/kauai/activities/boat-sailing-tours",
+  "https://www.hawaiiactivities.com/travelguide/how-to-avoid-na-pali-tour-cancellations-weather-booking-tips",
+  "https://www.napali.com/",
+  "https://www.napali.com/raft/day/"
+ ],
+ "first": [
+  {
+   "date": "",
+   "by": "Now",
+   "what": "Book the Royal Hawaiian luau for Dec 21. Christmas dates sell out, and a cancellation inside 72 hours is charged in full."
+  },
+  {
+   "date": "",
+   "by": "Now",
+   "what": "Get a USS Arizona ticket on Recreation.gov, or try the 24-hour release at 3 PM Hawaii time the day before."
+  },
+  {
+   "date": "",
+   "by": "Now",
+   "what": "Book the Diamond Head nonresident entry and parking."
+  },
+  {
+   "date": "",
+   "by": "Now",
+   "what": "Reserve Skull & Crown on Resy for Sat Dec 19."
+  },
+  {
+   "date": "",
+   "by": "Now",
+   "what": "Reserve Kīlauea Point on Recreation.gov for Thu Dec 24."
+  },
+  {
+   "date": "",
+   "by": "Now",
+   "what": "Reserve Christmas Eve at 1 Kitchen, and ask about the 25th."
+  },
+  {
+   "date": "",
+   "by": "Now",
+   "what": "Book a refundable Nā Pali boat for the morning of Dec 26 and hold a second for Dec 28."
+  },
+  {
+   "date": "",
+   "by": "Soon",
+   "what": "Book Smith's luau for Mon Dec 28. Peak shows sell out one to two weeks ahead."
+  },
+  {
+   "date": "2026-12-12",
+   "by": "Dec 12",
+   "what": "Open the gohaena confirmation, check the names match your IDs, and save the PDF to both phones."
+  },
+  {
+   "date": "2026-12-17",
+   "by": "Thu Dec 17, 11 AM Houston",
+   "what": "Reserve Hanauma Bay for Sat Dec 19. Booking opens two days ahead at 7 AM Hawaii time."
+  },
+  {
+   "date": "2026-12-18",
+   "by": "Fri Dec 18, 11 AM Houston",
+   "what": "Reserve Hanauma Bay for Sun Dec 20 instead, if that day suits better."
+  },
+  {
+   "date": "2026-12-21",
+   "by": "Mon Dec 21, 10:20 AM Hawaii",
+   "what": "Last time to cancel the Hāʻena shuttle for a refund minus 10%."
+  },
+  {
+   "date": "2026-12-23",
+   "by": "Morning of Dec 23",
+   "what": "Check gohaena.com, the state park notices, the highway lane closures and the surf before leaving."
+  }
+ ],
+ "calls": [
+  {
+   "who": "gohaena, the Hāʻena shuttle",
+   "contact": "808-635-8370",
+   "ask": "The holiday schedule for Dec 23 to 25, how early to check in at Waipā, and why service resumed Nov 18. Email info@gohaena.com too."
+  },
+  {
+   "who": "Waipā Foundation",
+   "contact": "808-826-9969",
+   "ask": "Restrooms, water and lot hours at the Park and Ride."
+  },
+  {
+   "who": "State Division of Boating",
+   "contact": "808-335-8400",
+   "ask": "Kikiaola and Port Allen harbor status."
+  },
+  {
+   "who": "The Nā Pali boat",
+   "contact": "",
+   "ask": "Whether it runs Dec 24 and 25, the winter refund policy, what happens on a route change, and the current price."
+  },
+  {
+   "who": "Merriman's",
+   "contact": "808-742-8385",
+   "ask": "Which nights the $120 prix fixe runs."
+  },
+  {
+   "who": "Ono Seafood",
+   "contact": "808-732-4806",
+   "ask": "Tuesday hours before the Dec 22 flight."
+  },
+  {
+   "who": "Royal Hawaiian luau",
+   "contact": "808-921-4600",
+   "ask": "Seats for Dec 21."
+  },
+  {
+   "who": "Limahuli Garden",
+   "contact": "808-826-1053",
+   "ask": "A backup for Dec 23 if the shuttle stops."
+  }
+ ],
+ "heads": [
+  {
+   "label": "Surf",
+   "text": "A High Surf Warning ran Dec 7 to 9 with 30 to 40 foot faces on north shores, and a bigger northwest swell is forecast around Dec 16. No forecast reaches the trip yet."
+  },
+  {
+   "label": "No swimming at Kēʻē or Hāʻena",
+   "text": "The county's Dec 2 advisory says no water activity at either beach, and on Dec 9 it covered every north-facing Kauaʻi shore."
+  },
+  {
+   "label": "Lumahai",
+   "text": "A single-lane closure near mile marker 5.5 on Kuhio Highway runs around the clock with no firm end date. Expect a wait on the way to Waipā."
+  },
+  {
+   "label": "After the storms",
+   "text": "Tropical Storm Lala in August and Hurricane Lowell in September closed much of Kauaʻi. Older guidebook facts may be stale, and many places post no status at all."
+  },
+  {
+   "label": "Boats",
+   "text": "Port Allen's launch ramp is back. Kikiaola, where the rafts leave, is in a limited reopening. No operator has confirmed Dec 24 or 25."
+  },
+  {
+   "label": "Monday in Honolulu",
+   "text": "Hanauma Bay, Iolani Palace, the art museum, Ono Seafood, Skull & Crown and La Mer are all closed Dec 21."
+  },
+  {
+   "label": "Gas",
+   "text": "The Kīlauea station closed in October for about three months. Fill up in Līhuʻe or Kapaʻa before heading north."
+  }
+ ],
+ "haena": {
+  "intro": "The shuttle is booked for 10:20 from Waipā. It's $45 per adult with park entry, parking at Waipā is free, and the park is open 7 AM to 6:45 PM, holidays included. Running on the 23rd is likely, not confirmed.",
+  "plan": [
+   {
+    "time": "Tue night",
+    "what": "Check and pack.",
+    "detail": "gohaena.com, the state park notices, the surf and the county road alerts. Save the ticket offline."
+   },
+   {
+    "time": "6:30 AM",
+    "what": "Check again.",
+    "detail": "If anything says closed or suspended, switch to the backup. A suspended shuttle is refunded in full."
+   },
+   {
+    "time": "8:30 AM",
+    "what": "Buy lunch in Hanalei.",
+    "detail": "There's no food in the park."
+   },
+   {
+    "time": "9:15 AM",
+    "what": "Leave for Waipā.",
+    "detail": "Princeville or Hanalei is 15 to 25 minutes, across the one-lane Hanalei Bridge."
+   },
+   {
+    "time": "9:45 AM",
+    "what": "Check in.",
+    "detail": "Photo ID for both of you, and the names have to match the passes. Late riders go on standby.",
+    "places": [
+     "waipa-park-and-ride"
+    ]
+   },
+   {
+    "time": "10:20 AM",
+    "what": "The shuttle leaves.",
+    "detail": "About 30 minutes with stops.",
+    "places": [
+     "haena-shuttle"
+    ],
+    "key": true
+   },
+   {
+    "time": "11:10 AM",
+    "what": "Start the trail.",
+    "detail": "Two miles each way to Hanakāpīʻai Beach.",
+    "places": [
+     "kalalau-trail-to-hanakapiai"
+    ]
+   },
+   {
+    "time": "1:10 PM",
+    "what": "The two-hour rule.",
+    "detail": "If you're not at the beach by now, turn around."
+   },
+   {
+    "time": "2:00 PM",
+    "what": "Start back.",
+    "detail": "No later. The waterfall isn't realistic today, and nobody goes in the water at Hanakāpīʻai.",
+    "places": [
+     "hanakapiai-beach"
+    ],
+    "key": true
+   },
+   {
+    "time": "4:15 PM",
+    "what": "Kēʻē Beach.",
+    "detail": "A walk on dry sand and a rinse.",
+    "places": [
+     "kee-beach"
+    ]
+   },
+   {
+    "time": "4:30 PM",
+    "what": "Get in line.",
+    "detail": "Shuttles back run about every 20 minutes, first come, first served."
+   },
+   {
+    "time": "5:40 PM",
+    "what": "The last pickup.",
+    "detail": "Winter hours. Sunset is about 6, so it won't be from the park.",
+    "key": true
+   },
+   {
+    "time": "6:30 PM",
+    "what": "Dinner in Hanalei.",
+    "detail": ""
+   }
+  ],
+  "bring": [
+   "Photo ID for each of you",
+   "The ticket PDF, saved offline on both phones",
+   "Two liters of water each",
+   "Lunch and snacks",
+   "A rain jacket",
+   "Shoes with real tread, not flip-flops",
+   "A headlamp",
+   "A small first aid kit with waterproof bandages",
+   "Reef-safe mineral sunscreen",
+   "A dry bag for phones",
+   "A cover-up for near the heiau"
+  ],
+  "rules": [
+   {
+    "label": "Stay out of the water at Hanakāpīʻai",
+    "text": "Drownings there are regular, and there are no lifeguards."
+   },
+   {
+    "label": "Streams",
+    "text": "Don't cross if the water is brown, loud, rising or above the knee. Wait on high ground."
+   },
+   {
+    "label": "No cell service",
+    "text": "None on the trail and very little at the park."
+   },
+   {
+    "label": "Nothing stays behind",
+    "text": "There's no storage at the park, and nothing can be left on the shuttle."
+   },
+   {
+    "label": "Past the beach",
+    "text": "Hiking beyond Hanakāpīʻai needs a camping permit and was last published as closed."
+   },
+   {
+    "label": "The heiau",
+    "text": "Don't walk on the stones, move rocks or leave offerings."
+   },
+   {
+    "label": "Freshwater",
+    "text": "No swimming or wading in streams or the falls pool. Leptospirosis lives there."
+   },
+   {
+    "label": "No drones, speakers, alcohol or smoking",
+    "text": "State park rules."
+   },
+   {
+    "label": "Monk seals",
+    "text": "Give them at least 50 feet."
+   }
+  ],
+  "sources": [
+   "https://dlnr.hawaii.gov/?p=39153",
+   "https://dlnr.hawaii.gov/dsp/hiking/kauai/kalalau-trail/",
+   "https://dlnr.hawaii.gov/dsp/hiking/kauai/kalalau-trail/kalalau-trail-safety-concerns/",
+   "https://dlnr.hawaii.gov/dsp/home/haena-napali-access",
+   "https://dlnr.hawaii.gov/dsp/important-park-notices",
+   "https://dlnr.hawaii.gov/dsp/parks/kauai/haena-state-park",
+   "https://gohaena.com",
+   "https://gohaena.com/?p=2689",
+   "https://gohaena.com/info-faqs/",
+   "https://gohaena.com/shuttle-schedule-stops/",
+   "https://hidot.hawaii.gov/highways/24-7-single-lane-closure-on-kuhio-highway-route-560-near-lumaha%ca%bbi/",
+   "https://hidot.hawaii.gov/highways/roadwork/kauai/",
+   "https://ntbg.org/gardens/limahuli",
+   "https://waipafoundation.org/farmers-market/",
+   "https://waipafoundation.org/maps/",
+   "https://www.hawaiinewsnow.com/2026/10/14/haena-state-park-reopen-oct-15-after-hurricane-lowell-closure/",
+   "https://www.kauai.gov/County-Press-Releases",
+   "https://www.sunrise-sunset.org/us/lihue-hi/2026/12",
+   "https://www.thegardenisland.com/2026/12/06/hawaii-news/road-closures-for-the-week-of-december-5-11/",
+   "https://www.weather.gov/hfo/"
+  ]
+ },
+ "napali": {
+  "intro": "Book a refundable morning trip for Sat Dec 26 and hold a second for Mon Dec 28. Mornings are calmer, and the captain decides each day by reading the coast.",
+  "plan": [
+   {
+    "label": "Dec 22",
+    "text": "Call two operators about status and Dec 24 to 28."
+   },
+   {
+    "label": "Dec 24 and 25",
+    "text": "Watch the forecast. The free-cancel window for a Dec 26 trip closes on the 25th. Don't plan a boat on Christmas Day."
+   },
+   {
+    "label": "Dec 26",
+    "text": "The main trip, in the morning."
+   },
+   {
+    "label": "Dec 27",
+    "text": "The reschedule day, and release the Dec 28 hold if Saturday went well."
+   },
+   {
+    "label": "Dec 28",
+    "text": "The backup morning."
+   },
+   {
+    "label": "The fine print",
+    "text": "Capt Andy's and Holo Holo cancel free up to 24 hours ahead and refund in full when the captain cancels. A route change may not count as a cancellation, so ask before paying."
+   }
+  ],
+  "choose": [
+   {
+    "label": "Catamaran",
+    "text": "The smoothest ride, with shade, restrooms and snorkeling off the back. Too big for the sea caves."
+   },
+   {
+    "label": "Raft",
+    "text": "Into the sea caves and close to the cliffs when the sea allows. Wet, fast and bouncy, with no restroom. Not for anyone with a back, neck or hip problem."
+   },
+   {
+    "label": "Small hard-hull boat",
+    "text": "Calmer than a raft, with some cave access. Makana and Blue Ocean's Na Pali Explorer run these."
+   }
+  ],
+  "backups": [
+   {
+    "label": "South shore",
+    "text": "Snorkel and whale-watch cruises from Poʻipū, which sits out of the winter north swell."
+   },
+   {
+    "label": "From above",
+    "text": "Kōkeʻe and the Kalalau Lookout, or Kīlauea Point."
+   },
+   {
+    "label": "Not in December",
+    "text": "Kayaking the Nā Pali Coast. Paddling is allowed only from May 15 to Sept 7."
+   }
+  ],
+  "conditions": [
+   {
+    "label": "Forecast",
+    "text": "No forecast reaches Dec 22 to 29 yet. The first real look at Dec 22 to 26 comes around Dec 17 to 21."
+   },
+   {
+    "label": "Winter",
+    "text": "North swells cancel or reroute trips, and afternoons bring stronger trade winds."
+   },
+   {
+    "label": "Harbors",
+    "text": "Catamarans leave Port Allen. Rafts and small boats mostly leave Kikiaola, which is in a limited reopening."
+   }
+  ],
+  "drive": [
+   {
+    "from": "Līhuʻe",
+    "text": "About 25 to 30 minutes to Port Allen, 45 to 55 to Kikiaola."
+   },
+   {
+    "from": "Kapaʻa",
+    "text": "About 55 to 65 minutes to Port Allen, 1 hour 15 to 1 hour 25 to Kikiaola."
+   },
+   {
+    "from": "Princeville",
+    "text": "About 1 hour 30 to 1 hour 45 to Port Allen, close to 2 hours to Kikiaola."
+   },
+   {
+    "from": "Hanalei",
+    "text": "About 1 hour 40 to 2 hours to Port Allen."
+   }
+  ]
+ },
+ "getting": {
+  "flights": [
+   {
+    "label": "Honolulu to Līhuʻe",
+    "text": "Southwest on Tue Dec 22. Times and bag fees weren't found in the research."
+   },
+   {
+    "label": "Home",
+    "text": "Southwest from Līhuʻe on Tue Dec 29. The schedule wasn't found either."
+   },
+   {
+    "label": "The 2-for-1",
+    "text": "Only the Companion Pass turned up, and it isn't a 2-for-1 fare. Which program applies is still open."
+   },
+   {
+    "label": "Time zone",
+    "text": "Hawaii is four hours behind Houston in December."
+   }
+  ],
+  "cars": [
+   {
+    "label": "Oʻahu",
+    "text": "Skip the car, or rent for one day. Waikīkī hotel parking runs $40 to $65 a night."
+   },
+   {
+    "label": "Kauaʻi",
+    "text": "A car is a must. Gas was about $5.71 a gallon in Līhuʻe on Dec 10."
+   },
+   {
+    "label": "Fill up south",
+    "text": "North shore fuel is limited while the Kīlauea station is closed."
+   },
+   {
+    "label": "Break-ins",
+    "text": "Leave nothing visible at beach lots and pull-offs."
+   }
+  ],
+  "roads": [
+   {
+    "label": "Lumahai",
+    "text": "A single-lane closure near mile marker 5.5, around the clock. The state notice says March 2027."
+   },
+   {
+    "label": "Pre-dawn closures",
+    "text": "Roving closures between Līhuʻe and Princeville have run Tuesday and Thursday nights from 1 to 6:30 AM. Dec 22, 24 and 29 fall on those nights."
+   },
+   {
+    "label": "Hanalei Bridge",
+    "text": "One lane, and it floods. A heavy rain night can cut off the north shore for hours."
+   },
+   {
+    "label": "One-lane bridges",
+    "text": "Yield to the cars already on the bridge."
+   }
+  ]
+ },
+ "week": {
+  "checked_on": "2026-11-08",
+  "intro": "More for Dec 23 to 27 from the November check, night by night. The December research didn't cover these, so call before counting on one.",
+  "status": {
+   "confirmed": "Confirmed",
+   "likely": "Likely",
+   "unconfirmed": "Not confirmed",
+   "closed": "Closed"
+  },
+  "kinds": [
+   {
+    "id": "dinner",
+    "label": "Dinners"
+   },
+   {
+    "id": "brunch",
+    "label": "Brunch and buffets"
+   },
+   {
+    "id": "luau",
+    "label": "Luaus and shows"
+   },
+   {
+    "id": "event",
+    "label": "Lights, Santa and markets"
+   },
+   {
+    "id": "open",
+    "label": "Open as usual, or ask"
+   }
+  ],
+  "days": [
+   {
+    "date": "2026-12-23",
+    "label": "Wed 23"
+   },
+   {
+    "date": "2026-12-24",
+    "label": "Thu 24"
+   },
+   {
+    "date": "2026-12-25",
+    "label": "Fri 25"
+   },
+   {
+    "date": "2026-12-26",
+    "label": "Sat 26"
+   },
+   {
+    "date": "2026-12-27",
+    "label": "Sun 27"
+   }
+  ],
+  "hurricane": {
+   "text": "Hurricane Lowell hit Kauaʻi on Sept 8, 2026, and the south shore took the worst of it. The Sheraton Kauai Resort in Poipu flooded and is closed with no reopening date, RumFire with it, and The Beach House is boarded up. Kilohana Plantation was only partly reopened in late October. Most of the island is open, with fewer staff and shorter hours, so confirm every venue by phone before counting on it.",
+   "sources": [
+    "https://www.civilbeat.org/2026/09/hurricane-lowell-hit-kauai-hard-but-worst-fears-averted/",
+    "https://hawaiisbesttravel.com/kauai-travel-conditions/",
+    "https://www.hawaiinewsnow.com/2026/10/02/poipu-resort-recovery-major-resort-vacation-rentals-face-extensive-damage-hurricane-lowell/",
+    "https://beatofhawaii.com/poipu-visitors-are-finding-recovery-and-devastation-side-by-side/",
+    "https://www.thegardenisland.com/2026/10/20/business/hta-seeks-tourism-emergency-declaration-after-lowell-takes-a-toll/",
+    "https://www.staradvertiser.com/2026/10/30/hawaii-news/hurricane-fallout-batters-kauai-tourism-weighs-on-statewide-visitor-numbers/",
+    "https://www.kauai.gov/Government/Departments-Agencies/Parks-Recreation"
+   ]
+  },
+  "items": [
+   {
+    "id": "kw-naupaka-brunch",
+    "name": "Christmas brunch buffet at Naupaka Terrace, Outrigger Kauai Beach Resort",
+    "kind": "brunch",
+    "area": "Lihue",
+    "address": "4331 Kauai Beach Dr, Lihue",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "tel:+18082451955",
+    "phone": "808-245-1955",
+    "book": "",
+    "site": "https://event.outrigger.com/outrigger-kauai-beach-resort-spa/events/lihue/christmas-brunch-buffet-at-naupaka-terrace",
+    "time": "Last year: 9 a.m. to 1 p.m.",
+    "price": "Last year: $78 an adult, $32 for ages 5 to 12",
+    "blurb": "The island's big Christmas morning buffet, with a lobby of 30-plus decorated trees (last year Dec 1 to Jan 1, 8 a.m. to 9 p.m.). An older write-up had staff caroling at 11 a.m. and a free ukulele lesson at 10 on Christmas morning.",
+    "menu": "Last year: salads (garden greens, Greek orzo, tropical fruit, crab potato-mac, Italian chopped). Chilled seafood (mussels on the half shell, smoked salmon, a poke bar). Eggs and omelets to order with chicken sausage and bacon. Eggs Benedict, Asian eggplant with tofu, grilled garlic steak, island shrimp tempura, carved meats. Rice, pancakes, croissants, muffins. Christmas cookies, mini cupcakes, eggnog and cherry cheesecake, custard tarts, bread pudding with bourbon sauce.",
+    "dietary": "Nothing labeled. The eggplant with tofu, the salads and the egg station cover a vegetarian. Kids pay the reduced price.",
+    "check": "This year's price and hours aren't posted. Call 808-245-1955, extension 5540.",
+    "basis": "2025 event page",
+    "on": [
+     {
+      "date": "2026-12-25",
+      "status": "likely",
+      "note": "Ran on Dec 25 in 2025 (and a breakfast buffet in 2024 and 2023). Nothing posted for 2026."
+     }
+    ],
+    "sources": [
+     "https://event.outrigger.com/outrigger-kauai-beach-resort-spa/events/lihue/christmas-brunch-buffet-at-naupaka-terrace",
+     "https://event.outrigger.com/outrigger-kauai-beach-resort-spa/events/lihue/laau-kalikimaka--christmas-tree-display",
+     "https://www.outrigger.com/app/kbr/activities/festive",
+     "https://news.outrigger.com/wp-content/uploads/2025/11/NR-OUTRIGGER-Hawaii-Festive-Happenings-112025.pdf",
+     "https://localgetaways.com/hawaii/kauai-puts-captivating-spin-on-christmas-traditions"
+    ]
+   },
+   {
+    "id": "kw-gaylords",
+    "name": "Christmas Day at Gaylord's, Kilohana Plantation",
+    "kind": "dinner",
+    "area": "Lihue",
+    "address": "3-2087 Kaumualii Hwy, Lihue",
+    "lat": 21.9745792,
+    "lng": -159.3753256,
+    "place": "gaylords-kilohana-christmas",
+    "tel": "tel:+18082459593",
+    "phone": "808-245-9593",
+    "book": "",
+    "site": "https://www.kilohanakauai.com/christmas-menu",
+    "time": "Last year: noon to 8 p.m., two-hour seatings",
+    "price": "Last year: entrees $48 to $70, keiki three courses $35",
+    "blurb": "Christmas dinner in the 1935 plantation house outside Lihue, each diner picking a soup or salad, a starter, an entree and a dessert off a holiday menu. The same estate runs Luau Kalamaku. A 20 percent tip goes on parties of six, and cards carry a 2 percent surcharge.",
+    "menu": "Last year: cream of mushroom soup with truffle oil or arugula salad. Beef tenderloin carpaccio or shrimp Frangelico. Fresh catch Oscar $65, seared Hokkaido scallops $70, braised oxtail $65, herb-crusted prime rib $65, surf and turf at market price, vegetable stack $58, portobello linguine $48 (add lobster $45, tiger shrimp $15, scallop $8). Taro and guava bread pudding with eggnog creme anglaise, or blueberry or lilikoi cheesecake. Keiki 12 and under: chicken fingers or pasta, $21 a la carte or $35 for three courses. No substitutions.",
+    "dietary": "The vegetable stack and the portobello linguine are the vegetarian mains. Gluten-free isn't marked on the Christmas menu, though the Thanksgiving menu carries GF, DF, NF and V codes.",
+    "check": "In late October fewer than a dozen of Kilohana's 140 staff were working and the kitchen was on a limited basis, with a hoped-for full reopening Dec 1. Call before you count on it.",
+    "basis": "2025 Christmas menu page; Oct 20, 2026 news",
+    "on": [
+     {
+      "date": "2026-12-25",
+      "status": "likely",
+      "note": "The posted Christmas menu is last year's. Kilohana was only partly reopened in late October."
+     },
+     {
+      "date": "2026-12-27",
+      "status": "closed",
+      "note": "Gaylord's is closed on Sundays."
+     }
+    ],
+    "sources": [
+     "https://www.kilohanakauai.com/christmas-menu",
+     "https://kilohanakauai.com/gaylords-restaurant/",
+     "https://www.kilohanakauai.com/plantation-house-gaylords-thanksgiving-menu",
+     "https://www.thegardenisland.com/2026/10/20/business/hta-seeks-tourism-emergency-declaration-after-lowell-takes-a-toll/"
+    ]
+   },
+   {
+    "id": "kw-grand-hyatt-togo",
+    "name": "Grand Hyatt Kauaʻi: Christmas Day meal to go",
+    "kind": "dinner",
+    "area": "Poipu",
+    "address": "1571 Poipu Rd, Koloa",
+    "lat": 21.8757149,
+    "lng": -159.4398149,
+    "place": "grand-hyatt-kauai-christmas",
+    "tel": "tel:+18087421234",
+    "phone": "808-742-1234",
+    "book": "",
+    "site": "https://www.hyatt.com/grand-hyatt/en-US/kauai-grand-hyatt-kauai-resort-and-spa/dining",
+    "time": "Last year: pickup noon to 5 p.m. at the Group Entrance",
+    "price": "Last year: $149 for four, tax and tip included",
+    "blurb": "Poipu's biggest resort posted no dine-in Christmas menu last year, only a prime rib dinner to carry back to a condo, open to residents and visitors. Its Ilima Terrace page talks about holiday buffets in general and lists only Thanksgiving. The resort came through the hurricane without reported damage.",
+    "menu": "Last year's meal to go: an 8 oz prime rib a person, family-style mashed potatoes, green beans and roasted vegetables, garden greens with lilikoi dressing, dinner rolls, four slices of sweet potato pie. Order at 808-742-1234, extension 54. For scale, the 2025 Thanksgiving buffet at Ilima Terrace was $129 an adult and $64.50 for keiki, with prime rib, sushi and dim sum.",
+    "dietary": "Nothing vegetarian, gluten-free or child-sized was offered with the meal to go.",
+    "check": "Ask whether Tidepools or Ilima Terrace will seat Christmas Eve or Christmas Day this year, and whether the meal to go is back.",
+    "basis": "2025 news; 2026 dining and OpenTable pages show no holiday menu",
+    "on": [
+     {
+      "date": "2026-12-24",
+      "status": "unconfirmed",
+      "note": "No Christmas Eve dinner is posted at Tidepools or Ilima Terrace. Regular dinner at Tidepools runs 5 to 9 p.m."
+     },
+     {
+      "date": "2026-12-25",
+      "status": "likely",
+      "note": "Last year the only Christmas Day offer was a meal to go. Nothing is posted for 2026."
+     }
+    ],
+    "sources": [
+     "https://kauainownews.com/2025/12/24/let-the-culinary-team-at-grand-hyatt-kauai-take-care-of-your-holiday-meal/",
+     "https://www.hyatt.com/grand-hyatt/en-US/kauai-grand-hyatt-kauai-resort-and-spa/dining",
+     "https://opentable.co.uk/ilima-terrace-grand-hyatt-kauai",
+     "https://www.opentable.com/tidepools-grand-hyatt-kauai",
+     "https://kauainownews.com/2025/11/24/grand-hyatt-kauai-hosts-festive-thanksgiving-buffet-annual-tree-lighting-ceremony/",
+     "https://www.suite-paradise.com/node/3581"
+    ]
+   },
+   {
+    "id": "kw-royal-sonesta-dining",
+    "name": "Kukui's and Duke's, Royal Sonesta Kauaʻi",
+    "kind": "open",
+    "area": "Lihue",
+    "address": "3610 Rice St, Lihue",
+    "lat": 21.961611,
+    "lng": -159.348767,
+    "place": "",
+    "tel": "tel:+18082465042",
+    "phone": "808-246-5042",
+    "book": "https://opentable.hk/dukes-kauai",
+    "site": "https://www.sonesta.com/royal-sonesta/hi/lihue/royal-sonesta-kauai-resort-lihue",
+    "time": "Duke's 11 a.m. to 10 p.m. Monday to Saturday, 9 a.m. to 10 p.m. Sunday. Kukui's dinner Wednesday to Monday. Cafe Portofino too",
+    "price": "Regular menus",
+    "blurb": "The open resort on Kalapaki Bay (all amenities running after the storm) with three regular rooms and no Christmas menu posted: Duke's (808-246-9599), Kukui's (808-246-5042) and Cafe Portofino (808-245-2121). The easy pairing with Santa's canoe landing and the Thursday luau.",
+    "menu": "Regular menus only. Nothing holiday-specific is posted.",
+    "dietary": "",
+    "check": "Ask about Christmas Eve and Christmas Day menus and hours.",
+    "basis": "2026 resort and OpenTable pages",
+    "on": [
+     {
+      "date": "2026-12-24",
+      "status": "likely",
+      "note": "Kukui's serves dinner Wednesday to Monday and Duke's Monday to Saturday, so both are on their normal Thursday schedule. The Royal Lānaʻi sushi bar is closed Thursdays."
+     },
+     {
+      "date": "2026-12-25",
+      "status": "likely",
+      "note": "A normal Friday for Kukui's (dinner) and Duke's (11 a.m. to 10 p.m.). No holiday menu posted."
+     }
+    ],
+    "sources": [
+     "https://www.sonesta.com/royal-sonesta/hi/lihue/royal-sonesta-kauai-resort-lihue",
+     "https://opentable.hk/dukes-kauai"
+    ]
+   },
+   {
+    "id": "kw-nanea",
+    "name": "Nanea, Westin Princeville",
+    "kind": "open",
+    "area": "Princeville",
+    "address": "3838 Wyllie Rd, Princeville",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "tel:+18088278700",
+    "phone": "808-827-8700",
+    "book": "",
+    "site": "https://www.marriott.com/en-us/hotels/lihwp-the-westin-princeville-ocean-resort-villas/dining/",
+    "time": "Monday to Saturday 11:30 a.m. to 8 p.m., Sunday 8 a.m. to 8 p.m.",
+    "price": "Regular menu. Not posted",
+    "blurb": "The Westin villas' restaurant in Princeville, island comfort food with a hurricane alert still on its page. No menu is readable online.",
+    "menu": "Not posted.",
+    "dietary": "",
+    "check": "Call about Christmas.",
+    "basis": "2026 Marriott page",
+    "on": [
+     {
+      "date": "2026-12-24",
+      "status": "unconfirmed",
+      "note": "Open Monday to Saturday 11:30 a.m. to 8 p.m.. No holiday hours posted."
+     },
+     {
+      "date": "2026-12-25",
+      "status": "unconfirmed",
+      "note": "A Christmas dinner page exists on a booking site but wouldn't load, so its year and price are unknown. In 2013 it was a $65 four-course."
+     }
+    ],
+    "sources": [
+     "https://www.marriott.com/en-us/hotels/lihwp-the-westin-princeville-ocean-resort-villas/dining/",
+     "https://midweekkauai.com/?p=13511"
+    ]
+   },
+   {
+    "id": "kw-chicken-barrel",
+    "name": "Chicken in a Barrel",
+    "kind": "open",
+    "area": "Islandwide",
+    "address": "Hanalei, Kapaa, Coconut Marketplace and Waimea",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "tel:+18088230780",
+    "phone": "808-823-0780",
+    "book": "",
+    "site": "https://www.chickeninabarrel.com",
+    "time": "Hanalei Mon to Sat 11 to 8, Sun noon to 7 (808-826-1999). Kapaa Mon to Sat 11 to 7:30, Sun 11 to 7 (808-823-0780). Coconut Marketplace Mon to Sat 11 to 8 (808-320-7228). Waimea daily 8:30 to 9 (808-320-8397)",
+    "price": "Plate lunches",
+    "blurb": "Barrel-smoked chicken and ribs, the plate lunch that was open on Christmas Day last year when most big stores were closed.",
+    "menu": "Smoked chicken, ribs and plate lunches. The menu lives on Toast and wasn't readable.",
+    "dietary": "",
+    "check": "Call the location you want on Christmas morning.",
+    "basis": "Dec 26, 2025 news; company site",
+    "on": [
+     {
+      "date": "2026-12-25",
+      "status": "likely",
+      "note": "Served plate lunches on Christmas Day 2025. Which location wasn't reported."
+     }
+    ],
+    "sources": [
+     "https://www.chickeninabarrel.com",
+     "https://www.thegardenisland.com/?p=405690"
+    ]
+   },
+   {
+    "id": "kw-koloa-thai",
+    "name": "Koloa Thai Bistro",
+    "kind": "open",
+    "area": "Koloa",
+    "address": "Koloa",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "",
+    "phone": "",
+    "book": "",
+    "site": "https://koloathai.com/",
+    "time": "Christmas Eve lunch, per a 2026 listing",
+    "price": "Regular menu",
+    "blurb": "A Thai lunch in Koloa town on Christmas Eve, per one 2026 listing.",
+    "menu": "Regular Thai menu.",
+    "dietary": "",
+    "check": "Hours aren't posted.",
+    "basis": "2026 third-party listing",
+    "on": [
+     {
+      "date": "2026-12-24",
+      "status": "unconfirmed",
+      "note": "A 2026 rental blog says it serves lunch on Christmas Eve. No hours given."
+     }
+    ],
+    "sources": [
+     "https://koloathai.com/",
+     "https://www.suite-paradise.com/node/3581"
+    ]
+   },
+   {
+    "id": "kw-festival-of-lights",
+    "name": "Kauaʻi Festival of Lights",
+    "kind": "event",
+    "area": "Lihue",
+    "address": "4396 Rice St, Lihue (Historic County Building)",
+    "lat": 21.9750989,
+    "lng": -159.3671985,
+    "place": "kauai-festival-of-lights",
+    "tel": "tel:+18086398564",
+    "phone": "808-639-8564",
+    "book": "",
+    "site": "https://kauaifestivaloflights.wordpress.com/",
+    "time": "Past years: lights on from 6 p.m. nightly, Santa on Fridays",
+    "price": "Free",
+    "blurb": "Lihue's folk-art Christmas at the Historic County Building, the lawn lit from Dec 4's Lights on Rice parade onward and the rooms inside full of ornaments made from local junk. The only nightly lights on the island, and the easy Christmas Eve stroll before dinner.",
+    "menu": "",
+    "dietary": "",
+    "check": "A 2026 guide says plainly that this year's hours aren't confirmed.",
+    "basis": "2023 and 2024 reports; 2026 guide",
+    "on": [
+     {
+      "date": "2026-12-23",
+      "status": "likely",
+      "note": "Nightly through the season in 2023. Dec 1 to 29 in 2024. 2026 hours aren't posted."
+     },
+     {
+      "date": "2026-12-24",
+      "status": "likely",
+      "note": "Same pattern."
+     },
+     {
+      "date": "2026-12-25",
+      "status": "likely",
+      "note": "Same pattern."
+     },
+     {
+      "date": "2026-12-26",
+      "status": "likely",
+      "note": "Same pattern."
+     },
+     {
+      "date": "2026-12-27",
+      "status": "likely",
+      "note": "Same pattern."
+     }
+    ],
+    "sources": [
+     "https://www.hawaii-guide.com/blog/kauai-festival-of-lights-guide",
+     "https://kauaifestivaloflights.wordpress.com/",
+     "https://www.hawaiimagazine.com/?p=130755",
+     "https://www.lightsonrice.org"
+    ]
+   },
+   {
+    "id": "kw-kalapaki-santa",
+    "name": "Santa by canoe at Kalapaki Beach",
+    "kind": "event",
+    "area": "Lihue",
+    "address": "Kalapaki Beach, in front of the Royal Sonesta, 3610 Rice St, Lihue",
+    "lat": 21.961611,
+    "lng": -159.348767,
+    "place": "",
+    "tel": "tel:+18082455050",
+    "phone": "808-245-5050",
+    "book": "",
+    "site": "https://www.thegardenisland.com/?p=405690",
+    "time": "Christmas Eve, late afternoon in past years. The time isn't posted",
+    "price": "Free",
+    "blurb": "Santa arrives at Kalapaki Beach in a double-hulled canoe paddled by Chris Kauwe and his ohana, announced by a conch shell, then an hour of photos and candy on the sand in front of the Royal Sonesta. Pair it with the resort's Thursday luau the same evening.",
+    "menu": "",
+    "dietary": "",
+    "check": "Call the Royal Sonesta for the time.",
+    "basis": "2025, 2016 and 2012 reports",
+    "on": [
+     {
+      "date": "2026-12-24",
+      "status": "likely",
+      "note": "Santa paddled in on Dec 24, 2025, as in 2012 and 2016. Time and 2026 plans aren't posted."
+     }
+    ],
+    "sources": [
+     "https://www.thegardenisland.com/?p=405690",
+     "https://thegardenisland.com/?p=104596",
+     "https://midweekkauai.com/paina/santa-paddles-into-kalapaki-beach/"
+    ]
+   },
+   {
+    "id": "kw-kukuiula-santa",
+    "name": "Santa at The Shops at Kukuiula",
+    "kind": "event",
+    "area": "Poipu",
+    "address": "2829 Ala Kalanikaumaka St, Koloa (Palm Court)",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "",
+    "phone": "",
+    "book": "",
+    "site": "https://theshopsatkukuiula.com",
+    "time": "Last year: 2:30 to 4:30 p.m., with the Kauaʻi Culinary Market",
+    "price": "Last year: $10 or five canned goods for the food bank",
+    "blurb": "Christmas Eve Santa and the farmers market at the Poipu shops, steps from Merriman's and Eating House 1849.",
+    "menu": "",
+    "dietary": "",
+    "check": "Not posted for 2026.",
+    "basis": "2025 news",
+    "on": [
+     {
+      "date": "2026-12-24",
+      "status": "likely",
+      "note": "In 2025 Santa sat at Palm Court 2:30 to 4:30 p.m. on Christmas Eve with the Kauaʻi Culinary Market. The 2026 event page runs only through Dec 4."
+     }
+    ],
+    "sources": [
+     "https://kauainownews.com/2025/12/07/the-shops-at-kukuiula-welcomes-holidays-with-santa-visits-keiki-bash/",
+     "https://theshopsatkukuiula.com"
+    ]
+   },
+   {
+    "id": "kw-kauai-made",
+    "name": "Kauaʻi Made craft fairs",
+    "kind": "event",
+    "area": "Lihue and Kapaa",
+    "address": "Dec 25 at the Outrigger Kauai Beach Resort, 4331 Kauai Beach Dr, Lihue. Dec 26 at Kauai Shores Hotel, 420 Papaloa Rd, Kapaa",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "",
+    "phone": "",
+    "book": "",
+    "site": "https://kauaimade.net",
+    "time": "3 to 7 p.m.",
+    "price": "Not listed",
+    "blurb": "The county's made-on-Kauaʻi craft program sets up at a hotel on Christmas afternoon and again the day after.",
+    "menu": "",
+    "dietary": "",
+    "check": "Both listings come from a calendar aggregator. The Kauaʻi Made site shows no dates.",
+    "basis": "2026 calendar listing",
+    "on": [
+     {
+      "date": "2026-12-25",
+      "status": "confirmed",
+      "note": "On a 2026 island calendar, 3 to 7 p.m., at the Outrigger Kauai Beach Resort. Not verified on the organizer's page."
+     },
+     {
+      "date": "2026-12-26",
+      "status": "confirmed",
+      "note": "On a 2026 island calendar, 3 to 7 p.m., at Kauaʻi Shores Hotel. Not verified on the organizer's page."
+     }
+    ],
+    "sources": [
+     "https://kauaiconnect.com/events/month/2026-12/",
+     "https://kauaimade.net"
+    ]
+   },
+   {
+    "id": "kw-makai-festival",
+    "name": "Makai Music and Art Festival",
+    "kind": "event",
+    "area": "Kauaʻi",
+    "address": "Location not listed",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "",
+    "phone": "",
+    "book": "",
+    "site": "https://kauaiconnect.com/events/month/2026-12/",
+    "time": "1 to 5 p.m.",
+    "price": "Free",
+    "blurb": "A free afternoon music and art festival on Dec 23, listed on the island calendar without a venue.",
+    "menu": "",
+    "dietary": "",
+    "check": "Find the location before you drive.",
+    "basis": "2026 calendar listing",
+    "on": [
+     {
+      "date": "2026-12-23",
+      "status": "confirmed",
+      "note": "On a 2026 island calendar, 1 to 5 p.m., free. The venue isn't listed."
+     }
+    ],
+    "sources": [
+     "https://kauaiconnect.com/events/month/2026-12/"
+    ]
+   },
+   {
+    "id": "kw-kanikapila",
+    "name": "Kanikapila",
+    "kind": "event",
+    "area": "Poipu",
+    "address": "Not listed. The Kukuiula shops host a Kanikapila on Dec 4",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "",
+    "phone": "",
+    "book": "",
+    "site": "https://kauaiconnect.com/events/month/2026-12/",
+    "time": "6:30 to 8:30 p.m.",
+    "price": "Not listed",
+    "blurb": "A Christmas-night jam session on the island calendar, venue not given.",
+    "menu": "",
+    "dietary": "",
+    "check": "Probably a calendar artifact. Confirm before planning around it.",
+    "basis": "2026 calendar listing",
+    "on": [
+     {
+      "date": "2026-12-25",
+      "status": "unconfirmed",
+      "note": "A 2026 island calendar lists a Kanikapila 6:30 to 8:30 p.m. on Dec 25 with no venue. The shops' own page lists one only on Dec 4."
+     }
+    ],
+    "sources": [
+     "https://kauaiconnect.com/events/month/2026-12/"
+    ]
+   },
+   {
+    "id": "kw-sunshine-markets",
+    "name": "Sunshine Markets and farmers markets",
+    "kind": "event",
+    "area": "Islandwide",
+    "address": "Kapaa Ball Park (Wed), Kilauea (Thu), Kauai Community College, Lihue (Sat), Coconut Marketplace, Kapaa (daily)",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "tel:+18082414946",
+    "phone": "808-241-4946",
+    "book": "",
+    "site": "https://www.kauai.gov/SunshineMarkets",
+    "time": "Kapaa Wednesday 3 to 4:30 p.m.. The others vary",
+    "price": "Free to browse",
+    "blurb": "The county's farmers markets keep their weekly rhythm through Christmas week, with the Coconut Marketplace market the one that was open on Christmas Day last year.",
+    "menu": "",
+    "dietary": "",
+    "check": "The county posts no holiday closures. Call the Office of Economic Development if a market matters.",
+    "basis": "2026 county page; undated guide; Dec 26, 2025 news",
+    "on": [
+     {
+      "date": "2026-12-23",
+      "status": "confirmed",
+      "note": "Kapaa Sunshine Market, Wednesday 3 to 4:30 p.m., on the county's 2026 schedule. No holiday notice either way."
+     },
+     {
+      "date": "2026-12-24",
+      "status": "likely",
+      "note": "Kilauea's Thursday market, per an undated guide."
+     },
+     {
+      "date": "2026-12-25",
+      "status": "likely",
+      "note": "The Coconut Marketplace market was open on Christmas Day 2025. Hours not stated."
+     },
+     {
+      "date": "2026-12-26",
+      "status": "likely",
+      "note": "The Saturday market at Kauaʻi Community College, Lihue, per an undated guide."
+     }
+    ],
+    "sources": [
+     "https://www.kauai.gov/SunshineMarkets",
+     "https://www.tastingkauai.com/farmers-markets/",
+     "https://www.thegardenisland.com/?p=405690"
+    ]
+   },
+   {
+    "id": "kw-1hotel-festive",
+    "name": "Festive week at 1 Hotel Hanalei Bay",
+    "kind": "event",
+    "area": "Princeville",
+    "address": "5520 Ka Haku Rd, Princeville",
+    "lat": 22.2206616,
+    "lng": -159.4972212,
+    "place": "1-hotel-hanalei-christmas",
+    "tel": "tel:+18088269644",
+    "phone": "808-826-9644",
+    "book": "",
+    "site": "https://1hotels.com/hanalei-bay/do/events/eat-drink-and-delight-in-the-season",
+    "time": "Live music nightly: The Sandbox 5:30 to 8:30 p.m., Welina Terrace Thursday to Saturday 5 to 8 (2025)",
+    "price": "Mostly free for guests. Some classes charge",
+    "blurb": "The hotel's Dec 22 to Jan 5 program of Santa, lei making, cooking classes, nightly music and a menorah. The 2026 version isn't posted. The Dec 1 to 19 brochure is, and last year's Christmas-week guide shows the shape of it.",
+    "menu": "",
+    "dietary": "",
+    "check": "Ask when the Dec 22 to Jan 5 schedule posts, and which events take non-guests.",
+    "basis": "2025 festive guide; 2026 Dec 1 to 19 brochure",
+    "on": [
+     {
+      "date": "2026-12-23",
+      "status": "likely",
+      "note": "Last year: Santa at Kamani Cove 10 a.m., ornament decorating 10 to noon."
+     },
+     {
+      "date": "2026-12-24",
+      "status": "likely",
+      "note": "Last year: Princeville Jingle Walk with the general manager 9 to 10 a.m., gingerbread houses 10 to noon."
+     },
+     {
+      "date": "2026-12-25",
+      "status": "likely",
+      "note": "Last year: breakfast extended 6 a.m. to noon, Light of the Season yoga 10 a.m., menorah lighting nightly Dec 25 to Jan 2."
+     },
+     {
+      "date": "2026-12-26",
+      "status": "likely",
+      "note": "Last year: ti-leaf lei 9 to 10, pohaku painting 10:30, konane 2 to 4, paint and sip 4 to 6, s'mores at The Sandbox 6 to 8."
+     },
+     {
+      "date": "2026-12-27",
+      "status": "likely",
+      "note": "Last year: lei making 2:30, ceviche class 3 to 4 (ages 10 and up)."
+     }
+    ],
+    "sources": [
+     "https://1hotels.com/sites/1hotels.com/files/documents/1HHB%20December%20Festive%20Programming_0.pdf",
+     "https://www.1hotels.com/sites/1hotels.com/files/documents/DECEMBER%201-19%20Brochure%202026.pdf",
+     "https://1hotels.com/hanalei-bay/do/events/eat-drink-and-delight-in-the-season",
+     "https://www.1hotels.com/hanalei-bay/offers/hanalei-for-the-holidays"
+    ]
+   },
+   {
+    "id": "kw-wilcox-trees",
+    "name": "Christmas trees at Wilcox Medical Center",
+    "kind": "event",
+    "area": "Lihue",
+    "address": "3-3420 Kuhio Hwy, Lihue (lobby)",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "",
+    "phone": "",
+    "book": "",
+    "site": "https://www.thegardenisland.com/2025/12/19/lifestyles/happy-camper-for-friday-december-19-2025/",
+    "time": "Last year: 5 a.m. to 8 p.m. daily",
+    "price": "Free",
+    "blurb": "The hospital lobby's tree display, a Lihue tradition and a five-minute stop.",
+    "menu": "",
+    "dietary": "",
+    "check": "Not posted for 2026.",
+    "basis": "2025 news",
+    "on": [
+     {
+      "date": "2026-12-23",
+      "status": "likely",
+      "note": "Last year: decorated trees lit 5 a.m. to 8 p.m. daily through Jan 2."
+     },
+     {
+      "date": "2026-12-24",
+      "status": "likely",
+      "note": "Same."
+     },
+     {
+      "date": "2026-12-25",
+      "status": "likely",
+      "note": "Same."
+     },
+     {
+      "date": "2026-12-26",
+      "status": "likely",
+      "note": "Same."
+     },
+     {
+      "date": "2026-12-27",
+      "status": "likely",
+      "note": "Same."
+     }
+    ],
+    "sources": [
+     "https://www.thegardenisland.com/2025/12/19/lifestyles/happy-camper-for-friday-december-19-2025/"
+    ]
+   },
+   {
+    "id": "kw-yoga-kukuiula",
+    "name": "Sunday yoga at Palm Court, Kukuiula",
+    "kind": "event",
+    "area": "Poipu",
+    "address": "2829 Ala Kalanikaumaka St, Koloa (Palm Court)",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "",
+    "phone": "",
+    "book": "",
+    "site": "https://theshopsatkukuiula.com",
+    "time": "9 to 10 a.m.",
+    "price": "Free",
+    "blurb": "Free Sunday-morning yoga at the Poipu shops, the one thing on the island calendar for Dec 27.",
+    "menu": "",
+    "dietary": "",
+    "check": "",
+    "basis": "2026 listing",
+    "on": [
+     {
+      "date": "2026-12-27",
+      "status": "confirmed",
+      "note": "lululemon's free Sunday yoga, 9 to 10 a.m., on the 2026 listing."
+     }
+    ],
+    "sources": [
+     "https://theshopsatkukuiula.com",
+     "https://kauaiconnect.com/events/month/2026-12/"
+    ]
+   },
+   {
+    "id": "kw-church-services",
+    "name": "Christmas Eve and Christmas Day services",
+    "kind": "event",
+    "area": "Islandwide",
+    "address": "St. Catherine, Kapaa. All Saints Episcopal, Kapaa. St. Michael and All Angels, Lihue. Lihue Lutheran. Christ Memorial, Kilauea. St. Raphael, Koloa. St. Paul's, Kekaha",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "tel:+18088227900",
+    "phone": "808-822-7900",
+    "book": "",
+    "site": "https://thegardenisland.com/?p=317232",
+    "time": "2019 pattern: St. Catherine 5 p.m. Mass, 11:20 choir, Midnight Mass. All Saints 5:30 family service and 10:30 carols and Eucharist. St. Michael's 6 and 9 p.m. with sacred music. Lihue Lutheran 3 p.m. carols, 7:30 candlelight, 11 p.m. Mass of carols. Christ Memorial 7 p.m. candlelight",
+    "price": "Free",
+    "blurb": "The congregations that have welcomed visitors on Christmas Eve, with 2019 times as a guide: St. Catherine (5021-A Kawaihau Rd, Kapaa, 808-822-7900), All Saints Episcopal (4-1061 Kuhio Hwy, Kapaa, 808-822-4267), St. Michael and All Angels (Lihue), Lihue Lutheran (4602 Hoomana Rd), Christ Memorial Episcopal (Kilauea), St. John's (Eleele), St. Raphael (Koloa. Times to be posted on its site), St. Paul's (Kekaha). No Hawaiian-language Christmas service could be found. Waioli Huiia in Hanalei is the one to ask.",
+    "menu": "",
+    "dietary": "",
+    "check": "Call for this year's times.",
+    "basis": "2019 islandwide list; 2026 parish pages show regular times only",
+    "on": [
+     {
+      "date": "2026-12-24",
+      "status": "unconfirmed",
+      "note": "No church has posted 2026 times. The last islandwide list is from 2019."
+     },
+     {
+      "date": "2026-12-25",
+      "status": "unconfirmed",
+      "note": "In 2019 St. Paul's in Kekaha held a 10 a.m. Christmas Day service."
+     }
+    ],
+    "sources": [
+     "https://thegardenisland.com/?p=317232",
+     "https://kauaistcatherine.church/",
+     "https://www.allsaintskauai.org",
+     "https://www.suite-paradise.com/node/3581"
+    ]
+   },
+   {
+    "id": "kw-kauai-museum",
+    "name": "Kauaʻi Museum",
+    "kind": "open",
+    "area": "Lihue",
+    "address": "4428 Rice St, Lihue",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "",
+    "phone": "",
+    "book": "",
+    "site": "https://kauaimuseum.org",
+    "time": "Monday to Friday 9 a.m. to 4 p.m., Saturday 9 to 2, closed Sunday",
+    "price": "$15 adults, $12 seniors, $10 students and kamaaina, 7 and under free",
+    "blurb": "The island's history museum, two blocks from the Festival of Lights, a rainy-afternoon stop.",
+    "menu": "",
+    "dietary": "",
+    "check": "Email education@kauaimuseum.org about Christmas Day.",
+    "basis": "Undated hours page",
+    "on": [
+     {
+      "date": "2026-12-23",
+      "status": "likely",
+      "note": "Regular hours Monday to Friday 9 to 4."
+     },
+     {
+      "date": "2026-12-24",
+      "status": "likely",
+      "note": "Regular Thursday hours. Christmas Eve closure not posted."
+     },
+     {
+      "date": "2026-12-25",
+      "status": "unconfirmed",
+      "note": "A Christmas Day closure isn't posted either way."
+     },
+     {
+      "date": "2026-12-26",
+      "status": "likely",
+      "note": "Saturday 9 to 2."
+     },
+     {
+      "date": "2026-12-27",
+      "status": "closed",
+      "note": "Closed Sundays."
+     }
+    ],
+    "sources": [
+     "https://kauaimuseum.org"
+    ]
+   },
+   {
+    "id": "kw-stores-gas",
+    "name": "Groceries and gas",
+    "kind": "open",
+    "area": "Islandwide",
+    "address": "Costco, 4300 Nuhou St, Lihue. Safeway Kapaa. Kukui Grove Center, Lihue",
+    "lat": null,
+    "lng": null,
+    "place": "",
+    "tel": "tel:+18082414000",
+    "phone": "808-241-4000",
+    "book": "",
+    "site": "https://www.costco.com/warehouse-locations/lihue-HI-640.html",
+    "time": "Costco gas: weekdays 5:30 a.m. to 10 p.m., Saturday 6 to 8:30, Sunday 6 to 7:30, regular hours",
+    "price": "",
+    "blurb": "Stock the condo on Dec 24. Last Christmas most big stores closed and nobody has posted this year's hours.",
+    "menu": "",
+    "dietary": "",
+    "check": "Costco Lihue 808-241-4000. Kukui Grove holiday hours 808-245-7784.",
+    "basis": "Dec 26, 2025 news; 2024 statewide guide; Costco page",
+    "on": [
+     {
+      "date": "2026-12-24",
+      "status": "unconfirmed",
+      "note": "No Christmas Eve hours posted anywhere."
+     },
+     {
+      "date": "2026-12-25",
+      "status": "unconfirmed",
+      "note": "Most big stores were closed on Christmas 2025. Small shops and hotels were open. Statewide in 2024 most Safeways opened and Times, Whole Foods and Foodland mostly closed."
+     }
+    ],
+    "sources": [
+     "https://www.thegardenisland.com/?p=405690",
+     "https://www.hawaiimagazine.com/?p=130755",
+     "https://www.costco.com/warehouse-locations/lihue-HI-640.html"
+    ]
+   }
+  ],
+  "closed": [
+   {
+    "name": "Sheraton Kauai Resort and RumFire, Poipu",
+    "note": "Flooded by the storm surge and closed, with no reopening date. RumFire canceled its reservations. Resort 808-742-1661, RumFire 808-742-4786.",
+    "sources": [
+     "https://www.hawaiinewsnow.com/2026/10/02/poipu-resort-recovery-major-resort-vacation-rentals-face-extensive-damage-hurricane-lowell/",
+     "https://www.rumfirekauai.com/",
+     "https://www.marriottvacationclubs.com/experiences/resorts/sheraton-kauai-resort.html"
+    ]
+   },
+   {
+    "name": "The Beach House, Poipu",
+    "note": "Boarded up and closed until further notice as of early October.",
+    "sources": [
+     "https://beatofhawaii.com/poipu-visitors-are-finding-recovery-and-devastation-side-by-side/"
+    ]
+   },
+   {
+    "name": "Bull Shed, Kapaa",
+    "note": "Closed for renovation since summer with no reopening date.",
+    "sources": [
+     "https://kauainownews.com/2026/07/30/iconic-kaua%CA%BBi-steakhouse-bull-shed-expands-to-hawai%CA%BBi-island/",
+     "https://www.bullshedrestaurant.com/"
+    ]
+   },
+   {
+    "name": "Plantation Gardens, Kiahuna",
+    "note": "Permanently closed.",
+    "sources": [
+     "https://www.opentable.com/r/plantation-gardens-koloa"
+    ]
+   },
+   {
+    "name": "Marriott's Waiohai pools, Poipu",
+    "note": "The main and keiki pools are closed until 2027 and the Honu pool bar with them. The Marketplace is open.",
+    "sources": [
+     "https://www.marriottvacationclubs.com/experiences/resorts/marriotts-waiohai-beach-club.html"
+    ]
+   },
+   {
+    "name": "Hanapepe Friday Art Night, Dec 25",
+    "note": "Skipped when Christmas falls on a Friday, which it does this year.",
+    "sources": [
+     "https://www.hanapepe.org/art-night"
+    ]
+   }
+  ],
+  "calls": [
+   "Smith's, 808-821-6895, and Luau Kalamaku, 877-622-1780: which nights run Dec 23 to 27, is Christmas week on sale, and is there a Christmas closure? They sell out first.",
+   "Grand Hyatt, 808-742-1234: will Tidepools or Ilima Terrace seat Christmas Eve or Christmas Day, does Havaiki Nui add a Dec 24 or 25 show as in 2024, and is the meal to go back (extension 54)?",
+   "1 Hotel Hanalei Bay, 833-623-2111: the Christmas Day price, whether non-guests can book, plated or buffet on Christmas Eve, and when the Dec 22 to Jan 5 program posts.",
+   "Naupaka Terrace at the Outrigger, 808-245-1955 ext. 5540: this year's Christmas Eve specials, and the brunch price and hours.",
+   "Royal Sonesta, 808-245-5050: what time Santa's canoe lands on Christmas Eve, whether Dec 24 is a blackout date for the luau, and any holiday menus at Kukui's and Duke's.",
+   "Gaylord's at Kilohana, 808-245-9593: fully open, serving Christmas Day, and this year's menu?",
+   "Merriman's, 808-742-8385: book Dec 24 or 25 now; the menu was due in early November.",
+   "Sheraton Kauai Coconut Beach, 808-822-3455: what the $45 to $89 brunch range covers, any Christmas Eve option, and Luau Ka Hikina on Dec 24.",
+   "If they're in the plan: Postcards 808-826-1191, Wailua Nui 877-827-4852, Ahi Lele 808-977-7726, Lava Lava 808-241-5282, Nanea 808-827-8700."
+  ],
+  "sources": [
+   "https://1hotels.com/hanalei-bay/do/events/eat-drink-and-delight-in-the-season",
+   "https://1hotels.com/sites/1hotels.com/files/documents/1HHB%20December%20Festive%20Programming_0.pdf",
+   "https://event.outrigger.com/outrigger-kauai-beach-resort-spa/events/lihue/christmas-brunch-buffet-at-naupaka-terrace",
+   "https://event.outrigger.com/outrigger-kauai-beach-resort-spa/events/lihue/laau-kalikimaka--christmas-tree-display",
+   "https://kauaiconnect.com/events/month/2026-12/",
+   "https://kauaifestivaloflights.wordpress.com/",
+   "https://kauaimade.net",
+   "https://kauaimuseum.org",
+   "https://kauainownews.com/2025/11/24/grand-hyatt-kauai-hosts-festive-thanksgiving-buffet-annual-tree-lighting-ceremony/",
+   "https://kauainownews.com/2025/12/07/the-shops-at-kukuiula-welcomes-holidays-with-santa-visits-keiki-bash/",
+   "https://kauainownews.com/2025/12/24/let-the-culinary-team-at-grand-hyatt-kauai-take-care-of-your-holiday-meal/",
+   "https://kauaistcatherine.church/",
+   "https://kilohanakauai.com/gaylords-restaurant/",
+   "https://koloathai.com/",
+   "https://localgetaways.com/hawaii/kauai-puts-captivating-spin-on-christmas-traditions",
+   "https://midweekkauai.com/?p=13511",
+   "https://midweekkauai.com/paina/santa-paddles-into-kalapaki-beach/",
+   "https://news.outrigger.com/wp-content/uploads/2025/11/NR-OUTRIGGER-Hawaii-Festive-Happenings-112025.pdf",
+   "https://opentable.co.uk/ilima-terrace-grand-hyatt-kauai",
+   "https://opentable.hk/dukes-kauai",
+   "https://thegardenisland.com/?p=104596",
+   "https://thegardenisland.com/?p=317232",
+   "https://theshopsatkukuiula.com",
+   "https://www.1hotels.com/hanalei-bay/offers/hanalei-for-the-holidays",
+   "https://www.1hotels.com/sites/1hotels.com/files/documents/DECEMBER%201-19%20Brochure%202026.pdf",
+   "https://www.allsaintskauai.org",
+   "https://www.chickeninabarrel.com",
+   "https://www.costco.com/warehouse-locations/lihue-HI-640.html",
+   "https://www.hawaii-guide.com/blog/kauai-festival-of-lights-guide",
+   "https://www.hawaiimagazine.com/?p=130755",
+   "https://www.hyatt.com/grand-hyatt/en-US/kauai-grand-hyatt-kauai-resort-and-spa/dining",
+   "https://www.kauai.gov/SunshineMarkets",
+   "https://www.kilohanakauai.com/christmas-menu",
+   "https://www.kilohanakauai.com/plantation-house-gaylords-thanksgiving-menu",
+   "https://www.lightsonrice.org",
+   "https://www.marriott.com/en-us/hotels/lihwp-the-westin-princeville-ocean-resort-villas/dining/",
+   "https://www.opentable.com/tidepools-grand-hyatt-kauai",
+   "https://www.outrigger.com/app/kbr/activities/festive",
+   "https://www.sonesta.com/royal-sonesta/hi/lihue/royal-sonesta-kauai-resort-lihue",
+   "https://www.suite-paradise.com/node/3581",
+   "https://www.tastingkauai.com/farmers-markets/",
+   "https://www.thegardenisland.com/2025/12/19/lifestyles/happy-camper-for-friday-december-19-2025/",
+   "https://www.thegardenisland.com/2026/10/20/business/hta-seeks-tourism-emergency-declaration-after-lowell-takes-a-toll/",
+   "https://www.thegardenisland.com/?p=405690"
+  ]
+ },
+ "groups": {
+  "oahu-see": [
+   [
+    "Sights",
+    [
+     "uss-arizona-memorial",
+     "battleship-missouri-memorial",
+     "pearl-harbor-aviation-museum",
+     "uss-bowfin",
+     "iolani-palace",
+     "lyon-arboretum",
+     "waimea-valley",
+     "byodo-in-temple",
+     "bishop-museum",
+     "honolulu-museum-of-art",
+     "foster-botanical-garden",
+     "waikiki-aquarium",
+     "halona-blowhole-cove",
+     "puu-o-mahuka-heiau",
+     "chinatown-kakaako-murals"
+    ]
+   ],
+   [
+    "Beaches and hikes",
+    [
+     "diamond-head-state-monument",
+     "manoa-falls-trail",
+     "makapuu-point-lighthouse-trail",
+     "hanauma-bay-nature-preserve",
+     "waimea-bay",
+     "sunset-beach-banzai-pipeline",
+     "haleiwa-alii-beach-park",
+     "sharks-cove-three-tables",
+     "kaena-point-keawaula",
+     "lanikai-kailua-beach-park",
+     "ala-moana-beach-park",
+     "waikiki-beach",
+     "makapuu-beach-tide-pools",
+     "wahiawa-freshwater"
+    ]
+   ],
+   [
+    "Tours",
+    [
+     "kualoa-ranch",
+     "whale-watching-oahu",
+     "hulas-catamaran-cruise"
+    ]
+   ]
+  ],
+  "oahu-food": [
+   [
+    "Poke and fish",
+    [
+     "ono-seafood",
+     "maguro-brothers-waikiki",
+     "maguro-brothers-chinatown",
+     "tamuras-kaimuki",
+     "rys-poke-shack",
+     "alicias-market",
+     "poke-and-box",
+     "yamas-fish-market",
+     "morning-catch",
+     "nicos-pier-38",
+     "poke-stand-kakaako"
+    ]
+   ],
+   [
+    "Plate lunch and local",
+    [
+     "rainbow-drive-in",
+     "highway-inn-kakaako",
+     "helenas-hawaiian-food",
+     "giovannis-kakaako",
+     "giovannis-north-shore",
+     "amys-shrimp-poke-shack",
+     "romys-kahuku-prawns",
+     "peace-cafe",
+     "side-street-inn-kapahulu",
+     "tamashiro-market",
+     "house-of-wong",
+     "dumpling-factory",
+     "yakitori-glad",
+     "red-lobster-waikiki",
+     "moani-waikiki"
+    ]
+   ],
+   [
+    "The big dinner",
+    [
+     "mahina-and-suns",
+     "senia",
+     "la-mer",
+     "alan-wongs",
+     "the-pig-and-the-lady"
+    ]
+   ],
+   [
+    "Breakfast and bakeries",
+    [
+     "liliha-bakery",
+     "moena-cafe",
+     "koa-pancake-house",
+     "leonards-bakery",
+     "boots-and-kimos",
+     "eggs-n-things-eggspress",
+     "eggs-n-things-saratoga",
+     "eggs-n-things-ala-moana",
+     "hula-grill-waikiki"
+    ]
+   ],
+   [
+    "Shave ice",
+    [
+     "matsumoto-shave-ice",
+     "waiola-shave-ice-waiola-st",
+     "waiola-shave-ice-kapahulu",
+     "shimazu-store",
+     "island-vintage-shave-ice"
+    ]
+   ],
+   [
+    "Markets",
+    [
+     "kcc-farmers-market",
+     "kakaako-ward-village-market"
+    ]
+   ]
+  ],
+  "oahu-drink": [
+   [
+    "Tiki",
+    [
+     "royal-hawaiian-mai-tai-bar",
+     "tikis-grill-and-bar",
+     "la-mariana-sailing-club",
+     "skull-and-crown-trading-co",
+     "arnolds-beach-bar",
+     "bevy",
+     "tipsy-tiki",
+     "international-market-place",
+     "don-the-beachcomber-imp",
+     "kon-tiki-honolulu",
+     "tahitian-lanai"
+    ]
+   ],
+   [
+    "Bars",
+    [
+     "house-without-a-key",
+     "bar-leather-apron",
+     "hulas-bar-and-lei-stand",
+     "hau-tree-bar-hilton",
+     "hau-tree-kaimana",
+     "anyplace-cocktail-lounge",
+     "red-cafe",
+     "cafe-duck-butt",
+     "8-fat-fat-8",
+     "cafe-princess-pig",
+     "shinsho-tei",
+     "murphys-bar-and-grill",
+     "j-dolans",
+     "ep-bar",
+     "kelley-oneills",
+     "irish-rose-saloon",
+     "the-lei-stand",
+     "smiths-union-bar",
+     "tchin-tchin-bar",
+     "olohana-brewpub",
+     "salt-bar-and-kitchen"
+    ]
+   ]
+  ],
+  "oahu-music": [
+   [
+    "Music",
+    [
+     "rhc-kawika-trask-trio",
+     "rhc-puuhonua-trio",
+     "hawaii-theatre",
+     "john-denver-christmas",
+     "waikiki-shell",
+     "aloha-tower-stage",
+     "lewers-lounge",
+     "hulas-johnny-stahley-dec19",
+     "waitiki-7",
+     "dukes-waikiki",
+     "dukes-on-sunday-henry-kapono",
+     "kani-ka-pila-grille",
+     "maui-brewing-waikiki",
+     "blue-note-hawaii",
+     "blue-note-chico-bean",
+     "blue-note-liza-treyger",
+     "blue-note-chrisette-michele",
+     "blaisdell-a-perfect-circle",
+     "green-lady-tropical-jazz-tuesdays",
+     "empire-steakhouse-late-night-jazz",
+     "hawaiian-brians-slack-key-lounge",
+     "manifest",
+     "slack-key-leads-2026"
+    ]
+   ],
+   [
+    "Christmas",
+    [
+     "honolulu-city-lights",
+     "santas-village",
+     "festival-of-lights-boat-parade",
+     "twas-the-light-before-christmas-on-ice",
+     "rhc-weekly-holiday-show",
+     "waikiki-beach-walk-holiday-mele"
+    ]
+   ],
+   [
+    "Events",
+    [
+     "eddie-aikau-invitational",
+     "lexus-pipe-masters",
+     "vans-triple-crown",
+     "elf-in-concert",
+     "rhc-hula-kahiko",
+     "rhc-ukulele-lessons",
+     "rhc-hula-lessons",
+     "rhc-rooftop-stargazing",
+     "chinatown-first-friday"
+    ]
+   ]
+  ],
+  "oahu-luau": [
+   [
+    "Luaus",
+    [
+     "ahaaina-royal-hawaiian-luau",
+     "chiefs-luau",
+     "germaines-luau",
+     "ka-moana-luau",
+     "kaula-luau",
+     "paina-waikiki-luau",
+     "paradise-cove-luau"
+    ]
+   ]
+  ],
+  "oahu-stay": [
+   [
+    "Hotels",
+    [
+     "surfjack-hotel",
+     "the-laylow",
+     "hotel-renew",
+     "lotus-honolulu",
+     "waikiki-parc",
+     "the-modern-honolulu",
+     "waikiki-beachside-hostel",
+     "bposhtels"
+    ]
+   ]
+  ],
+  "kauai-see": [
+   [
+    "North shore",
+    [
+     "hanalei-town",
+     "hanalei-bay",
+     "hanalei-pier",
+     "waioli-huiia-church-mission-house",
+     "waipa-foundation-tours",
+     "kayak-hanalei",
+     "hanalei-surf-company",
+     "kilauea-point-nwr",
+     "secret-beach-kauapea",
+     "kaumumene-trail-hideaways",
+     "queens-bath",
+     "anini-beach-park",
+     "hanalei-princeville-viewpoints",
+     "wainiha",
+     "kilauea-town",
+     "blue-hawaiian-helicopters",
+     "jack-harter-helicopters"
+    ]
+   ],
+   [
+    "East side and Līhuʻe",
+    [
+     "kilohana-plantation",
+     "kauai-plantation-railway",
+     "kauai-safaris",
+     "kauai-museum",
+     "kalapaki-beach",
+     "hanamaulu-beach-park",
+     "fern-grotto",
+     "secret-falls-uluwehi",
+     "opaekaa-falls",
+     "wailua-falls",
+     "kamokila-hawaiian-village",
+     "lydgate-beach-park",
+     "ke-ala-hele-makalae",
+     "kealia-beach",
+     "kapaa-town",
+     "kuilau-trail"
+    ]
+   ],
+   [
+    "South shore",
+    [
+     "poipu-beach-park",
+     "brennecke-beach",
+     "keiki-cove",
+     "spouting-horn",
+     "mahaulepu-heritage-trail",
+     "allerton-garden",
+     "mcbryde-garden",
+     "tree-tunnel",
+     "old-koloa-town",
+     "koloa-landing",
+     "kauai-coffee"
+    ]
+   ],
+   [
+    "West side and Kōkeʻe",
+    [
+     "hanapepe-town",
+     "glass-beach",
+     "waimea-canyon-lookout",
+     "kokee-state-park",
+     "nualolo-trail",
+     "waimea-canyon-trail",
+     "iliau-nature-loop",
+     "pihea-trail",
+     "awaawapuhi-trail",
+     "kohua-ridge-trail",
+     "poomau-canyon-trail",
+     "kawaikoi-stream-trail",
+     "kokee-campground",
+     "puu-o-kila-kalalau-lookout",
+     "polihale-state-park",
+     "russian-fort-elizabeth",
+     "salt-pond-beach-park"
+    ]
+   ],
+   [
+    "Around the island",
+    [
+     "na-pali-coast-state-wilderness-park"
+    ]
+   ]
+  ],
+  "kauai-food": [
+   [
+    "North shore",
+    [
+     "hanalei-food-stands-trucks",
+     "tahiti-nui",
+     "hanalei-dolphin-restaurant",
+     "hanalei-dolphin-fish-market",
+     "bar-acuda",
+     "postcards-restaurant",
+     "hanalei-taro-juice",
+     "hanalei-bread-company",
+     "kilauea-bakery-pizza",
+     "kilauea-fish-market",
+     "big-nicks",
+     "java-kai",
+     "wishing-well-shave-ice",
+     "hanalei-gourmet",
+     "pizzetta",
+     "mediterranean-gourmet",
+     "princeville-center",
+     "haven-coffee-wainiha",
+     "one-hotel-dining",
+     "kauai-grill-st-regis",
+     "makana-terrace",
+     "hanalei-hale-halawai-market",
+     "kilauea-anaina-hou-market",
+     "foodland-princeville",
+     "big-save-hanalei"
+    ]
+   ],
+   [
+    "East side and Līhuʻe",
+    [
+     "plantation-house-gaylords",
+     "pono-market",
+     "fish-express",
+     "hamura-saimin",
+     "tip-top-cafe",
+     "kountry-kitchen",
+     "namaka-restaurant",
+     "dukes-kauai",
+     "hualanis",
+     "tiki-iniki",
+     "lava-lava-beach-club",
+     "kapaa-sunshine-market",
+     "coconut-marketplace-market",
+     "pau-hana-market",
+     "grove-farm-market",
+     "costco-lihue",
+     "safeway-lihue-kapaa",
+     "kukui-grove-center",
+     "koloa-rum-kilohana"
+    ]
+   ],
+   [
+    "South shore",
+    [
+     "merrimans-kauai",
+     "eating-house-1849",
+     "brenneckes-beach-broiler",
+     "tidepools",
+     "red-salt",
+     "keokis-paradise",
+     "living-foods",
+     "the-beach-house",
+     "rumfire",
+     "sheraton-poipu-dining",
+     "josselins"
+    ]
+   ],
+   [
+    "West side and Kōkeʻe",
+    [
+     "shrimp-station",
+     "kokee-lodge"
+    ]
+   ],
+   [
+    "Around the island",
+    []
+   ]
+  ],
+  "kauai-stay": [
+   [
+    "North shore",
+    [
+     "one-hotel-hanalei-bay",
+     "hanalei-bay-resort",
+     "cliffs-at-princeville",
+     "westin-princeville",
+     "hanalei-inn",
+     "north-shore-vacation-rentals"
+    ]
+   ],
+   [
+    "East side and Līhuʻe",
+    [
+     "iso-hotel",
+     "hilton-garden-inn-wailua-bay",
+     "aston-islander",
+     "plantation-hale-suites",
+     "kauai-shores-hotel",
+     "aloha-beach-resort",
+     "sheraton-coconut-beach",
+     "pono-kai-resort",
+     "kauai-beach-resort",
+     "garden-island-inn",
+     "kauai-inn",
+     "banyan-harbor-resort",
+     "kauai-palms-hotel"
+    ]
+   ],
+   [
+    "South shore",
+    [
+     "koa-kea",
+     "sheraton-kauai-resort",
+     "kiahuna-plantation",
+     "poipu-plantation"
+    ]
+   ],
+   [
+    "West side and Kōkeʻe",
+    [
+     "waimea-plantation-cottages"
+    ]
+   ],
+   [
+    "Around the island",
+    []
+   ]
+  ],
+  "kauai-luau": [
+   [
+    "Luaus",
+    [
+     "tahiti-nui-luau",
+     "smiths-luau",
+     "drums-and-dances-of-polynesia",
+     "luau-ka-hikina",
+     "luau-kalamaku",
+     "aulii-luau",
+     "havaiki-nui-luau",
+     "wailua-nui-luau",
+     "ahi-lele-fire-show"
+    ]
+   ],
+   [
+    "Music",
+    [
+     "welina-terrace"
+    ]
+   ]
+  ],
+  "xmas-dinners": [
+   [
+    "Dinners",
+    [
+     "one-kitchen-christmas-eve",
+     "one-kitchen-christmas-day",
+     "merrimans-holiday-prix-fixe",
+     "daybreak-christmas-brunch",
+     "naupaka-terrace-christmas-eve"
+    ]
+   ]
+  ],
+  "xmas-events": [
+   [
+    "Events",
+    [
+     "kukui-grove-light-show",
+     "waipa-christmas-craft-fair",
+     "lights-on-rice-parade",
+     "kauai-island-crafters-fair",
+     "henry-kapono-christmas-anaina-hou",
+     "hanapepe-art-night"
+    ]
+   ]
+  ],
+  "haena-places": [
+   [
+    "In the park",
+    [
+     "haena-state-park",
+     "kee-beach",
+     "kalalau-trail-to-hanakapiai",
+     "hanakapiai-falls",
+     "kalalau-trail-beyond-hanakapiai",
+     "kalalau-first-viewpoint",
+     "kaulu-o-laka",
+     "lohiau-house-platform",
+     "kee-honing-stones",
+     "kilioe",
+     "haena-loi-kalo",
+     "haena-wildlife",
+     "haena-beach-park",
+     "tunnels-beach",
+     "cannons-beach",
+     "maniniholo-dry-cave",
+     "waikanaloa-wet-cave",
+     "waikapalae-wet-cave",
+     "limahuli-garden",
+     "waioli-valley"
+    ]
+   ],
+   [
+    "On the way",
+    [
+     "waipa-park-and-ride",
+     "haena-shuttle",
+     "hanakapiai-beach",
+     "wainiha-bay",
+     "lumahai-beach",
+     "waipa-farmers-market",
+     "waipa-food-farm-tours",
+     "wainiha-country-market"
+    ]
+   ]
+  ],
+  "napali-boats": [
+   [
+    "Capt Andy's",
+    [
+     "capt-andys-star-scenic-sail",
+     "capt-andys-star-snorkel-bbq-sail",
+     "capt-andys-star-dinner-sunset-sail",
+     "capt-andys-raft-day-expedition",
+     "capt-andys-raft-whale-watch-snorkel",
+     "capt-andys-raft-cave-beach-landing-pm"
+    ]
+   ],
+   [
+    "Holo Holo",
+    [
+     "holo-holo-na-pali-snorkel-excursion",
+     "holo-holo-niihau-na-pali-snorkel-expedition",
+     "holo-holo-sunset-dinner-cruise"
+    ]
+   ],
+   [
+    "Makana",
+    [
+     "makana-na-pali-kai-iii",
+     "makana-amelia-k",
+     "makana-seiko-leialoha",
+     "makana-boat-makana"
+    ]
+   ],
+   [
+    "Na Pali Riders",
+    [
+     "na-pali-riders-sea-caves-snorkel",
+     "na-pali-riders-sea-caves-no-snorkel",
+     "na-pali-riders-private-charter"
+    ]
+   ],
+   [
+    "Kauai Sea Tours",
+    [
+     "kauai-sea-tours-deluxe-na-pali-snorkel-lucky-lady",
+     "kauai-sea-tours-luxury-na-pali-snorkel-lady-kailani",
+     "kauai-sea-tours-luxury-happy-hour-lady-kailani",
+     "kauai-sea-tours-whale-watching-imiloa",
+     "kauai-sea-tours-deluxe-na-pali-sunset-lucky-lady",
+     "kauai-sea-tours-raft-tours"
+    ]
+   ],
+   [
+    "Blue Dolphin",
+    [
+     "blue-dolphin-deluxe-snorkel",
+     "blue-dolphin-sunset-dinner",
+     "blue-dolphin-south-shore-whale-watch",
+     "blue-dolphin-raft-snorkel-2021"
+    ]
+   ],
+   [
+    "Others",
+    [
+     "blue-ocean-na-pali-explorer",
+     "na-pali-catamaran-hanalei",
+     "trilogy"
+    ]
+   ],
+   [
+    "Hanalei boats",
+    [
+     "hanalei-charters"
+    ]
+   ],
+   [
+    "Harbors",
+    [
+     "kikiaola-small-boat-harbor",
+     "hanalei-bay-departures"
+    ]
+   ]
+  ],
+  "getting-places": [
+   [
+    "Oʻahu",
+    [
+     "hnl-waikiki-rideshare",
+     "hnl-waikiki-taxi",
+     "hnl-shared-shuttle",
+     "thebus",
+     "ford-island-shuttle",
+     "biki-bikes",
+     "waikiki-trolley-green-line",
+     "oahu-rental-car",
+     "waikiki-hotel-parking",
+     "fort-derussy-parking",
+     "royal-hawaiian-center-parking",
+     "international-market-place-parking",
+     "honolulu-zoo-meters",
+     "fasi-municipal-lot",
+     "north-shore-driving",
+     "southwest-hnl-lih"
+    ]
+   ],
+   [
+    "Kauaʻi",
+    [
+     "hanalei-colony-resort",
+     "bike-doktor",
+     "lihue-airport",
+     "rental-car-lih",
+     "gas-lihue",
+     "kauai-bus"
+    ]
+   ]
+  ]
+ },
+ "leads": {
+  "kauai-stay": "Sleep on the north shore the night of Dec 22, so Waipā is 10 to 15 minutes away in the morning instead of 50 to 80. The research suggests three nights north, then the east side, with the last night within 20 minutes of the airport.",
+  "napali-boats": "Prices are per adult before tax. Every December schedule is the captain's call on the morning.",
+  "oahu-food": "Monday is the day most of these take off. Ono Seafood, La Mer and Alan Wong's are among the places closed Dec 21.",
+  "xmas-dinners": "1 Kitchen at the 1 Hotel Hanalei Bay is the one Christmas dinner with dates on its own page."
+ },
+ "advisory_sources": [
+  "https://adventureinhawaii.com/kauai/blue-ocean-adventures",
+  "https://beatofhawaii.com/71-rescues-on-one-hawaii-trail-this-year-what-happens-next/",
+  "https://beatofhawaii.com/is-kauai-ready-for-visitors-right-now/",
+  "https://beatofhawaii.com/kalalau-trail-open-or-closed-hawaii-says-both/",
+  "https://beatofhawaii.com/na-pali-tours-upended-as-two-kauai-harbors-stay-closed/",
+  "https://beatofhawaii.com/poipu-visitors-are-finding-recovery-and-devastation-side-by-side/",
+  "https://bitessightsflights.com/kauai-closures/",
+  "https://cocowire.com",
+  "https://content.govdelivery.com/accounts/HIKAUAICOUNTY/bulletins/42d82a8",
+  "https://content.govdelivery.com/accounts/HIKAUAICOUNTY/bulletins/434e257",
+  "https://dlnr.hawaii.gov/?p=37709",
+  "https://dlnr.hawaii.gov/?p=37816",
+  "https://dlnr.hawaii.gov/blog/2026/04/11/nr26-43/",
+  "https://dlnr.hawaii.gov/dobor/kikiaola-small-boat-harbor/",
+  "https://dlnr.hawaii.gov/dsp/announcements/reopening-of-ha%CA%BBena-state-park-and-napali-coast-state-wilderness-park/",
+  "https://dlnr.hawaii.gov/dsp/files/2022/12/Wahi-Pana-brochure-1.pdf",
+  "https://dlnr.hawaii.gov/dsp/hiking/kauai/",
+  "https://dlnr.hawaii.gov/dsp/important-park-notices",
+  "https://dlnr.hawaii.gov/dsp/parks/Kauai/haena-state-park/",
+  "https://dlnr.hawaii.gov/dsp/parks/kauai/napali-coast-state-wilderness-park/boating/",
+  "https://dlnr.hawaii.gov/dsp/parks/kauai/polihale-state-park",
+  "https://dlnr.hawaii.gov/dsp/parks/kauai/wailua-river-state-park/",
+  "https://forecast.weather.gov/MapClick.php?lat=22.2036&lon=-159.5023",
+  "https://forecast.weather.gov/product.php?site=HFO&issuedby=HFO&product=CWF",
+  "https://forecast.weather.gov/product.php?site=HFO&issuedby=HFO&product=SRF",
+  "https://gohaena.com",
+  "https://gohaena.com/info-faqs/",
+  "https://governor.hawaii.gov/?p=11942",
+  "https://hawaii-guide-com.pages.dev/blog/hawaii-car-break-in-prevention-summer-2026",
+  "https://hawaii.com/kauai/things-to-do/boat-tours",
+  "https://hawaii.com/reef-safe-sunscreen/",
+  "https://hawaiihumpbackwhale.noaa.gov/protect/regulations.html",
+  "https://hawaiinewsnow.com/2026/12/01/coast-guard-assists-swimmers-distress-off-kauai-beach",
+  "https://health.hawaii.gov/docd/?p=7524",
+  "https://helenashawaiianfood.com",
+  "https://hidot.hawaii.gov/?p=18093",
+  "https://hidot.hawaii.gov/?p=18444",
+  "https://hidot.hawaii.gov/highways/24-7-single-lane-closure-on-kuhio-highway-route-560-near-lumaha%ca%bbi/",
+  "https://hidot.hawaii.gov/highways/roadwork/",
+  "https://hidot.hawaii.gov/highways/roadwork/kauai/",
+  "https://holoholocharters.com/blog/niihau-forbidden-island/",
+  "https://holoholocharters.com/faq/",
+  "https://honolulumuseum.org/visit",
+  "https://kauai.gov/government/departments-agencies/planning/transient-vacation-rentals",
+  "https://kauaitourguy.com/should-you-still-come-to-kauai-after-hurricane-lowell/",
+  "https://makanacharters.com/about/faq/",
+  "https://manoa.hawaii.edu/lyon/homepage/lyon-calendar-of-events-and-closures/",
+  "https://manoa.hawaii.edu/lyon/visit/visit-lyon",
+  "https://oceansafety.hawaii.gov/hawaiis-surf-seasons/",
+  "https://safebeachday.com/county/kauai",
+  "https://skullandcrowntrading.com",
+  "https://stormsurf.com/page2/forecast/shortcast/hawaii.html",
+  "https://sunrisesunset.io/us/hawaii/honolulu/2026/",
+  "https://tablejourney.com/united-states/honolulu/nightlife/bar-leather-apron-speakeasy/",
+  "https://tgftp.nws.noaa.gov/data/raw/fz/fzhw52.phfo.srf.hfo.txt",
+  "https://thegardenisland.com/2026/12/08/breaking-news/high-surf-warning-extended-through-wednesday",
+  "https://theoahuist.com/blog/paradise-cove-closed-after-47-years-what-replaced-it-isnt-on-the-same-land",
+  "https://weather.gov/hfo",
+  "https://www.expedia.com/Waikiki-Honolulu-Hotels-Adults-Only-Resorts.0-n6048741-0-tAdultsOnlyResorts.Travel-Guide-Filter-Hotels",
+  "https://www.fisheries.noaa.gov/action/final-rule-prohibit-swimming-and-approaching-hawaiian-spinner-dolphins",
+  "https://www.flyusi.org/guides/drone-laws/hawaii?hsLang=en-us",
+  "https://www.fws.gov/refuge/kilauea-point/visit-us",
+  "https://www.gohaena.com",
+  "https://www.gohawaii.com/es/node/7",
+  "https://www.gohawaii.com/islands/kauai/regions/north-shore/hanalei-town",
+  "https://www.halekulani.com/dining/la-mer/",
+  "https://www.hawaii-guide.com/kauai/beaches/haena_beach_park",
+  "https://www.hawaiinewsnow.com/2026/02/20/frustrations-aired-proposed-permanent-parking-ban-lanikai/",
+  "https://www.hawaiinewsnow.com/2026/06/01/hawaiis-oldest-bar-closes-chinatown-after-92-years/?outputType=amp",
+  "https://www.hawaiinewsnow.com/2026/08/05/hanauma-bay-closure-extended-additional-repairs/",
+  "https://www.hawaiinewsnow.com/2026/08/29/hurricane-lala-crop-damage-triggers-food-shortages-hawaii-restaurants/",
+  "https://www.hawaiinewsnow.com/2026/09/09/severe-storm-damage-shuts-down-major-kauai-highways-roads/",
+  "https://www.hawaiinewsnow.com/2026/09/10/visitors-asked-stay-away-kauai-now-during-hurricane-lowell-recovery/",
+  "https://www.hawaiinewsnow.com/2026/09/17/active-disaster-zone-kauais-mayor-urges-visitors-stay-away-north-shore-amid-storm-recovery/",
+  "https://www.hawaiinewsnow.com/2026/09/17/dlnr-lands-kauai-closed-foreseeable-future-due-storm-damage/",
+  "https://www.hawaiinewsnow.com/2026/09/20/dlnr-begins-reopening-select-kauai-lands-after-hurricane-lowell/",
+  "https://www.hawaiinewsnow.com/2026/10/01/kuhio-highway-near-hanalei-bridge-closed-due-flooding/",
+  "https://www.hawaiinewsnow.com/2026/10/02/kuhio-highway-near-hanalei-bridge-reopened-after-flooding/",
+  "https://www.hawaiinewsnow.com/2026/10/02/poipu-resort-recovery-major-resort-vacation-rentals-face-extensive-damage-hurricane-lowell/",
+  "https://www.hawaiinewsnow.com/2026/10/03/launch-ramp-port-allen-small-boat-harbor-reopens/",
+  "https://www.hawaiinewsnow.com/2026/10/03/wainiha-residents-really-afraid-future-storm-impacts-after-lowell-devours-sandbar/",
+  "https://www.hawaiinewsnow.com/2026/10/14/haena-state-park-reopen-oct-15-after-hurricane-lowell-closure/",
+  "https://www.hawaiinewsnow.com/2026/10/30/hurricanes-deliver-140m-blow-hawaii-tourism/",
+  "https://www.hawaiinewsnow.com/2026/11/09/kokee-waimea-canyon-state-parks-reopen-after-hurricane-lowell-damage/",
+  "https://www.hawaiinewsnow.com/2026/11/27/high-surf-keeps-oahu-lifeguards-busy-along-north-west-shores/",
+  "https://www.hawaiinewsnow.com/2026/12/07/high-surf-warning-issued-kauai-niihau-with-waves-up-40-feet-expected/",
+  "https://www.hawaiinewsnow.com/2026/12/07/high-surf-warning-issued-most-north-west-shores-xl-swell/",
+  "https://www.hawaiinewsnow.com/2026/12/07/kaena-point-state-parks-keawaula-section-closes-due-high-surf/",
+  "https://www.hawaiinewsnow.com/video/2026/12/09/first-alert-weather-days-extended-strong-winds-surf-fire-weather-threat/",
+  "https://www.hawaiipublicradio.org/local-news/2026-04-13/highway-lane-closure-near-waimea-bay-could-last-months",
+  "https://www.hawaiipublicradio.org/local-news/2026-09-23/websites-share-whats-open-and-still-closed-on-kauai-after-hurricane",
+  "https://www.hawaiipublicradio.org/text/local-news/2026-09-23/websites-share-whats-open-and-still-closed-on-kauai-after-hurricane",
+  "https://www.honolulu.gov/dpr/hanauma-bay-nature-preserve/",
+  "https://www.honolulu.gov/dts/kailua-and-lanikai-parking-restrictions-implemented-for-christmas-and-new-years-day-weekends/",
+  "https://www.honolulumagazine.com/?p=855220",
+  "https://www.iolanipalace.org/visit/hours/",
+  "https://www.kauai.gov/County-Press-Releases/7-p.m-Aug.-16-County-of-Kaua%E2%80%98i-Tropical-Storm-Lala-Update-2026",
+  "https://www.kauai.gov/County-Press-Releases/Access-gate-to-Queen%E2%80%99s-Bath-closed-through-winter-2025",
+  "https://www.kauai.gov/County-Press-Releases/Dozens-of-hikers-shelter-in-place-overnight-hike-out-of-Kalalau-Trail-Friday-morning-2025",
+  "https://www.kauai.gov/County-Press-Releases/Kauaʻi-Fire-Department-rescue-injured-visitor-on-Kalalau-Trail-Wednesday-07.16.26",
+  "https://www.kauai.gov/County-Press-Releases/Kaua‘i-Fire-Department-rescues-hiker-on-Hanakapi‘ai-Trail-on-Saturday-10.19.25",
+  "https://www.kauai.gov/County-Press-Releases/Kaua‘i-Fire-Department-rescues-hiking-party-from-Kalalau-Trail-Saturday-Feb.-28-2026",
+  "https://www.kauai.gov/County-Press-Releases/Officials-advise-no-swimming-ocean-activities-at-Hā‘ena-Beach-Park-due-to-shark-sighting",
+  "https://www.kauai.gov/County-Press-Releases/Officials-advise-no-swimming-ocean-activities-on-north-facing-shores-2026",
+  "https://www.kauai.gov/County-Press-Releases/Officials-advise-no-swimming-ocean-activities-on-north-facing-shores-Jan.-12-2026",
+  "https://www.kauai.gov/County-Press-Releases/Officials-advise-no-swimming-ocean-activities-on-north-facing-shores-Nov-30-2025",
+  "https://www.kauai.gov/Government/Departments-Agencies/Parks-Recreation",
+  "https://www.kilohanakauai.com",
+  "https://www.ksat.com/news/2026/09/11/tourists-should-skip-kauai-for-now-as-it-recovers-from-hurricane-lowell-officials-say/",
+  "https://www.law.cornell.edu/regulations/hawaii/Haw-Code-R-SS-13-256-41",
+  "https://www.napali.com/raft/day/",
+  "https://www.nps.gov/perl/faq-s.htm",
+  "https://www.nps.gov/perl/planyourvisit/basicinfo.htm",
+  "https://www.nps.gov/perl/uss-arizona-memorial-programs.htm",
+  "https://www.openkauai.org",
+  "https://www.staradvertiser.com/2026/09/12/hawaii-news/lowell-aftermath-hotel-damage-visitor-alerts-disrupting-kauai-tourism/",
+  "https://www.staradvertiser.com/2026/10/14/breaking-news/haena-state-park-reopened-today-for-day-hikers/",
+  "https://www.staradvertiser.com/2026/10/30/hawaii-news/hurricane-fallout-batters-kauai-tourism-weighs-on-statewide-visitor-numbers/",
+  "https://www.staradvertiser.com/2026/11/14/breaking-news/kauai-firefighters-rescue-injured-hikers-from-kalalau-trail/",
+  "https://www.thegardenisland.com/2026/12/03/breaking-news/restrictions-to-ocean-activities-continue-through-friday/",
+  "https://www.thegardenisland.com/2026/12/06/hawaii-news/road-closures-for-the-week-of-december-5-11/",
+  "https://www.thegardenisland.com/?p=424831",
+  "https://www.thegardenisland.com/?p=426444",
+  "https://www.thegardenisland.com/?p=427961"
+ ],
+ "cards": {
+  "oahu-see": [
+   "hanauma-bay-nature-preserve",
+   "diamond-head-state-monument",
+   "uss-arizona-memorial",
+   "iolani-palace",
+   "ala-moana-beach-park",
+   "battleship-missouri-memorial",
+   "bishop-museum",
+   "byodo-in-temple",
+   "chinatown-kakaako-murals",
+   "foster-botanical-garden",
+   "haleiwa-alii-beach-park",
+   "halona-blowhole-cove",
+   "honolulu-museum-of-art",
+   "hulas-catamaran-cruise",
+   "kaena-point-keawaula",
+   "kualoa-ranch",
+   "lanikai-kailua-beach-park",
+   "lyon-arboretum",
+   "makapuu-beach-tide-pools",
+   "makapuu-point-lighthouse-trail",
+   "manoa-falls-trail",
+   "pearl-harbor-aviation-museum",
+   "puu-o-mahuka-heiau",
+   "sharks-cove-three-tables",
+   "sunset-beach-banzai-pipeline",
+   "uss-bowfin",
+   "wahiawa-freshwater",
+   "waikiki-aquarium",
+   "waikiki-beach",
+   "waimea-bay",
+   "waimea-valley",
+   "whale-watching-oahu"
+  ],
+  "oahu-music": [
+   "twas-the-light-before-christmas-on-ice",
+   "blaisdell-a-perfect-circle",
+   "aloha-tower-stage",
+   "blue-note-hawaii",
+   "blue-note-chico-bean",
+   "chinatown-first-friday",
+   "blue-note-chrisette-michele",
+   "dukes-waikiki",
+   "dukes-on-sunday-henry-kapono",
+   "eddie-aikau-invitational",
+   "empire-steakhouse-late-night-jazz",
+   "festival-of-lights-boat-parade",
+   "elf-in-concert",
+   "hawaii-theatre",
+   "hawaiian-brians-slack-key-lounge",
+   "honolulu-city-lights",
+   "john-denver-christmas",
+   "hulas-johnny-stahley-dec19",
+   "kani-ka-pila-grille",
+   "lewers-lounge",
+   "lexus-pipe-masters",
+   "blue-note-liza-treyger",
+   "manifest",
+   "maui-brewing-waikiki",
+   "rhc-hula-kahiko",
+   "rhc-hula-lessons",
+   "rhc-kawika-trask-trio",
+   "rhc-puuhonua-trio",
+   "rhc-rooftop-stargazing",
+   "rhc-weekly-holiday-show",
+   "rhc-ukulele-lessons",
+   "santas-village",
+   "slack-key-leads-2026",
+   "waitiki-7",
+   "green-lady-tropical-jazz-tuesdays",
+   "vans-triple-crown",
+   "waikiki-beach-walk-holiday-mele",
+   "waikiki-shell"
+  ],
+  "oahu-food": [
+   "alan-wongs",
+   "alicias-market",
+   "amys-shrimp-poke-shack",
+   "boots-and-kimos",
+   "eggs-n-things-ala-moana",
+   "eggs-n-things-saratoga",
+   "eggs-n-things-eggspress",
+   "giovannis-north-shore",
+   "giovannis-kakaako",
+   "helenas-hawaiian-food",
+   "highway-inn-kakaako",
+   "hula-grill-waikiki",
+   "island-vintage-shave-ice",
+   "kcc-farmers-market",
+   "kakaako-ward-village-market",
+   "koa-pancake-house",
+   "la-mer",
+   "leonards-bakery",
+   "liliha-bakery",
+   "maguro-brothers-chinatown",
+   "maguro-brothers-waikiki",
+   "mahina-and-suns",
+   "matsumoto-shave-ice",
+   "moena-cafe",
+   "morning-catch",
+   "nicos-pier-38",
+   "ono-seafood",
+   "peace-cafe",
+   "poke-and-box",
+   "rainbow-drive-in",
+   "romys-kahuku-prawns",
+   "rys-poke-shack",
+   "senia",
+   "shimazu-store",
+   "tamuras-kaimuki",
+   "the-pig-and-the-lady",
+   "waiola-shave-ice-kapahulu",
+   "waiola-shave-ice-waiola-st",
+   "yamas-fish-market",
+   "dumpling-factory",
+   "house-of-wong",
+   "moani-waikiki",
+   "poke-stand-kakaako",
+   "red-lobster-waikiki",
+   "side-street-inn-kapahulu",
+   "tamashiro-market",
+   "yakitori-glad"
+  ],
+  "oahu-luau": [
+   "chiefs-luau",
+   "germaines-luau",
+   "ka-moana-luau",
+   "kaula-luau",
+   "paina-waikiki-luau",
+   "ahaaina-royal-hawaiian-luau",
+   "paradise-cove-luau"
+  ],
+  "oahu-stay": [
+   "bposhtels",
+   "hotel-renew",
+   "lotus-honolulu",
+   "the-laylow",
+   "the-modern-honolulu",
+   "surfjack-hotel",
+   "waikiki-beachside-hostel",
+   "waikiki-parc"
+  ],
+  "getting-places": [
+   "bike-doktor",
+   "biki-bikes",
+   "fasi-municipal-lot",
+   "ford-island-shuttle",
+   "fort-derussy-parking",
+   "gas-lihue",
+   "hanalei-colony-resort",
+   "honolulu-zoo-meters",
+   "international-market-place-parking",
+   "kauai-bus",
+   "lihue-airport",
+   "north-shore-driving",
+   "oahu-rental-car",
+   "rental-car-lih",
+   "royal-hawaiian-center-parking",
+   "hnl-shared-shuttle",
+   "southwest-hnl-lih",
+   "hnl-waikiki-taxi",
+   "thebus",
+   "hnl-waikiki-rideshare",
+   "waikiki-trolley-green-line",
+   "waikiki-hotel-parking"
+  ],
+  "oahu-drink": [
+   "8-fat-fat-8",
+   "anyplace-cocktail-lounge",
+   "arnolds-beach-bar",
+   "bar-leather-apron",
+   "bevy",
+   "cafe-duck-butt",
+   "cafe-princess-pig",
+   "ep-bar",
+   "hau-tree-kaimana",
+   "hau-tree-bar-hilton",
+   "house-without-a-key",
+   "hulas-bar-and-lei-stand",
+   "international-market-place",
+   "irish-rose-saloon",
+   "j-dolans",
+   "kelley-oneills",
+   "la-mariana-sailing-club",
+   "murphys-bar-and-grill",
+   "red-cafe",
+   "royal-hawaiian-mai-tai-bar",
+   "shinsho-tei",
+   "skull-and-crown-trading-co",
+   "the-lei-stand",
+   "tikis-grill-and-bar",
+   "tipsy-tiki",
+   "don-the-beachcomber-imp",
+   "kon-tiki-honolulu",
+   "olohana-brewpub",
+   "salt-bar-and-kitchen",
+   "smiths-union-bar",
+   "tahitian-lanai",
+   "tchin-tchin-bar"
+  ],
+  "haena-places": [
+   "haena-shuttle",
+   "waipa-park-and-ride",
+   "haena-state-park",
+   "kalalau-trail-to-hanakapiai",
+   "hanakapiai-beach",
+   "kee-beach",
+   "cannons-beach",
+   "hanakapiai-falls",
+   "haena-beach-park",
+   "kalalau-first-viewpoint",
+   "kaulu-o-laka",
+   "kilioe",
+   "kee-honing-stones",
+   "limahuli-garden",
+   "lohiau-house-platform",
+   "haena-loi-kalo",
+   "lumahai-beach",
+   "maniniholo-dry-cave",
+   "tunnels-beach",
+   "waikanaloa-wet-cave",
+   "waikapalae-wet-cave",
+   "wainiha-bay",
+   "wainiha-country-market",
+   "waipa-farmers-market",
+   "waipa-food-farm-tours",
+   "waioli-valley",
+   "haena-wildlife",
+   "kalalau-trail-beyond-hanakapiai"
+  ],
+  "napali-boats": [
+   "blue-dolphin-south-shore-whale-watch",
+   "blue-dolphin-deluxe-snorkel",
+   "blue-dolphin-raft-snorkel-2021",
+   "blue-dolphin-sunset-dinner",
+   "blue-ocean-na-pali-explorer",
+   "capt-andys-raft-cave-beach-landing-pm",
+   "capt-andys-raft-day-expedition",
+   "capt-andys-raft-whale-watch-snorkel",
+   "capt-andys-star-dinner-sunset-sail",
+   "capt-andys-star-scenic-sail",
+   "capt-andys-star-snorkel-bbq-sail",
+   "hanalei-bay-departures",
+   "hanalei-charters",
+   "holo-holo-na-pali-snorkel-excursion",
+   "holo-holo-niihau-na-pali-snorkel-expedition",
+   "holo-holo-sunset-dinner-cruise",
+   "kauai-sea-tours-deluxe-na-pali-snorkel-lucky-lady",
+   "kauai-sea-tours-deluxe-na-pali-sunset-lucky-lady",
+   "kauai-sea-tours-luxury-happy-hour-lady-kailani",
+   "kauai-sea-tours-luxury-na-pali-snorkel-lady-kailani",
+   "kauai-sea-tours-whale-watching-imiloa",
+   "kauai-sea-tours-raft-tours",
+   "kikiaola-small-boat-harbor",
+   "makana-amelia-k",
+   "makana-na-pali-kai-iii",
+   "makana-seiko-leialoha",
+   "makana-boat-makana",
+   "na-pali-catamaran-hanalei",
+   "na-pali-riders-sea-caves-no-snorkel",
+   "na-pali-riders-sea-caves-snorkel",
+   "na-pali-riders-private-charter",
+   "trilogy"
+  ],
+  "kauai-see": [
+   "allerton-garden",
+   "anini-beach-park",
+   "awaawapuhi-trail",
+   "blue-hawaiian-helicopters",
+   "brennecke-beach",
+   "fern-grotto",
+   "glass-beach",
+   "hanalei-bay",
+   "hanalei-pier",
+   "hanalei-surf-company",
+   "hanalei-town",
+   "hanalei-princeville-viewpoints",
+   "hanamaulu-beach-park",
+   "hanapepe-town",
+   "iliau-nature-loop",
+   "jack-harter-helicopters",
+   "kalapaki-beach",
+   "kamokila-hawaiian-village",
+   "kapaa-town",
+   "kauai-safaris",
+   "kauai-coffee",
+   "kauai-museum",
+   "kauai-plantation-railway",
+   "kaumumene-trail-hideaways",
+   "kayak-hanalei",
+   "ke-ala-hele-makalae",
+   "kealia-beach",
+   "keiki-cove",
+   "kilohana-plantation",
+   "koloa-landing",
+   "kilauea-point-nwr",
+   "kilauea-town",
+   "kokee-state-park",
+   "lydgate-beach-park",
+   "mahaulepu-heritage-trail",
+   "mcbryde-garden",
+   "nualolo-trail",
+   "old-koloa-town",
+   "opaekaa-falls",
+   "pihea-trail",
+   "poipu-beach-park",
+   "polihale-state-park",
+   "puu-o-kila-kalalau-lookout",
+   "queens-bath",
+   "russian-fort-elizabeth",
+   "salt-pond-beach-park",
+   "secret-beach-kauapea",
+   "spouting-horn",
+   "tree-tunnel",
+   "wailua-falls",
+   "waimea-canyon-lookout",
+   "waimea-canyon-trail",
+   "wainiha",
+   "waipa-foundation-tours",
+   "waioli-huiia-church-mission-house",
+   "kawaikoi-stream-trail",
+   "kohua-ridge-trail",
+   "kuilau-trail",
+   "kokee-campground",
+   "na-pali-coast-state-wilderness-park",
+   "poomau-canyon-trail",
+   "secret-falls-uluwehi"
+  ],
+  "kauai-food": [
+   "one-hotel-dining",
+   "bar-acuda",
+   "big-nicks",
+   "big-save-hanalei",
+   "brenneckes-beach-broiler",
+   "costco-lihue",
+   "dukes-kauai",
+   "eating-house-1849",
+   "fish-express",
+   "foodland-princeville",
+   "grove-farm-market",
+   "hamura-saimin",
+   "hanalei-bread-company",
+   "hanalei-dolphin-fish-market",
+   "hanalei-dolphin-restaurant",
+   "hanalei-gourmet",
+   "hanalei-taro-juice",
+   "hanalei-food-stands-trucks",
+   "hanalei-hale-halawai-market",
+   "hualanis",
+   "java-kai",
+   "josselins",
+   "coconut-marketplace-market",
+   "kapaa-sunshine-market",
+   "kauai-grill-st-regis",
+   "keokis-paradise",
+   "koloa-rum-kilohana",
+   "kountry-kitchen",
+   "kukui-grove-center",
+   "kilauea-bakery-pizza",
+   "kilauea-fish-market",
+   "kilauea-anaina-hou-market",
+   "kokee-lodge",
+   "lava-lava-beach-club",
+   "living-foods",
+   "makana-terrace",
+   "mediterranean-gourmet",
+   "merrimans-kauai",
+   "namaka-restaurant",
+   "pau-hana-market",
+   "pizzetta",
+   "plantation-house-gaylords",
+   "pono-market",
+   "postcards-restaurant",
+   "princeville-center",
+   "red-salt",
+   "rumfire",
+   "safeway-lihue-kapaa",
+   "sheraton-poipu-dining",
+   "shrimp-station",
+   "tahiti-nui",
+   "the-beach-house",
+   "tidepools",
+   "tiki-iniki",
+   "tip-top-cafe",
+   "wishing-well-shave-ice",
+   "haven-coffee-wainiha"
+  ],
+  "kauai-luau": [
+   "smiths-luau",
+   "ahi-lele-fire-show",
+   "aulii-luau",
+   "drums-and-dances-of-polynesia",
+   "havaiki-nui-luau",
+   "luau-ka-hikina",
+   "luau-kalamaku",
+   "tahiti-nui-luau",
+   "wailua-nui-luau",
+   "welina-terrace"
+  ],
+  "xmas-dinners": [
+   "one-kitchen-christmas-eve",
+   "one-kitchen-christmas-day",
+   "merrimans-holiday-prix-fixe",
+   "daybreak-christmas-brunch",
+   "naupaka-terrace-christmas-eve"
+  ],
+  "xmas-events": [
+   "hanapepe-art-night",
+   "henry-kapono-christmas-anaina-hou",
+   "kauai-island-crafters-fair",
+   "kukui-grove-light-show",
+   "lights-on-rice-parade",
+   "waipa-christmas-craft-fair"
+  ],
+  "kauai-stay": [
+   "one-hotel-hanalei-bay",
+   "aloha-beach-resort",
+   "aston-islander",
+   "banyan-harbor-resort",
+   "garden-island-inn",
+   "hanalei-bay-resort",
+   "hanalei-inn",
+   "hilton-garden-inn-wailua-bay",
+   "kauai-beach-resort",
+   "kauai-inn",
+   "kauai-palms-hotel",
+   "kauai-shores-hotel",
+   "kiahuna-plantation",
+   "koa-kea",
+   "north-shore-vacation-rentals",
+   "plantation-hale-suites",
+   "poipu-plantation",
+   "pono-kai-resort",
+   "sheraton-coconut-beach",
+   "sheraton-kauai-resort",
+   "cliffs-at-princeville",
+   "iso-hotel",
+   "waimea-plantation-cottages",
+   "westin-princeville"
+  ]
+ }
+}

@@ -496,3 +496,54 @@ a.src, .src-list a, .src { font-size: 16px !important; min-height: 32px; line-he
   --c-w1: var(--wsp-pink-60); --c-w1-ink: var(--wsp-paper-5); --c-w2: var(--wsp-ink-90); --c-w2-ink: var(--wsp-paper-5); }
 #scene-kauai { --lab-ink: var(--wsp-green-60); clip-path: polygon(0 var(--c), 100% 0, 100% calc(100% - var(--c) * 1.1), 0 calc(100% - var(--c) * .3)); }
 :root { --chip-kauai: var(--wsp-green-50); }
+
+/* ---------- Dec 19 to 29: the new chapters ---------- */
+.scene[data-chapter="trip"]   { --ground: var(--wsp-teal-80); --c-title: var(--wsp-paper-5); --c-shadow: var(--wsp-orange-50);
+  --c-w1: var(--wsp-ink-90); --c-w1-ink: var(--wsp-paper-5); --c-w2: var(--wsp-pink-60); --c-w2-ink: var(--wsp-paper-5); }
+.scene[data-chapter="haena"]  { --ground: var(--wsp-green-60); --c-title: var(--wsp-paper-5); --c-shadow: var(--wsp-gold-30);
+  --c-w1: var(--wsp-teal-80); --c-w1-ink: var(--wsp-paper-5); --c-w2: var(--wsp-ink-90); --c-w2-ink: var(--wsp-paper-5); }
+.scene[data-chapter="napali"] { --ground: var(--wsp-teal-40); --c-title: var(--wsp-paper-5); --c-shadow: var(--wsp-teal-90);
+  --c-w1: var(--wsp-teal-80); --c-w1-ink: var(--wsp-paper-5); --c-w2: var(--wsp-ink-90); --c-w2-ink: var(--wsp-paper-5); }
+.scene[data-chapter="oahu"]   { --ground: var(--wsp-orange-50); --c-title: var(--wsp-paper-5); --c-shadow: var(--wsp-ink-90);
+  --c-w1: var(--wsp-ink-90); --c-w1-ink: var(--wsp-paper-5); --c-w2: var(--wsp-pink-60); --c-w2-ink: var(--wsp-paper-5); }
+#scene-trip   { --lab-ink: var(--wsp-teal-80);  clip-path: polygon(0 calc(var(--c) * .3), 100% var(--c), 100% calc(100% - var(--c) * .7), 52% 100%, 0 calc(100% - var(--c) * .7)); }
+#scene-haena  { --lab-ink: var(--wsp-green-60); clip-path: polygon(0 calc(var(--c) * .9), 100% calc(var(--c) * .15), 100% calc(100% - var(--c) * .8), 0 100%); }
+#scene-napali { --lab-ink: var(--wsp-teal-70);  clip-path: polygon(0 var(--c), 100% 0, 100% calc(100% - var(--c) * 1.3), 0 calc(100% - var(--c) * .2)); }
+#scene-oahu   { --lab-ink: var(--wsp-orange-60); clip-path: polygon(0 calc(var(--c) * .5), 100% 0, 100% calc(100% - var(--c) * 1.2), 50% 100%, 0 calc(100% - var(--c) * 1.2)); }
+:root { --chip-trip: var(--wsp-teal-80); --chip-haena: var(--wsp-green-60); --chip-napali: var(--wsp-teal-40); --chip-oahu: var(--wsp-orange-50); --chip-kauai: var(--wsp-green-50); }
+.mega-cat[data-chapter-link="trip"] .mega-chip { box-shadow: inset 0 0 0 2px var(--wsp-paper-5); clip-path: none; }
+
+/* the day tabs: where you are, the plan, what's shut */
+.day-intro, .card-lead { margin: 0 0 12px; }
+.days .tabs { flex-wrap: wrap; }
+.day-where { margin: 14px 0 8px; font: 600 20px/1.3 var(--pds-font-sans); color: var(--wsp-ink-90); }
+.day-isle { display: inline-block; margin-right: 8px; padding: 2px 8px; background: var(--wsp-teal-80); color: var(--wsp-paper-5); font: 600 14px/1.5 var(--pds-font-mono); letter-spacing: .04em; text-transform: uppercase; vertical-align: 2px; }
+.day-list, .tt { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.day-list li, .tt li { display: grid; grid-template-columns: 5.6em 1fr; gap: 10px; align-items: start; font: 400 18px/1.45 var(--pds-font-sans); color: var(--wsp-ink-90); }
+.day-list li:not(:has(.day-t)) .day-x { grid-column: 1 / -1; }
+.day-t, .tt-t { font: 600 15px/1.6 var(--pds-font-mono); color: var(--wsp-teal-70); }
+.day-list li.key .day-x, .tt li.key .tt-x b { background: linear-gradient(transparent 62%, var(--wsp-gold-30) 62%); }
+.day-x .link-pill, .tt-x .link-pill { margin: 6px 6px 0 0; }
+.day-closed { margin: 14px 0 0; padding: 10px 12px; background: var(--wsp-paper-20); border-left: 6px solid var(--wsp-orange-60); font: 400 17px/1.45 var(--pds-font-sans); color: var(--wsp-ink-90); }
+.first-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.first-list li { display: grid; grid-template-columns: minmax(8em, 11em) 1fr; gap: 12px; font: 400 18px/1.45 var(--pds-font-sans); color: var(--wsp-ink-90); }
+.first-by { font: 600 15px/1.6 var(--pds-font-mono); color: var(--wsp-pink-60); }
+.first-list li.is-gone { opacity: .55; }
+.calls { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; font: 400 17px/1.45 var(--pds-font-sans); color: var(--wsp-ink-90); }
+.calls li { display: grid; gap: 2px; }
+.call-c { font: 500 16px/1.4 var(--pds-font-mono); }
+.call-c a { color: var(--wsp-teal-70); }
+.bring { margin: 0 0 6px; padding-left: 1.2em; display: grid; gap: 6px; font: 400 17px/1.45 var(--pds-font-sans); color: var(--wsp-ink-90); }
+.sheet-status { margin: 0; }
+.tile[data-closed] { opacity: .62; }
+@media (max-width: 560px) {
+  .first-list li { grid-template-columns: 1fr; gap: 2px; }
+  .day-list li, .tt li { grid-template-columns: 4.8em 1fr; }
+}
+/* the ʻokina: Plex draws it with a gap, so one character comes from a two-glyph Noto Sans file (unicode-range keeps it to that character) */
+@font-face { font-family: "Okina"; src: url("../fonts/okina-400.ttf") format("truetype"); font-weight: 100 500; unicode-range: U+02BB; font-display: swap; }
+@font-face { font-family: "Okina"; src: url("../fonts/okina-600.ttf") format("truetype"); font-weight: 501 900; unicode-range: U+02BB; font-display: swap; }
+:root { --pds-font-sans: "Okina", "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --pds-font-mono: "Okina", "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --pds-font-display: "Okina", "Fraunces", Georgia, "Times New Roman", serif; }
+.kw-days [role=tabpanel], .kw-list, .kw { min-width: 0; max-width: 100%; box-sizing: border-box; overflow-wrap: anywhere; }

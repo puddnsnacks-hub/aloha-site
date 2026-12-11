@@ -251,170 +251,107 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
   const longDate = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
   const P = {};   /* every place by id */
 
-  /* ---------- the place sheet: what to order, when, the check-first note, then the links ---------- */
+  /* ================= Dec 19 to 29: one trip, Honolulu then Kauaʻi ================= */
+  const ST = { confirmed: 'Confirmed', likely: 'Likely', unconfirmed: 'Not confirmed', closed: 'Closed' };
+  const badge = (st) => st ? `<span class="badge badge--kw-${esc(st)}">${esc(ST[st] || st)}</span>` : '';
+  const PHONE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>';
+  const telHref = (ph) => { const m = String(ph || '').match(/\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}/); return m ? 'tel:+1' + m[0].replace(/\D/g, '') : ''; };
+  const notes = (list) => { list = arr(list).filter(Boolean); return list.length ? `<ul class="rules">${list.map(x => `<li class="rule"><span class="ic">${I.info}</span><span>${typeof x === 'string' ? esc(x) : `${x.label ? `<b>${esc(x.label)}.</b> ` : ''}${esc(x.text)}${src(x.sources || x.source)}`}</span></li>`).join('')}</ul>` : ''; };
+  const pillFor = (id) => P[id] ? `<button class="link-pill stop" type="button" data-place="${esc(id)}">${esc(P[id].short || P[id].name)}</button>` : '';
+
+  /* ---------- a place's sheet: status, what it is, check first, the rows, your dates, then the links ---------- */
   function placeHTML(p, back) {
     const rows = [];
     const add = (k, v) => { if (v) rows.push([k, v]); };
-    add(p.order_label || (p.category === 'nature' ? 'See' : p.category === 'music' ? 'Sound' : p.chapter === 'luaus' ? 'What' : 'Order'), esc(p.order));
-    if (p.dates && p.dates.length) add('Nights', esc(p.dates.map(longDate).join(', ')));
-    add('Time', esc(p.time)); add('Hours', esc(p.hours)); add('Price', esc(p.price)); add('Crowd', esc(p.age));
-    add('Getting in', esc(p.reservation)); add('Distance', esc(p.distance)); add('Effort', esc(p.difficulty)); add('Address', esc(p.address));
+    const days = Object.keys(p.days || {}).sort();
+    if (days.length) add('Your dates', days.map(d => `<b>${esc(longDate(d))}</b> ${esc(p.days[d])}`).join('<br>'));
+    add('Hours', esc(p.hours)); add('Closed', esc(p.closed_days)); add('Price', esc(p.price)); add('Booking', esc(p.reservation));
+    arr(p.rows).forEach(([k, v]) => add(esc(k), esc(v)));
+    add('Address', esc(p.address));
+    if (p.phone) add('Phone', telHref(p.phone) ? `<a href="${telHref(p.phone)}">${esc(p.phone)}</a>` : esc(p.phone));
     const cat = (WSP.map.CATS[p.category] || {}).label || '';
+    const book = p.book && p.book !== p.website ? p.book : '';
     return `${back ? `<button class="btn btn--sm sheet-back" type="button" data-back>${esc('Back to ' + back)}</button>` : ''}
       <span class="eyebrow"><span class="dot" style="display:inline-block;width:9px;height:9px;background:var(--wsp-cat-${esc(p.category)});margin-right:8px;vertical-align:middle"></span>${esc([cat, ISL[p.island] || p.island, p.area].filter(Boolean).join(' · '))}</span>
       <h3 id="sheet-title" class="heading-sm">${esc(p.name)}</h3>
+      <p class="sheet-status">${badge(p.status)}</p>
       <p class="prose"><b class="strong">${esc(p.blurb)}</b></p>
       ${p.check ? `<p class="check-first"><b>Check first</b> ${esc(p.check)}</p>` : ''}
       ${rows.length ? `<dl class="hrs--wide place-dl">${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>` : ''}
-      <div class="links">${p.address || (p.lat && p.lng) ? pill(mapsFor(Object.assign({}, p, { city: ISL[p.island] || p.island })), 'Maps', I.pin, 'maps') : ''}${pill(p.website, /luau|holiday|xmas/.test(p.card || '') ? 'Book' : 'Site', p.website && /book|reserv|ticket|fareharbor|tock|opentable/i.test(p.website) ? I.ticket : I.link)}${onMap(p)}</div>
+      <div class="links">${pill(book, 'Book', I.ticket)}${pill(p.website, 'Site', I.link)}${p.phone && telHref(p.phone) ? pill(telHref(p.phone), 'Call', PHONE) : ''}${p.address || (p.lat && p.lng) ? pill(mapsFor(Object.assign({}, p, { city: ISL[p.island] || p.island })), 'Maps', I.pin, 'maps') : ''}${onMap(p)}</div>
       ${srcList(p.sources)}`;
   }
   let backStack = null;
   WSP.sheet.openLocation = (loc) => openPlace(loc.id);   /* the map's Details link opens the same sheet */
   function openPlace(id, back) { const p = P[id]; if (!p) return; WSP.sheet.openHTML(placeHTML(p, back && back.title)); backStack = back || null; }
   document.addEventListener('click', (e) => {
-    const s = e.target.closest('[data-place]'); if (s) { e.preventDefault(); const t = s.closest('#sheet') && backStack ? backStack : (s.dataset.backTitle ? { title: s.dataset.backTitle, html: modals[s.dataset.backModal] } : null); openPlace(s.dataset.place, t); return; }
+    const s = e.target.closest('[data-place]'); if (s) { e.preventDefault(); const t = s.closest('#sheet') && backStack ? backStack : null; openPlace(s.dataset.place, t); return; }
     if (e.target.closest('[data-back]') && backStack) { e.preventDefault(); const b = backStack; backStack = null; WSP.sheet.openHTML(b.html); return; }
-    const g = e.target.closest('[data-island-go]'); if (g) { e.preventDefault(); WSP.sheet.close(); goCard('islands', 'island-' + g.dataset.islandGo); }
   });
-  /* open a chapter and land on one card, the way the hero buttons do */
-  function goCard(ch, cardId) { const a = document.createElement('a'); a.dataset.heroGo = ch; a.dataset.heroCard = cardId; a.hidden = true; document.body.appendChild(a); a.click(); a.remove(); }
 
-  /* a tile for a place: name, island and area, a check-first mark when there is something to confirm */
-  function placeTile(p, showIsland = true) {
+  /* a tile: name, area, the status when it isn't plain sailing */
+  function placeTile(p, showIsland) {
     const line = [showIsland ? ISL[p.island] : '', p.area && p.area !== (ISL[p.island] || p.island) ? p.area : ''].filter(Boolean).join(' · ');
-    return tile({ bare: true, cat: p.category, name: p.name, line: esc(line), open: `data-place="${esc(p.id)}"`, attrs: `data-id="${esc(p.id)}"${p.check ? ' data-check' : ''}` });
+    const st = p.status === 'closed' ? ' · Closed' : '';
+    return tile({ bare: true, cat: p.category, name: p.name, line: esc(line + st), open: `data-place="${esc(p.id)}"`, attrs: `data-id="${esc(p.id)}"${p.check && p.status !== 'closed' ? ' data-check' : ''}${p.status === 'closed' ? ' data-closed' : ''}` });
   }
-  /* a card of places: All, then one tab per island that has any */
-  function renderPlaces(cardId, list) {
+  /* a card of places, grouped: one tab per group, or one list when there is a single group */
+  function renderGroups(cardId, groups, lead) {
     const bd = body(cardId); if (!bd) return;
-    list = arr(list); if (!list.length) return pending(cardId, 'Nothing here for these dates');
-    const isles = ISL_ORDER.filter(i => list.some(p => p.island === i));
-    if (isles.length < 2) { bd.innerHTML = tiles(list.map(p => placeTile(p, true))); return; }
-    const grouped = isles.map(i => `<h3 class="isle-h">${esc(ISL[i])}</h3>${tiles(list.filter(p => p.island === i).map(p => placeTile(p, false)))}`).join('');
-    tabs(bd, cardId, [['all', 'All', grouped]].concat(isles.map(i => [slug(i), ISL[i], tiles(list.filter(p => p.island === i).map(p => placeTile(p, false)))])));
+    groups = arr(groups).map(([label, ids]) => [label, arr(ids).filter(id => P[id])]).filter(g => g[1].length);
+    if (!groups.length) return pending(cardId, 'Nothing here for these dates');
+    const list = (ids) => tiles(ids.map(id => placeTile(P[id], false)));
+    if (groups.length === 1) { bd.innerHTML = (lead || '') + list(groups[0][1]); return; }
+    bd.innerHTML = (lead || '') + '<div class="grp"></div>';
+    tabs(bd.querySelector('.grp'), cardId, groups.map(([label, ids], i) => [slug(label) || 'g' + i, label, list(ids)]));
   }
 
-  /* ---------- The menu: six trips, set like drinks. Islands are the pour, measured in nights ---------- */
-  const UMB = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 1 9 8H3a9 9 0 0 1 9-8Z" fill="currentColor"/><path d="M12 11v8.5a1.5 1.5 0 0 1-3 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
-  const strength = (n, label) => `<span class="strength" role="img" aria-label="Pace: ${esc(label)}, ${n} of 3">${[1, 2, 3].map(i => `<i class="${i <= n ? 'on' : ''}">${UMB}</i>`).join('')}<span class="strength-l" aria-hidden="true">${esc(label)}</span></span>`;
-  const pour = (t) => t.islands.map(x => `<span class="pour"><b class="num">${x.nights}</b> ${x.nights === 1 ? 'night' : 'nights'} ${esc(x.display)}</span>`).join('') + (t.ferry ? `<span class="pour pour--dash">a boat to ${esc(ISL.Lanai)}</span>` : '');
-  function tripHTML(t, n) {
-    const c = t.cost;
-    const day = (d) => `<li class="day"><span class="day-d">${esc(longDate(d.date))}</span><div class="day-b"><h4>${esc(d.title)}</h4>${d.stops.length ? `<p class="day-stops">${d.stops.filter(id => P[id]).map(id => `<button class="link-pill stop" type="button" data-place="${esc(id)}">${esc(P[id].short || P[id].name)}</button>`).join('')}</p>` : ''}${d.note ? `<p class="day-note">${esc(d.note)}</p>` : ''}</div></li>`;
-    const legRow = l => `<li><span>${esc(l.from)} → ${esc(l.to)} · ${esc(longDate(l.date))}<span class="leg-basis">${esc(usd(l.fare))} plus ${esc(usd2(l.companion))} for the companion. ${esc(l.basis[0].toUpperCase() + l.basis.slice(1))}.${src(l.source, 'fare page')}</span></span><span class="num">${esc(usd2(l.two))}</span></li>`;
-    const legs = c.legs.map(legRow).join('');
-    const vs = c.vias || [];
-    const viaName = v => v.out === v.back ? `Through ${v.out}` : `Out through ${v.out}, home through ${v.back}`;
-    const stayName = (v, o) => ({ none: 'Same-day connections', out: `A night in ${v.out} going out`, back: `A night in ${v.back} coming home`, both: v.out === v.back ? `A night in ${v.out} each way` : `A night in each city`, home1: `Home through ${v.back}, a day there`, home2: `Home through ${v.back}, two days there` })[o.stay];
-    const vsDiff = d => d > 0 ? `${usd(d)} more than the Houston plan` : d < 0 ? `${usd(-d)} less than the Houston plan` : 'the same as the Houston plan';
-    const optRow = (v, o) => `<li><span>${esc(stayName(v, o))}<span class="leg-basis">${o.days} days, ${o.legs.length} one-way tickets, flights ${esc(usd(o.flights))}${o.hub_nights ? `, ${o.hub_nights === 1 ? 'hotel' : 'hotels'} ${esc(usd(o.hotel[0]))}–${esc(usd(o.hotel[1]))}` : ''}. ${o.gives.length ? esc(o.gives.map(g => g[0].toUpperCase() + g.slice(1)).join('. ')) + '. ' : ''}About ${esc(vsDiff(o.diff))}.</span></span><span class="num">${esc(usd(o.low))}–${esc(usd(o.high))}</span></li>`;
-    const pick = vs.length && (vs[0].options.find(o => o.stay === 'home1') || vs[0].options[0]);
-    const viaHTML = vs.length ? `<h4 class="sheet-h">Through Las Vegas</h4>
-      <p class="prose">Southwest flies Las Vegas nonstop to and from every island. You still land in Honolulu on Dec 19 (a night in Vegas going out leaves Houston on Dec 18). On the way home, take a day or two in Vegas before Houston. Seattle is out: Southwest\'s Seattle flights to Hawaii connect.</p>
-      ${vs.map(v => `<h5 class="via-h">${esc(viaName(v))} <span class="badge badge--${v.nonstop ? 'go' : 'caution'}">${v.nonstop ? 'Nonstop' : 'Connects'}</span></h5>
-      <ul class="price-list">${v.options.map(o => optRow(v, o)).join('')}</ul>
-      <p class="caption">${esc([...new Set(v.options.flatMap(o => o.notes))].join(' '))}</p>`).join('')}
-      <h4 class="sheet-h">The tickets, ${esc(stayName(vs[0], pick).toLowerCase())}</h4>
-      <ul class="price-list bill">${pick.legs.map(legRow).join('')}</ul>` : '';
-    const vegasHTML = viaHTML ? viaHTML + `<p class="caption">Separate tickets don't protect a connection. On a same-day connection, a late first flight can cost you the second ticket, so leave three hours or more, or take the night. Bags come off at the end of each ticket, so expect to pay for them again. City hotels are average December rates before resort fees.</p>` : '';
-    const cars = c.cars.map(x => x.rate ? `<li><span>Car, ${esc(ISL[x.island])}, ${x.days} days<span class="leg-basis">${esc(usd(x.rate))} a day, ${esc(x.basis)}.</span></span><span class="num">${esc(usd(x.rate * x.days))}</span></li>` : `<li><span>Car, ${esc(ISL[x.island])}, ${x.days} days<span class="leg-basis">Not in the total: ${esc(x.basis)}.</span></span><span class="num">–</span></li>`).join('');
-    return `<span class="eyebrow">No. ${n} · ${esc(t.tag)}</span>
-      <h3 id="sheet-title" class="heading-sm tm-name">${esc(t.name)}</h3>
-      <p class="prose"><b class="strong">${esc(t.line)}</b></p>
-      <p class="tm-recipe">${pour(t)}</p>
-      <p class="trip-when">${esc(longDate(t.start))} – ${esc(longDate(t.end))} · ${strength(t.pace_n, t.pace)}</p>
-      ${t.checks.map(x => `<p class="check-first"><b>Check first</b> ${esc(x)}</p>`).join('')}
-      <div class="links">${t.islands.map(x => `<button class="link-pill" type="button" data-island-go="${esc(slug(x.island))}">${I.pin}${esc(x.display)} must-sees</button>`).join('')}</div>
-      <h4 class="sheet-h">Day by day</h4>
-      <ol class="days">${t.days.map(day).join('')}</ol>
-      ${t.trim ? `<p class="day-note trim-note"><b>Shorter trip</b> ${esc(t.trim)}</p>` : ''}
-      <h4 class="sheet-h">The bill for two</h4>
-      <p class="prose">Book ${t.tickets} one-way tickets, one per flight, and add the companion to each.</p>
-      ${t.deal ? `<p class="check-first"><b>Check first</b> ${esc(t.deal)}</p>` : ''}
-      <ul class="price-list bill">${legs}
-        ${t.islands.map(x => `<li><span>Stays, ${esc(x.display)}, ${x.nights} nights<span class="leg-basis">Look in ${esc(x.bases.join(' and '))}. Clean, simple stays, estimated.</span></span><span class="num">${esc(usd(x.stay_low))}–${esc(usd(x.stay_high))}</span></li>`).join('')}
-        ${cars}
-        ${c.ferry ? `<li><span>Ferry to Lānaʻi and back, two people<span class="leg-basis">Expeditions, ${esc(usd(c.ferry_each))} a person each way.</span></span><span class="num">${esc(usd(c.ferry))}</span></li>` : ''}
-        <li class="bill-total"><span>About</span><span class="num">${esc(usd(c.low))}–${esc(usd(c.high))}</span></li></ul>
-      <p class="caption">Not counted: ${esc([...t.extras, c.excludes].join(". ").replace(/^./, m => m.toLowerCase()))}</p>
-      ${vegasHTML}`;
+  /* ---------- The trip: one tab per day ---------- */
+  function renderDays(t) {
+    const bd = body('trip-days'); if (!bd) return;
+    const panel = (d) => `<p class="day-where"><span class="day-isle">${esc(d.where)}</span> ${esc(d.title)}</p>
+      <ol class="day-list">${arr(d.lines).map(l => `<li${l.key ? ' class="key"' : ''}>${l.time ? `<span class="day-t num">${esc(l.time)}</span>` : ''}<span class="day-x">${esc(l.t)}${arr(l.places).map(pillFor).join('')}</span></li>`).join('')}</ol>
+      ${arr(d.closed).length ? `<p class="day-closed"><b>Closed today</b> ${esc(d.closed.join(', '))}</p>` : ''}`;
+    bd.innerHTML = `<p class="prose day-intro">${esc(t.days_intro)}</p><div class="days"></div>`;
+    tabs(bd.querySelector('.days'), 'day', arr(t.days).map(d => [d.date.slice(8), d.label, panel(d)]));
+    /* open on today's tab while the trip is on */
+    const today = todayISO(); const tb = bd.querySelector(`#day-${today.slice(8)}`);
+    if (today >= '2026-12-19' && today <= '2026-12-29' && tb) tb.click();
   }
-  function renderTrips(d) {
-    const bd = body('trips-menu'); if (!bd) return;
-    const ts = arr(d && d.trips); if (!ts.length) return pending('trips-menu');
-    bd.innerHTML = `<div class="tm"><p class="tm-head"><span>Honolulu, Dec 19</span><span>For two</span></p><ol class="tm-list">${ts.map((t, i) => {
-      const m = modal(tripHTML(t, i + 1));
-      return `<li class="tm-row" data-trip="${esc(t.id)}"><button class="tm-item" type="button" ${m} data-trip-open="${esc(t.id)}" aria-label="${esc(`No. ${i + 1}, ${t.name}: ${t.tag}, ${longDate(t.start)} to ${longDate(t.end)}, about ${usd(t.cost.low)} to ${usd(t.cost.high)} for two. Open the day-by-day`)}">
-        <span class="tm-top"><span class="tm-n num">${i + 1}</span><span class="tm-name">${esc(t.name)}</span><span class="tm-dots" aria-hidden="true"></span><span class="tm-price num">${esc(usd(t.cost.low))}<span class="tm-to">–${esc(usd(t.cost.high))}</span></span></span>
-        <span class="tm-line">${esc(t.line)}</span>
-        <span class="tm-recipe">${pour(t)}</span>
-        <span class="tm-meta"><span>${t.length} days · ${esc(longDate(t.start))} – ${esc(longDate(t.end))}</span>${strength(t.pace_n, t.pace)}${t.flag ? `<span class="tm-flag tm-flag--car">${esc(t.flag)}</span>` : ''}${t.checks.length ? '<span class="tm-flag">Check first</span>' : ''}</span>
-      </button></li>`; }).join('')}</ol>
-      <p class="tm-foot">For two. Every flight is its own one-way ticket, the only way the 2-for-1 applies (the companion pays from $5.60 a flight). Flights, stays and cars, before taxes, fees, food and fun.</p></div>`;
-    /* the sheet's island buttons and stop pills need the trip to come back to */
-    bd.addEventListener('click', (e) => { const b = e.target.closest('[data-trip-open]'); if (!b) return; const t = ts.find(x => x.id === b.dataset.tripOpen); backStack = null; WSP.sheet._trip = { title: t.name, html: modals[b.getAttribute('data-modal')] }; }, true);
-    const fb = body('trips-math'); if (fb) fb.innerHTML = `<p class="prose">${esc(d.basis)}</p>
-      <ul class="price-list">${ts.map(t => `<li><span>${esc(t.name)}<span class="leg-basis">Flights ${esc(usd(t.cost.flights))} · stays ${esc(usd(t.cost.lodging[0]))}–${esc(usd(t.cost.lodging[1]))}${t.cost.car ? ` · car ${esc(usd(t.cost.car))}` : ''}${t.cost.ferry ? ` · ferry ${esc(usd(t.cost.ferry))}` : ''}${t.cost.vias && t.cost.vias.length ? (o => ` · home through Vegas with a day there, ${esc(usd(o.low))}–${esc(usd(o.high))}`)(t.cost.vias[0].options.find(o => o.stay === 'home1') || t.cost.vias[0].options[0]) : ''}</span></span><span class="num">${esc(usd(t.cost.low))}–${esc(usd(t.cost.high))}</span></li>`).join('')}</ul>
-      <p class="caption">Each flight uses the lowest fare Southwest showed for that route and month. Holiday dates usually cost more.</p>`;
+  function renderFirst(t) {
+    const bd = body('trip-first'); if (bd) bd.innerHTML = `<ol class="first-list">${arr(t.first).map(f => `<li class="${gone(f.date) ? 'is-gone' : ''}"><span class="first-by">${esc(f.by)}</span><span>${esc(f.what)}${src(f.sources)}</span></li>`).join('')}</ol>${srcList(t.first_sources)}`;
+    const cb = body('trip-calls'); if (cb) cb.innerHTML = `<ul class="calls">${arr(t.calls).map(c => `<li><b>${esc(c.who)}</b>${c.contact ? ` <span class="call-c">${telHref(c.contact) ? `<a href="${telHref(c.contact)}">${esc(c.contact)}</a>` : esc(c.contact)}</span>` : ''}<span class="call-a">${esc(c.ask)}</span></li>`).join('')}</ul>`;
+    const hb = body('trip-heads'); if (hb) hb.innerHTML = notes(t.heads);
   }
-  /* a stop inside a trip opens the place, with a way back to the trip */
-  document.addEventListener('click', (e) => { const s = e.target.closest('#sheet [data-place]'); if (s && WSP.sheet._trip && !backStack) backStack = WSP.sheet._trip; }, true);
-
-  /* ---------- The islands: the must-see list, the car, where to look for a room ---------- */
-  function renderIslands(isl, get) {
-    const stays = {}; arr(get && get.islands).forEach(x => stays[x.island] = x);
-    arr(isl && isl.islands).forEach(x => {
-      const bd = body('island-' + x.id); if (!bd) return; const st = stays[x.island] || {};
-      const must = x.must.filter(id => P[id]);
-      bd.innerHTML = `<p class="isle-line">${x.outlook === 'caution' ? '<span class="badge badge--caution">Caution</span> ' : ''}${esc(x.line)}</p>
-        <h3 class="isle-h">Must-see</h3>
-        <ol class="must">${must.map(id => `<li><button class="must-b" type="button" data-place="${esc(id)}"><span class="must-dot" style="--c:var(--wsp-cat-${esc(P[id].category)})" aria-hidden="true"></span><span class="must-n">${esc(P[id].short || P[id].name)}</span><span class="must-a">${esc(P[id].area || '')}</span></button></li>`).join('')}</ol>
-        <dl class="hrs--wide"><dt>Car</dt><dd>${esc(st.car || '')}</dd><dt>Stay</dt><dd>${esc(arr(st.stay).join(', '))}</dd><dt>Budget</dt><dd>${esc(st.budget || '')} ${esc(st.adr || '')}</dd><dt>Airport</dt><dd>${esc(x.airport)}</dd></dl>`;
-    });
+  /* ---------- Hāʻena: the day as a timetable ---------- */
+  function renderHaena(h) {
+    const bd = body('haena-plan');
+    if (bd) bd.innerHTML = `<p class="prose">${esc(h.intro)}</p>
+      <ol class="tt">${arr(h.plan).map(s => `<li${s.key ? ' class="key"' : ''}><span class="tt-t num">${esc(s.time)}</span><span class="tt-x"><b>${esc(s.what)}</b>${s.detail ? ` ${esc(s.detail)}` : ''}${arr(s.places).map(pillFor).join('')}</span></li>`).join('')}</ol>
+      ${srcList(h.sources)}`;
+    const rb = body('haena-rules'); if (rb) rb.innerHTML = `<h3 class="isle-h">Bring</h3><ul class="bring">${arr(h.bring).map(x => `<li>${esc(x)}</li>`).join('')}</ul><h3 class="isle-h">The rules</h3>${notes(h.rules)}`;
   }
-
-  /* ---------- Tiki: Donn Beach's story, then the bars ---------- */
+  /* ---------- Nā Pali by boat ---------- */
+  function renderNapali(n) {
+    const bd = body('napali-plan');
+    if (bd) bd.innerHTML = `<p class="prose">${esc(n.intro)}</p>${notes(n.plan)}<h3 class="isle-h">Catamaran or raft</h3>${notes(n.choose)}${srcList(window.__napSrc)}`;
+    const sb = body('napali-sea');
+    if (sb) sb.innerHTML = `${notes(n.conditions)}<h3 class="isle-h">Drive to the harbor</h3><dl class="hrs--wide">${arr(n.drive).map(d => `<dt>${esc(d.from)}</dt><dd>${esc(d.text)}</dd>`).join('')}</dl><h3 class="isle-h">If every boat day cancels</h3>${notes(n.backups)}`;
+  }
+  function renderGetting(g) {
+    ['getting-flights', 'getting-cars', 'getting-sleep', 'getting-roads'].forEach(k => { const b = body(k); if (b) b.innerHTML = notes(g[k.slice(8)]); });
+  }
+  /* ---------- Tiki: Donn Beach's story stays as it was ---------- */
   function renderTiki(t) {
     const bd = body('tiki-history'); if (bd && t) bd.innerHTML = `${yearList(t.history)}
       <p class="prose">${esc(t.mai_tai)}</p>
-      <div class="links"><button class="link-pill maps" type="button" data-place="international-market-place-dons-treehouse">${I.pin}Stand under the banyan</button></div>
       ${srcList(t.history_sources)}`;
-    if (t) renderPlaces('tiki-bars', (t.cards || {})['tiki-bars']);
-    const tb = body('tiki-bars'); if (tb && t) {
-      const ev = arr(t.events).map(x => `<li class="rule"><span class="ic">${I.info}</span><span><b>${esc(x.name)}</b>, ${esc(x.venue)}. ${esc(x.status)}.${src(x.source)}</span></li>`).join('');
-      tb.insertAdjacentHTML('beforeend', `${ev ? `<h3 class="isle-h">Holiday pop-ups</h3><ul class="rules">${ev}</ul>` : ''}${closedList(t.closed)}`);
-    }
   }
-  const closedList = (list) => arr(list).length ? `<h3 class="isle-h">Closed, so don't plan on it</h3><ul class="rules">${arr(list).map(x => `<li class="rule"><span class="ic">${I.info}</span><span><b>${esc(x.name)}.</b> ${esc(x.note)}</span></li>`).join('')}</ul>` : '';
 
-  function renderLuaus(l) {
-    if (!l) return ['luau-list', 'holiday-list', 'adult-stays'].forEach(k => pending(k));
-    renderPlaces('luau-list', l.cards['luau-list']);
-    renderPlaces('holiday-list', l.cards['holiday-list']);
-    renderPlaces('adult-stays', l.cards['adult-stays']);
-    const hb = body('holiday-list'); if (hb) hb.insertAdjacentHTML('afterbegin', `<p class="check-first"><b>Check first</b> ${esc(l.holiday_note)}</p>`);
-    const lb = body('luau-list'); if (lb) lb.insertAdjacentHTML('beforeend', closedList(l.closed));
-  }
-  function renderChristmas(x) {
-    const ids = ['xmas-verdict', 'xmas-trips', 'xmas-kauai', 'xmas-eve', 'xmas-day', 'xmas-lights', 'xmas-open', 'xmas-calls'];
-    if (!x) return ids.forEach(k => pending(k));
-    const vb = body('xmas-verdict');
-    if (vb) vb.innerHTML = `<ul class="rules">${arr(x.verdicts).map(v => `<li class="rule"><span class="badge badge--${v.verdict === 'go' ? 'go' : 'caution'}">${v.verdict === 'go' ? 'Go' : 'Quiet'}</span><span><b>${esc(v.display)}.</b> ${esc(v.text)}</span></li>`).join('')}</ul>${srcList(x.sources)}`;
-    const pills = (d) => d && d.stops.length ? `<p class="day-stops">${d.stops.filter(id => P[id]).map(id => `<button class="link-pill stop" type="button" data-place="${esc(id)}">${esc(P[id].short || P[id].name)}</button>`).join('')}</p>` : '';
-    const on = (i) => i === 'Big Island' ? 'the Big Island' : (ISL[i] || i);
-    const where = (t) => !t.eve ? `Christmas Day on ${on(t.day)}.` : t.eve === t.day ? `Christmas Eve and Christmas Day on ${on(t.eve)}.` : `Christmas Eve on ${on(t.eve)}, Christmas Day on ${on(t.day)}.`;
-    const tb = body('xmas-trips');
-    if (tb) tb.innerHTML = `<ul class="xmas-trips">${arr(x.trips).map(t => `<li><b>${esc(t.name)}</b><span>${esc(where(t))} ${t.eve_day ? esc(t.eve_day.title) + '.' : ''} ${t.xmas_day ? esc(t.xmas_day.title) + '.' : ''}</span>${pills(t.eve_day)}${pills(t.xmas_day)}</li>`).join('')}</ul>`;
-    ['xmas-eve', 'xmas-day', 'xmas-lights', 'xmas-open'].forEach(k => renderPlaces(k, x.cards[k]));
-    const cb = body('xmas-calls'); if (cb) cb.innerHTML = `<ol class="xmas-calls">${arr(x.calls).map(c => `<li>${esc(c)}</li>`).join('')}</ol>`;
-    renderKauaiWeek(x.kauai_week);
-  }
-  /* ---------- Christmas week on Kauai, Dec 23 to 27: one tab per day, a status badge per place per day, the menu, the phone, every source ---------- */
-  const PHONE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>';
+  /* ---------- Christmas week from the November check: one tab per day, a status badge per place per day ---------- */
   function renderKauaiWeek(k) {
-    const bd = body('xmas-kauai'); if (!bd) return;
-    if (!k || !arr(k.items).length) return pending('xmas-kauai');
+    const bd = body('xmas-week'); if (!bd) return;
+    if (!k || !arr(k.items).length) return pending('xmas-week');
     const ST = k.status || {}, ORDER = ['confirmed', 'likely', 'unconfirmed', 'closed'];
     const badge = (st) => `<span class="badge badge--kw-${esc(st)}">${esc(ST[st] || st)}</span>`;
     const shortUrl = (u) => { try { const x = new URL(u); const t = x.hostname.replace(/^www\./, '') + decodeURIComponent(x.pathname).replace(/\/$/, ''); return t.length > 96 ? t.slice(0, 94) + '…' : t; } catch (e) { return u; } };
@@ -436,57 +373,27 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
       return `<p class="kw-count">${esc(longDate(d.date))}: ${esc(counts)}.</p>${kinds.map(g => { const rs = rows.filter(r => r.it.kind === g.id); return rs.length ? `<h3 class="isle-h">${esc(g.label)}</h3><ul class="kw-list">${rs.map(r => entry(r.it, r.on)).join('')}</ul>` : ''; }).join('')}`;
     };
     const allSources = arr(k.sources);
-    bd.innerHTML = `<p class="check-first"><b>Hurricane Lowell</b> ${esc(k.hurricane.text)}${src(k.hurricane.sources)}</p>
-      <p class="prose kw-intro">${esc(k.intro)}</p>
+    bd.innerHTML = `<p class="prose kw-intro">${esc(k.intro)}</p>
       <p class="kw-legend">${ORDER.map(st => `${badge(st)}`).join(' ')}</p>
       <div class="kw-days"></div>
       ${arr(k.closed).length ? `<h3 class="isle-h">Closed, so don't plan on it</h3><ul class="rules">${arr(k.closed).map(c => `<li class="rule"><span class="ic">${I.info}</span><span><b>${esc(c.name)}.</b> ${esc(c.note)}${src(c.sources)}</span></li>`).join('')}</ul>` : ''}
-      <h3 class="isle-h">Call first</h3><ol class="xmas-calls">${arr(k.calls).map(c => `<li>${esc(c)}</li>`).join('')}</ol>
       <details class="kw-sources"><summary>Every source (${allSources.length}), checked ${esc(longDate(k.checked_on))}</summary><ul>${allSources.map(u => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(shortUrl(u))}</a></li>`).join('')}</ul></details>`;
     tabs(bd.querySelector('.kw-days'), 'kw', arr(k.days).map(d => [d.date.slice(8), d.label, dayPanel(d)]));
   }
-  function renderMusic(m) {
-    if (!m) return ['music-shows', 'music-rooms'].forEach(k => pending(k));
-    const bd = body('music-shows');
-    if (bd) bd.innerHTML = `<p class="check-first"><b>Surf and exotica</b> ${esc(m.surf_note)}</p>
-      <ul class="tkt-list">${arr(m.shows).sort((a, b) => a.date.localeCompare(b.date)).map(s => `<li class="tkt"><div><h3>${esc(s.name)}</h3><p>${esc(longDate(s.date))} · ${esc(s.venue)}, ${esc(ISL[s.island] || s.island)}</p></div><div class="tkt-p">${esc(s.price)}${s.url ? `<br><a href="${esc(s.url)}" target="_blank" rel="noopener">Tickets</a>` : ''}</div></li>`).join('')}</ul>`;
-    renderPlaces('music-rooms', m.cards['music-rooms']);
-    const rb = body('music-rooms'); if (rb) rb.insertAdjacentHTML('beforeend', closedList(m.closed));
-  }
-  function renderFood(f) {
-    ['food-fine', 'food-shrimp', 'food-poke', 'food-diners', 'food-markets'].forEach(k => f ? renderPlaces(k, f.cards[k]) : pending(k));
-  }
-  function renderNature(n) {
-    if (!n) return ['nature-outlook', 'nature-volcano', 'nature-jungle', 'nature-lagoons'].forEach(k => pending(k));
-    const ob = body('nature-outlook');
-    if (ob) ob.innerHTML = `<ul class="rules">${arr(n.outlook).sort((a, b) => ISL_ORDER.indexOf(a.island) - ISL_ORDER.indexOf(b.island)).map(o => `<li class="rule"><span class="badge badge--${o.verdict === 'go' ? 'go' : 'caution'}">${o.verdict === 'go' ? 'Open' : 'Caution'}</span><span><b>${esc(ISL[o.island] || o.island)}.</b> ${esc(o.why)}</span></li>`).join('')}</ul>${closedList(n.closed)}`;
-    ['nature-volcano', 'nature-jungle', 'nature-lagoons'].forEach(k => renderPlaces(k, n.cards[k]));
-  }
-  function renderGetting(g) {
-    if (!g) return ['getting-flights', 'getting-boat', 'getting-stay'].forEach(k => pending(k));
-    const rl = (list) => `<ul class="rules">${arr(list).map(x => `<li class="rule"><span class="ic">${I.info}</span><span><b>${esc(x.label)}.</b> ${esc(x.text)}${src(x.source)}</span></li>`).join('')}</ul>`;
-    const fb = body('getting-flights'); if (fb) fb.innerHTML = rl(g.flights);
-    const bb = body('getting-boat'); if (bb) bb.innerHTML = rl(g.boat);
-    const sb = body('getting-stay'); if (sb) sb.innerHTML = `<dl class="hrs--wide">${arr(g.islands).map(x => `<dt>${esc(x.display)}</dt><dd><b>Car.</b> ${esc(x.car)}<br><b>Look in</b> ${esc(x.stay.join(', '))}.<br>${esc(x.budget)} ${esc(x.adr)}</dd>`).join('')}</dl>
-      <p class="caption">${esc(g.rentals_note)}</p>
-      <p class="caption"><b>Lahaina.</b> ${esc(g.lahaina)}${src(g.lahaina_source)}</p>`;
-  }
-
   /* ---------- Boot ---------- */
   async function boot() {
     const wxP = WSP.weather.init();
-    const names = ['trips', 'christmas', 'islands', 'tiki', 'luaus', 'music', 'food', 'nature', 'getting', 'places'];
-    const d = Object.fromEntries(await Promise.all(names.map(async n => [n, await load(n)])));
-    arr(d.places && d.places.places).forEach(p => { P[p.id] = p; byId[p.id] = p; });
-    const locs = arr(d.places && d.places.pins).map(p => Object.assign({}, P[p.id] || {}, p));
+    const [trip, places, tiki] = await Promise.all(['trip', 'places', 'tiki'].map(load));
+    arr(places && places.places).forEach(p => { P[p.id] = p; byId[p.id] = p; });
+    const locs = arr(places && places.pins).map(p => Object.assign({}, P[p.id] || {}, p));
     WSP.locations = locs;
-    [() => renderTrips(d.trips), () => renderChristmas(d.christmas), () => renderIslands(d.islands, d.getting), () => renderTiki(d.tiki), () => renderLuaus(d.luaus),
-     () => renderMusic(d.music), () => renderFood(d.food), () => renderNature(d.nature), () => renderGetting(d.getting)]
+    const G = (trip && trip.groups) || {};
+    [() => renderDays(trip), () => renderFirst(trip), () => renderHaena(trip.haena), () => { window.__napSrc = trip.napali_sources; renderNapali(trip.napali); }, () => renderGetting(trip.getting), () => renderKauaiWeek(trip.week), () => renderTiki(tiki),
+     () => Object.keys(G).forEach(k => renderGroups(k, G[k], trip.leads && trip.leads[k] ? `<p class="prose card-lead">${esc(trip.leads[k])}</p>` : ''))]
       .forEach(f => { try { f(); } catch (e) { console.warn('render', e); } });
     WSP.map.init(locs, 'all');
-    WSP.shell.init(d);
-    /* the note at the top is Snacks' to write */
-    if (!d.updates) { const b = body('updates'); if (b) b.innerHTML = `<p class="needs-info"><b>Needs info.</b> Snacks' note to Crystal goes here, in his words.</p>`; }
+    WSP.shell.init({ trip, places });
+    if (!(trip && trip.note)) { const b = body('updates'); if (b) b.innerHTML = `<p class="needs-info"><b>Needs info.</b> Snacks' note to Crystal goes here, in his words.</p>`; }
     await wxP;
   }
   boot();
