@@ -547,3 +547,26 @@ a.src, .src-list a, .src { font-size: 16px !important; min-height: 32px; line-he
   --pds-font-mono: "Okina", "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
   --pds-font-display: "Okina", "Fraunces", Georgia, "Times New Roman", serif; }
 .kw-days [role=tabpanel], .kw-list, .kw { min-width: 0; max-width: 100%; box-sizing: border-box; overflow-wrap: anywhere; }
+
+/* ---------- entries: a row you can open ---------- */
+.ents { list-style: none; margin: 0 0 6px; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--wsp-ink-20); }
+.ents li { border-bottom: 1px solid var(--wsp-ink-20); }
+.ent, .day-open { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: auto 1fr auto; gap: 4px 12px; align-items: start; width: 100%; padding: 12px 4px; min-height: 44px;
+  font: 400 18px/1.45 var(--pds-font-sans); color: var(--wsp-ink-90); }
+.ent:not(:has(.ent-t)) { grid-template-columns: 1fr auto; }
+.ent-t { font: 600 15px/1.6 var(--pds-font-mono); color: var(--wsp-teal-70); min-width: 5.4em; max-width: 9em; }
+.ent-x b { font-weight: 600; }
+.ent-x span { color: var(--wsp-ink-80); }
+.ent-go { font: 600 22px/1.1 var(--pds-font-sans); color: var(--wsp-teal-70); padding-left: 4px; }
+.ent:hover .ent-x b, .day-open:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.ent:focus-visible, .day-open:focus-visible { outline: 3px solid var(--wsp-pink-60); outline-offset: 2px; }
+.ents li.key .ent-x b { background: linear-gradient(transparent 62%, var(--wsp-gold-30) 62%); }
+.ents li.is-gone { opacity: .55; }
+.day-open { display: inline; padding: 0; min-height: 0; }
+.day-open .ent-go { font-size: 18px; padding-left: 6px; }
+@media (max-width: 560px) { .ent { grid-template-columns: 1fr auto; } .ent-t { grid-column: 1 / -1; max-width: none; } }
+.kw-list:has(.kw--row) { gap: 0; border-top: 1px solid var(--wsp-ink-20); }
+.kw.kw--row { padding: 0; border: 0; border-bottom: 1px solid var(--wsp-ink-20); background: none; display: block; }
+.kw--row .badge { vertical-align: 2px; margin-right: 4px; }
+.kw--row .kw-area { font: 600 13px/1.4 var(--pds-font-mono); letter-spacing: .04em; text-transform: uppercase; color: var(--wsp-ink-70); }
+.kw.kw--sheet { padding: 0; border: 0; background: none; }

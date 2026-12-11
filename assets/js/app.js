@@ -281,12 +281,12 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
       <div class="links">${pill(book, 'Book', I.ticket)}${pill(p.website, 'Site', I.link)}${p.phone && telHref(p.phone) ? pill(telHref(p.phone), 'Call', PHONE) : ''}${p.address || (p.lat && p.lng) ? pill(mapsFor(Object.assign({}, p, { city: ISL[p.island] || p.island })), 'Maps', I.pin, 'maps') : ''}${onMap(p)}</div>
       ${srcList(p.sources)}`;
   }
-  let backStack = null;
+  let backStack = null; let lastEntry = null;
   WSP.sheet.openLocation = (loc) => openPlace(loc.id);   /* the map's Details link opens the same sheet */
-  function openPlace(id, back) { const p = P[id]; if (!p) return; WSP.sheet.openHTML(placeHTML(p, back && back.title)); backStack = back || null; }
+  function openPlace(id, back) { const p = P[id]; if (!p) return; WSP.sheet.openHTML(placeHTML(p, back && back.title)); backStack = back || null; lastEntry = null; }
   document.addEventListener('click', (e) => {
     const s = e.target.closest('[data-place]'); if (s) { e.preventDefault(); const t = s.closest('#sheet') && backStack ? backStack : null; openPlace(s.dataset.place, t); return; }
-    if (e.target.closest('[data-back]') && backStack) { e.preventDefault(); const b = backStack; backStack = null; WSP.sheet.openHTML(b.html); return; }
+    if (e.target.closest('[data-back]') && backStack) { e.preventDefault(); const b = backStack; backStack = null; WSP.sheet.openHTML(b.html); lastEntry = b; return; }
   });
 
   /* a tile: name, area, the status when it isn't plain sailing */
@@ -310,7 +310,7 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
   function renderDays(t) {
     const bd = body('trip-days'); if (!bd) return;
     const panel = (d) => `<p class="day-where"><span class="day-isle">${esc(d.where)}</span> ${esc(d.title)}</p>
-      <ol class="day-list">${arr(d.lines).map(l => `<li${l.key ? ' class="key"' : ''}>${l.time ? `<span class="day-t num">${esc(l.time)}</span>` : ''}<span class="day-x">${esc(l.t)}${arr(l.places).map(pillFor).join('')}</span></li>`).join('')}</ol>
+      <ol class="day-list">${arr(d.lines).map(l => `<li${l.key ? ' class="key"' : ''}>${l.time ? `<span class="day-t num">${esc(l.time)}</span>` : ''}<span class="day-x"><button class="day-open" type="button" ${l.note ? `data-ent="${esc(l.note)}"` : `data-place="${esc(arr(l.places)[0] || '')}"`}>${esc(l.t)}<span class="ent-go" aria-hidden="true">›</span></button>${arr(l.places).slice(l.note ? 0 : 1).map(pillFor).join('')}</span></li>`).join('')}</ol>
       ${arr(d.closed).length ? `<p class="day-closed"><b>Closed today</b> ${esc(d.closed.join(', '))}</p>` : ''}`;
     bd.innerHTML = `<p class="prose day-intro">${esc(t.days_intro)}</p><div class="days"></div>`;
     tabs(bd.querySelector('.days'), 'day', arr(t.days).map(d => [d.date.slice(8), d.label, panel(d)]));
@@ -318,28 +318,62 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
     const today = todayISO(); const tb = bd.querySelector(`#day-${today.slice(8)}`);
     if (today >= '2026-12-19' && today <= '2026-12-29' && tb) tb.click();
   }
+  /* ---------- entries: every row in every list opens its own details page ---------- */
+  let ENT = {};
+  const entRow = (id) => { const e = ENT[id]; if (!e) return '';
+    const lead = e.time || e.by || '';
+    return `<li class="${e.key ? 'key' : ''}${e.date && gone(e.date) ? ' is-gone' : ''}"><button class="ent" type="button" data-ent="${esc(id)}">${lead ? `<span class="ent-t num">${esc(lead)}</span>` : ''}<span class="ent-x"><b>${esc(e.label)}</b>${e.text ? ` <span>${esc(e.text)}</span>` : ''}</span><span class="ent-go" aria-hidden="true">›</span></button></li>`; };
+  const entList = (ids, cls) => `<ol class="ents${cls ? ' ' + cls : ''}">${arr(ids).map(entRow).join('')}</ol>`;
+  function entryHTML(e, back) {
+    const rows = arr(e.rows).filter(r => r && r[1]);
+    const tel = e.phone && telHref(e.phone);
+    const links = arr(e.links).map(([l, u], i) => pill(u, l, i === 0 && /book|reserve|recreation|table/i.test(l) ? I.ticket : I.link)).join('');
+    return `${back ? `<button class="btn btn--sm sheet-back" type="button" data-back>${esc('Back to ' + back)}</button>` : ''}
+      <span class="eyebrow">${esc(e.eyebrow || '')}</span>
+      <h3 id="sheet-title" class="heading-sm">${esc(e.label)}</h3>
+      ${e.status ? `<p class="sheet-status">${badge(e.status)}</p>` : ''}
+      ${e.text ? `<p class="prose"><b class="strong">${esc(e.text)}</b></p>` : ''}
+      ${arr(e.more).filter(Boolean).map(m => `<p class="prose">${esc(m)}</p>`).join('')}
+      ${rows.length || e.phone || e.email ? `<dl class="hrs--wide place-dl">${rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}${e.phone ? `<dt>Phone</dt><dd>${tel ? `<a href="${tel}">${esc(e.phone)}</a>` : esc(e.phone)}</dd>` : ''}${e.email ? `<dt>Email</dt><dd><a href="mailto:${esc(e.email)}">${esc(e.email)}</a></dd>` : ''}</dl>` : ''}
+      ${links || tel ? `<div class="links">${links}${tel ? pill(tel, 'Call', PHONE) : ''}</div>` : ''}
+      ${arr(e.places).length ? `<h4 class="isle-h">${arr(e.places).length > 1 ? 'The places' : 'The place'}</h4><div class="links">${arr(e.places).map(pillFor).join('')}</div>` : ''}
+      ${srcList(e.sources)}`;
+  }
+  function openEntry(id, back) { const e = ENT[id]; if (!e) return; const html = entryHTML(e, back && back.title); WSP.sheet.openHTML(html); backStack = back || null; lastEntry = { title: e.label, html: entryHTML(e) }; }
+  document.addEventListener('click', (ev) => {
+    const b = ev.target.closest('[data-ent]'); if (!b) return;
+    ev.preventDefault(); openEntry(b.dataset.ent, b.closest('#sheet') && lastEntry ? lastEntry : null);
+  }, true);
+  /* a place pill inside an entry's sheet comes back to the entry */
+  document.addEventListener('click', (ev) => {
+    const b = ev.target.closest('#sheet [data-place]'); if (b && lastEntry && !backStack) backStack = lastEntry;
+  }, true);
+  const tabbed = (cardId, groups, lead) => { const bd = body(cardId); if (!bd) return; groups = arr(groups).filter(g => arr(g[1]).length);
+    bd.innerHTML = (lead || '') + '<div class="grp"></div>' ;
+    if (groups.length === 1) { bd.querySelector('.grp').innerHTML = entList(groups[0][1]); return; }
+    tabs(bd.querySelector('.grp'), cardId, groups.map(([label, ids], i) => [slug(label) || 'g' + i, label, entList(ids)])); };
+  const byPrefix = (ids) => { const g = {}; arr(ids).forEach(id => { const k = String((ENT[id] || {}).eyebrow || '').split(' · ')[0] || 'More'; (g[k] = g[k] || []).push(id); }); return Object.entries(g); };
+
   function renderFirst(t) {
-    const bd = body('trip-first'); if (bd) bd.innerHTML = `<ol class="first-list">${arr(t.first).map(f => `<li class="${gone(f.date) ? 'is-gone' : ''}"><span class="first-by">${esc(f.by)}</span><span>${esc(f.what)}${src(f.sources)}</span></li>`).join('')}</ol>${srcList(t.first_sources)}`;
-    const cb = body('trip-calls'); if (cb) cb.innerHTML = `<ul class="calls">${arr(t.calls).map(c => `<li><b>${esc(c.who)}</b>${c.contact ? ` <span class="call-c">${telHref(c.contact) ? `<a href="${telHref(c.contact)}">${esc(c.contact)}</a>` : esc(c.contact)}</span>` : ''}<span class="call-a">${esc(c.ask)}</span></li>`).join('')}</ul>`;
-    const hb = body('trip-heads'); if (hb) hb.innerHTML = notes(t.heads);
+    const L = t.lists || {};
+    tabbed('trip-first', [['Book now', L.first]].concat(byPrefix(L.deadlines).map(([k, v]) => ['Every date: ' + k, v])), '');
+    tabbed('trip-calls', [['Start here', L.calls]].concat(arr(L.calls_all)));
+    tabbed('trip-heads', [['The big ones', L.heads]].concat(arr(L.heads_all)));
   }
   /* ---------- Hāʻena: the day as a timetable ---------- */
-  function renderHaena(h) {
+  function renderHaena(h, L) {
     const bd = body('haena-plan');
-    if (bd) bd.innerHTML = `<p class="prose">${esc(h.intro)}</p>
-      <ol class="tt">${arr(h.plan).map(s => `<li${s.key ? ' class="key"' : ''}><span class="tt-t num">${esc(s.time)}</span><span class="tt-x"><b>${esc(s.what)}</b>${s.detail ? ` ${esc(s.detail)}` : ''}${arr(s.places).map(pillFor).join('')}</span></li>`).join('')}</ol>
-      ${srcList(h.sources)}`;
-    const rb = body('haena-rules'); if (rb) rb.innerHTML = `<h3 class="isle-h">Bring</h3><ul class="bring">${arr(h.bring).map(x => `<li>${esc(x)}</li>`).join('')}</ul><h3 class="isle-h">The rules</h3>${notes(h.rules)}`;
+    if (bd) bd.innerHTML = `<p class="prose">${esc(h.intro)}</p>${entList(L.haena_plan, 'ents--tt')}${srcList(h.sources)}`;
+    tabbed('haena-rules', [['Bring', L.bring], ['The rules', L.rules]]);
   }
   /* ---------- Nā Pali by boat ---------- */
-  function renderNapali(n) {
+  function renderNapali(n, L) {
     const bd = body('napali-plan');
-    if (bd) bd.innerHTML = `<p class="prose">${esc(n.intro)}</p>${notes(n.plan)}<h3 class="isle-h">Catamaran or raft</h3>${notes(n.choose)}${srcList(window.__napSrc)}`;
-    const sb = body('napali-sea');
-    if (sb) sb.innerHTML = `${notes(n.conditions)}<h3 class="isle-h">Drive to the harbor</h3><dl class="hrs--wide">${arr(n.drive).map(d => `<dt>${esc(d.from)}</dt><dd>${esc(d.text)}</dd>`).join('')}</dl><h3 class="isle-h">If every boat day cancels</h3>${notes(n.backups)}`;
+    if (bd) bd.innerHTML = `<p class="prose">${esc(n.intro)}</p>${entList(L.napali_plan, 'ents--tt')}<h3 class="isle-h">Catamaran or raft</h3>${entList(L.napali_choose)}${srcList(window.__napSrc)}`;
+    tabbed('napali-sea', [['Surf and weather', L.napali_cond], ['Drive to the harbor', L.napali_drive], ['If every boat day cancels', L.napali_backups]]);
   }
-  function renderGetting(g) {
-    ['getting-flights', 'getting-cars', 'getting-sleep', 'getting-roads'].forEach(k => { const b = body(k); if (b) b.innerHTML = notes(g[k.slice(8)]); });
+  function renderGetting(g, L) {
+    [['getting-flights', L.getting_flights], ['getting-cars', L.getting_cars], ['getting-roads', L.getting_roads]].forEach(([k, ids]) => { const b = body(k); if (b) b.innerHTML = entList(ids); });
   }
   /* ---------- Tiki: Donn Beach's story stays as it was ---------- */
   function renderTiki(t) {
@@ -349,6 +383,8 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
   }
 
   /* ---------- Christmas week from the November check: one tab per day, a status badge per place per day ---------- */
+  const KW = {};
+  document.addEventListener('click', (ev) => { const b = ev.target.closest('[data-kw]'); if (!b || !KW[b.dataset.kw]) return; ev.preventDefault(); WSP.sheet.openHTML(KW[b.dataset.kw]); backStack = null; lastEntry = null; }, true);
   function renderKauaiWeek(k) {
     const bd = body('xmas-week'); if (!bd) return;
     if (!k || !arr(k.items).length) return pending('xmas-week');
@@ -357,14 +393,17 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
     const shortUrl = (u) => { try { const x = new URL(u); const t = x.hostname.replace(/^www\./, '') + decodeURIComponent(x.pathname).replace(/\/$/, ''); return t.length > 96 ? t.slice(0, 94) + '…' : t; } catch (e) { return u; } };
     const kwSrc = (urls) => { const seen = {}; const u = [...new Set(arr(urls).filter(x => /^https?:\/\//.test(x)))]; return u.length ? `<p class="caption src-list">Sources: ${u.map(x => { const h = host(x); seen[h] = (seen[h] || 0) + 1; return `<a href="${esc(x)}" target="_blank" rel="noopener">${esc(h)}${seen[h] > 1 ? ' ' + seen[h] : ''}</a>`; }).join(', ')}</p>` : ''; };
     const links = (it) => `<div class="links">${pill(it.book, 'Book', I.ticket)}${it.site && it.site !== it.book ? pill(it.site, 'Site', I.link) : ''}${pill(it.tel, 'Call ' + it.phone, PHONE)}${it.address && !/not listed/i.test(it.address) ? pill(mapsFor({ name: it.name.replace(/^(Christmas (Eve|Day|brunch[^,]*) at |Festive week at |Santa (by canoe )?at )/, ''), address: it.address, city: 'Kauaʻi' }), 'Maps', I.pin, 'maps') : ''}${it.place && P[it.place] ? onMap(P[it.place]) : ''}</div>`;
-    const entry = (it, on) => `<li class="kw" data-kind="${esc(it.kind)}" data-status="${esc(on.status)}">
-      <div class="kw-h">${badge(on.status)}<h3>${esc(it.name)}</h3><span class="kw-area">${esc(it.area)}</span></div>
+    const full = (it, on) => `<div class="kw kw--sheet" data-kind="${esc(it.kind)}" data-status="${esc(on.status)}">
+      <span class="eyebrow">${esc(longDate(on.date))} · ${esc(it.area)}</span><h3 id="sheet-title" class="heading-sm">${esc(it.name)}</h3><p class="sheet-status">${badge(on.status)}</p>
       ${on.note ? `<p class="kw-on">${esc(on.note)}</p>` : ''}
       <p class="kw-blurb">${esc(it.blurb)}</p>
       <dl class="kw-dl">${it.time ? `<dt>Time</dt><dd>${esc(it.time)}</dd>` : ''}${it.price ? `<dt>Price</dt><dd>${esc(it.price)}</dd>` : ''}${it.menu ? `<dt>Menu</dt><dd>${esc(it.menu)}</dd>` : ''}${it.dietary ? `<dt>Diet</dt><dd>${esc(it.dietary)}</dd>` : ''}${it.address && !/not listed/i.test(it.address) ? `<dt>Where</dt><dd>${esc(it.address)}</dd>` : ''}</dl>
       ${it.check ? `<p class="check-first"><b>Check first</b> ${esc(it.check)}</p>` : ''}
       ${links(it)}
-      ${kwSrc(it.sources)}</li>`;
+      ${kwSrc(it.sources)}</div>`;
+    /* the row: badge, name, area and the day's note; the whole entry opens as its own page */
+    const entry = (it, on) => { const key = (it.id || it.name) + '|' + on.date; KW[key] = full(it, on);
+      return `<li class="kw kw--row" data-kind="${esc(it.kind)}" data-status="${esc(on.status)}"><button class="ent" type="button" data-kw="${esc(key)}"><span class="ent-x">${badge(on.status)} <b>${esc(it.name)}</b> <span class="kw-area">${esc(it.area)}</span>${on.note ? `<br><span>${esc(on.note)}</span>` : ''}</span><span class="ent-go" aria-hidden="true">›</span></button></li>`; };
     const kinds = arr(k.kinds);
     const dayPanel = (d) => {
       const rows = arr(k.items).map(it => ({ it, on: arr(it.on).find(o => o.date === d.date) })).filter(r => r.on);
@@ -376,7 +415,7 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
     bd.innerHTML = `<p class="prose kw-intro">${esc(k.intro)}</p>
       <p class="kw-legend">${ORDER.map(st => `${badge(st)}`).join(' ')}</p>
       <div class="kw-days"></div>
-      ${arr(k.closed).length ? `<h3 class="isle-h">Closed, so don't plan on it</h3><ul class="rules">${arr(k.closed).map(c => `<li class="rule"><span class="ic">${I.info}</span><span><b>${esc(c.name)}.</b> ${esc(c.note)}${src(c.sources)}</span></li>`).join('')}</ul>` : ''}
+      ${arr(k.closed).length ? `<h3 class="isle-h">Closed, so don't plan on it</h3><ol class="ents">${arr(k.closed).map((c, i) => { const key = 'closed|' + i; KW[key] = `<span class="eyebrow">Closed</span><h3 id="sheet-title" class="heading-sm">${esc(c.name)}</h3><p class="sheet-status">${badge('closed')}</p><p class="prose">${esc(c.note)}</p>${srcList(c.sources)}`; return `<li><button class="ent" type="button" data-kw="${esc(key)}"><span class="ent-x"><b>${esc(c.name)}</b> <span>${esc(c.note)}</span></span><span class="ent-go" aria-hidden="true">›</span></button></li>`; }).join('')}</ol>` : ''}
       <details class="kw-sources"><summary>Every source (${allSources.length}), checked ${esc(longDate(k.checked_on))}</summary><ul>${allSources.map(u => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(shortUrl(u))}</a></li>`).join('')}</ul></details>`;
     tabs(bd.querySelector('.kw-days'), 'kw', arr(k.days).map(d => [d.date.slice(8), d.label, dayPanel(d)]));
   }
@@ -388,7 +427,7 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
     const locs = arr(places && places.pins).map(p => Object.assign({}, P[p.id] || {}, p));
     WSP.locations = locs;
     const G = (trip && trip.groups) || {};
-    [() => renderDays(trip), () => renderFirst(trip), () => renderHaena(trip.haena), () => { window.__napSrc = trip.napali_sources; renderNapali(trip.napali); }, () => renderGetting(trip.getting), () => renderKauaiWeek(trip.week), () => renderTiki(tiki),
+    [() => renderDays(trip), () => { ENT = trip.entries || {}; renderFirst(trip); }, () => renderHaena(trip.haena, trip.lists), () => { window.__napSrc = trip.napali_sources; renderNapali(trip.napali, trip.lists); }, () => renderGetting(trip.getting, trip.lists), () => renderKauaiWeek(trip.week), () => renderTiki(tiki),
      () => Object.keys(G).forEach(k => renderGroups(k, G[k], trip.leads && trip.leads[k] ? `<p class="prose card-lead">${esc(trip.leads[k])}</p>` : ''))]
       .forEach(f => { try { f(); } catch (e) { console.warn('render', e); } });
     WSP.map.init(locs, 'all');
