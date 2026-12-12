@@ -340,7 +340,6 @@
    ]
   ],
   "haena_plan": [
-   "hp-0",
    "hp-1",
    "hp-2",
    "hp-3",
@@ -4470,23 +4469,6 @@
    "eyebrow": "Heads up · On the water",
    "places": []
   },
-  "hp-0": {
-   "id": "hp-0",
-   "time": "Tue Dec 22, 2 PM to dusk (optional)",
-   "label": "Waipā Farmers Market",
-   "text": "Tuesdays only, at Waipā near the shuttle lot.",
-   "more": [
-    "Tuesdays only, at Waipā near the shuttle lot. None on Wednesday."
-   ],
-   "sources": [
-    "https://waipafoundation.org/farmers-market/"
-   ],
-   "places": [
-    "waipa-farmers-market"
-   ],
-   "key": false,
-   "eyebrow": "Wed Dec 23 · Tue Dec 22, 2 PM to dusk (optional)"
-  },
   "hp-1": {
    "id": "hp-1",
    "time": "Tue Dec 22, evening",
@@ -7385,15 +7367,6 @@
      "note": ""
     },
     {
-     "t": "The Waipā Farmers Market runs Tuesdays from 2 PM to dusk, next to the shuttle lot.",
-     "places": [
-      "waipa-farmers-market"
-     ],
-     "time": "2 PM",
-     "key": false,
-     "note": ""
-    },
-    {
      "t": "Sleep in Princeville or Hanalei, and turn in early.",
      "places": [],
      "time": "",
@@ -9330,12 +9303,10 @@
      "rhc-kawika-trask-trio",
      "rhc-puuhonua-trio",
      "hawaii-theatre",
-     "john-denver-christmas",
      "waikiki-shell",
      "aloha-tower-stage",
      "lewers-lounge",
      "hulas-johnny-stahley-dec19",
-     "waitiki-7",
      "dukes-waikiki",
      "dukes-on-sunday-henry-kapono",
      "kani-ka-pila-grille",
@@ -9373,8 +9344,7 @@
      "rhc-hula-kahiko",
      "rhc-ukulele-lessons",
      "rhc-hula-lessons",
-     "rhc-rooftop-stargazing",
-     "chinatown-first-friday"
+     "rhc-rooftop-stargazing"
     ]
    ]
   ],
@@ -9387,7 +9357,6 @@
      "germaines-luau",
      "ka-moana-luau",
      "kaula-luau",
-     "paina-waikiki-luau",
      "paradise-cove-luau"
     ]
    ]
@@ -9668,10 +9637,6 @@
     "Events",
     [
      "kukui-grove-light-show",
-     "waipa-christmas-craft-fair",
-     "lights-on-rice-parade",
-     "kauai-island-crafters-fair",
-     "henry-kapono-christmas-anaina-hou",
      "hanapepe-art-night"
     ]
    ]
@@ -9710,7 +9675,6 @@
      "hanakapiai-beach",
      "wainiha-bay",
      "lumahai-beach",
-     "waipa-farmers-market",
      "waipa-food-farm-tours",
      "wainiha-country-market"
     ]
@@ -10003,7 +9967,6 @@
    "aloha-tower-stage",
    "blue-note-hawaii",
    "blue-note-chico-bean",
-   "chinatown-first-friday",
    "blue-note-chrisette-michele",
    "dukes-waikiki",
    "dukes-on-sunday-henry-kapono",
@@ -10014,7 +9977,6 @@
    "hawaii-theatre",
    "hawaiian-brians-slack-key-lounge",
    "honolulu-city-lights",
-   "john-denver-christmas",
    "hulas-johnny-stahley-dec19",
    "kani-ka-pila-grille",
    "lewers-lounge",
@@ -10031,7 +9993,6 @@
    "rhc-ukulele-lessons",
    "santas-village",
    "slack-key-leads-2026",
-   "waitiki-7",
    "green-lady-tropical-jazz-tuesdays",
    "vans-triple-crown",
    "waikiki-beach-walk-holiday-mele",
@@ -10091,7 +10052,6 @@
    "germaines-luau",
    "ka-moana-luau",
    "kaula-luau",
-   "paina-waikiki-luau",
    "ahaaina-royal-hawaiian-luau",
    "paradise-cove-luau"
   ],
@@ -10187,7 +10147,6 @@
    "waikapalae-wet-cave",
    "wainiha-bay",
    "wainiha-country-market",
-   "waipa-farmers-market",
    "waipa-food-farm-tours",
    "waioli-valley",
    "haena-wildlife",
@@ -10371,11 +10330,7 @@
   ],
   "xmas-events": [
    "hanapepe-art-night",
-   "henry-kapono-christmas-anaina-hou",
-   "kauai-island-crafters-fair",
-   "kukui-grove-light-show",
-   "lights-on-rice-parade",
-   "waipa-christmas-craft-fair"
+   "kukui-grove-light-show"
   ],
   "kauai-stay": [
    "one-hotel-hanalei-bay",

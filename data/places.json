@@ -1979,34 +1979,6 @@
    "region": ""
   },
   {
-   "id": "chinatown-first-friday",
-   "name": "Chinatown First Friday",
-   "short": "",
-   "island": "Oahu",
-   "chapter": "oahu",
-   "card": "oahu-music",
-   "category": "xmas",
-   "kind": "event",
-   "area": "Chinatown",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "blurb": "Monthly art walk. None in the window (First Friday is Jan 1).",
-   "check": "",
-   "status": "likely",
-   "rows": [],
-   "hours": "",
-   "closed_days": "",
-   "days": {},
-   "price": "",
-   "reservation": "",
-   "phone": "",
-   "website": "",
-   "book": "",
-   "sources": [],
-   "region": ""
-  },
-  {
    "id": "hawaii-theatre",
    "name": "Hawaii Theatre",
    "short": "",
@@ -2037,43 +2009,6 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://theater.guide/venue/hawaii-theatre/"
-   ],
-   "region": ""
-  },
-  {
-   "id": "john-denver-christmas",
-   "name": "John Denver Christmas (Hawaii Theatre)",
-   "short": "",
-   "island": "Oahu",
-   "chapter": "oahu",
-   "card": "oahu-music",
-   "category": "music",
-   "kind": "music",
-   "area": "Downtown Honolulu",
-   "address": "",
-   "lat": 21.3109813,
-   "lng": -157.8612348,
-   "blurb": "Christmas concert at the Hawaii Theatre on Dec 27, after the Honolulu leg.",
-   "check": "",
-   "status": "likely",
-   "rows": [
-    [
-     "Date",
-     "Dec 27"
-    ]
-   ],
-   "hours": "",
-   "closed_days": "",
-   "days": {},
-   "price": "$60.50-$90.50",
-   "reservation": "",
-   "phone": "",
-   "website": "",
-   "book": "",
-   "sources": [
-    "https://www.gohawaii.com/islands/o%CA%BBahu/events/john-denver-christmas",
-    "https://www.hawaiipublicradio.org/community-calendar/event/john-denver-christmas-26-08-2026-15-16-57",
     "https://theater.guide/venue/hawaii-theatre/"
    ],
    "region": ""
@@ -2395,39 +2330,6 @@
     "https://www.hawaiiactivities.com/en/hawaii/oahu/a/200821",
     "https://theoahuist.com/blog/paradise-cove-closed-after-47-years-what-replaced-it-isnt-on-the-same-land"
    ],
-   "region": ""
-  },
-  {
-   "id": "paina-waikiki-luau",
-   "name": "Paina Waikiki Luau",
-   "short": "",
-   "island": "Oahu",
-   "chapter": "oahu",
-   "card": "oahu-luau",
-   "category": "luau",
-   "kind": "luau",
-   "area": "Waikiki (Waikiki Beach Marriott)",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "blurb": "Waikiki Beach Marriott luau listed for Christmas Day only, outside the window.",
-   "check": "",
-   "status": "likely",
-   "rows": [
-    [
-     "Date",
-     "Dec 25 only"
-    ]
-   ],
-   "hours": "",
-   "closed_days": "",
-   "days": {},
-   "price": "$220-250",
-   "reservation": "",
-   "phone": "",
-   "website": "",
-   "book": "",
-   "sources": [],
    "region": ""
   },
   {
@@ -3633,10 +3535,6 @@
      "Maunakea Mai Tai $18, Lapu Lapu $20, Trader Noa's Old Fashioned $20. Menu rotates."
     ],
     [
-     "Waitiki",
-     "A Waitiki mai tai meetup was held there June 3, 2026."
-    ],
-    [
      "Older hours (superseded)",
      "Or Sun-Thu 6-10 and Fri-Sat 6 pm-midnight."
     ]
@@ -4150,48 +4048,6 @@
    "book": "",
    "sources": [
     "https://www.honolulumagazine.com/?p=33607"
-   ],
-   "region": ""
-  },
-  {
-   "id": "waitiki-7",
-   "name": "The Waitiki 7",
-   "short": "",
-   "island": "Oahu",
-   "chapter": "oahu",
-   "card": "oahu-music",
-   "category": "music",
-   "kind": "music",
-   "area": "Honolulu",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "blurb": "Exotica band. Not playing Honolulu during the trip, with shows Jan 6-7, 2027 at 7 pm.",
-   "check": "",
-   "status": "confirmed",
-   "rows": [
-    [
-     "Next shows",
-     "Jan 6-7, 2027 at 7 pm each night, with vibraphonist Mika Mimura."
-    ],
-    [
-     "Past",
-     "Waitiki mai tai meetup at Skull & Crown June 3, 2026. Halekulani House Without a Key event May 2025."
-    ]
-   ],
-   "hours": "",
-   "closed_days": "",
-   "days": {},
-   "price": "",
-   "reservation": "",
-   "phone": "",
-   "website": "",
-   "book": "",
-   "sources": [
-    "https://waitiki.com/shows",
-    "https://www.waitiki.com/shows",
-    "https://www.waitiki.com/notebook/waitiki-weekend-2026",
-    "https://www.halekulani.com/events/waitiki-7-exotica-music-live-at-house-without-a-key/"
    ],
    "region": ""
   },
@@ -6844,7 +6700,7 @@
     ],
     [
      "Other activity on site",
-     "Waipā Farmers Market Tuesdays 2 PM to dusk. Waipā Food & Farm Tours Tue, Wed, Thu 9 AM to 12:30 PM"
+     "Waipā Food & Farm Tours Tue, Wed, Thu 9 AM to 12:30 PM"
     ]
    ],
    "hours": "Free parking until dusk daily. Older copy says 6 AM to 7 PM",
@@ -8148,12 +8004,10 @@
    "hours": "Tuesday to Friday 8:15 AM to 4:00 PM (Friday opens 8:45 AM). Entrance gate closes 2:15 PM",
    "closed_days": "Saturdays (until further notice). Dec 24 and Dec 25",
    "days": {
-    "2026-12-22": "Open (Tuesday)",
     "2026-12-23": "Open",
     "2026-12-24": "Closed",
     "2026-12-25": "Closed",
-    "2026-12-26": "Closed (Saturday)",
-    "2026-12-29": "Open (Tuesday)"
+    "2026-12-26": "Closed (Saturday)"
    },
    "price": "Adults $30, kamaʻāina $10, children 12 and under free, $5 North Shore Shuttle discount. Another page lists $25 via North Shore Shuttle",
    "reservation": "Online reservations open 30 days ahead. Strongly encouraged for parking. Required for guided tours",
@@ -8261,50 +8115,6 @@
    "sources": [
     "https://www.hawaii-guide.com/kauai/beaches/lumahai_beach",
     "https://hidot.hawaii.gov/highways/24-7-single-lane-closure-on-kuhio-highway-route-560-near-lumaha%ca%bbi/"
-   ],
-   "region": "North shore"
-  },
-  {
-   "id": "waipa-farmers-market",
-   "name": "Waipā Farmers Market",
-   "short": "Waipā market",
-   "island": "Kauai",
-   "chapter": "haena",
-   "card": "haena-places",
-   "category": "food",
-   "kind": "market",
-   "area": "Waipā, Hanalei",
-   "address": "5-5785A Kuhio Hwy, Hanalei, HI 96714",
-   "lat": 22.2029394,
-   "lng": -159.5131337,
-   "blurb": "Weekly farmers market at Waipā near the shuttle lot, Tuesdays only.",
-   "check": "Market on Dec 22 before the holiday",
-   "status": "confirmed",
-   "rows": [
-    [
-     "Day",
-     "Every Tuesday, 2 PM to dusk"
-    ],
-    [
-     "Dec 23",
-     "No market on Wednesday"
-    ]
-   ],
-   "hours": "Tuesdays 2 PM to dusk",
-   "closed_days": "All days except Tuesday",
-   "days": {
-    "2026-12-22": "2 PM to dusk",
-    "2026-12-23": "No market (Wednesday)",
-    "2026-12-29": "2 PM to dusk (Tuesday)"
-   },
-   "price": "",
-   "reservation": "",
-   "phone": "(808) 826-9969",
-   "website": "https://waipafoundation.org/farmers-market/",
-   "book": "",
-   "sources": [
-    "https://waipafoundation.org/farmers-market/",
-    "https://waipafoundation.org/maps/"
    ],
    "region": "North shore"
   },
@@ -10744,14 +10554,12 @@
    "hours": "Mon to Fri, 7:30 AM",
    "closed_days": "Sat, Sun",
    "days": {
-    "2026-12-22": "Weekday departure listed",
     "2026-12-23": "Weekday departure listed (Hāʻena day)",
     "2026-12-24": "Weekday departure listed.",
     "2026-12-25": "Weekday but holiday.",
     "2026-12-26": "No departure (Saturday)",
     "2026-12-27": "No departure (Sunday)",
-    "2026-12-28": "Weekday departure listed",
-    "2026-12-29": "Weekday departure listed (departure day)"
+    "2026-12-28": "Weekday departure listed"
    },
    "price": "$200 adult, $164 child (6 to 12), plus 7.712% tax",
    "reservation": "Cancel at least 48 hr before.",
@@ -11166,12 +10974,10 @@
    "hours": "House tours Tue, Thu, Sat 9 AM to 3 PM",
    "closed_days": "House closed Sun, Mon, Wed, Fri",
    "days": {
-    "2026-12-22": "House tours 9 AM to 3 PM (Tue)",
     "2026-12-23": "House closed (Wed). Grounds fine to stroll",
     "2026-12-24": "House tours 9 AM to 3 PM (Thu)",
     "2026-12-25": "House closed (Fri)",
-    "2026-12-26": "House tours 9 AM to 3 PM (Sat)",
-    "2026-12-29": "House tours 9 AM to 3 PM (Tue)"
+    "2026-12-26": "House tours 9 AM to 3 PM (Sat)"
    },
    "price": "Admission price not listed",
    "reservation": "",
@@ -11225,10 +11031,8 @@
    "hours": "Tue, Wed, Thu 9 AM to 12:30 PM",
    "closed_days": "Fri to Mon (no tours)",
    "days": {
-    "2026-12-22": "Tour 9 AM to 12:30 PM",
     "2026-12-23": "Tour 9 AM to 12:30 PM",
-    "2026-12-24": "Tour 9 AM to 12:30 PM",
-    "2026-12-29": "Tour 9 AM to 12:30 PM"
+    "2026-12-24": "Tour 9 AM to 12:30 PM"
    },
    "price": "",
    "reservation": "",
@@ -11441,14 +11245,12 @@
    "hours": "Wed to Sat 10 AM to 4 PM. Last entry 3:30 PM",
    "closed_days": "Sun, Mon, Tue. Major holidays and some Saturdays before them",
    "days": {
-    "2026-12-22": "Closed (Tue)",
     "2026-12-23": "Likely open 10 AM to 4 PM",
     "2026-12-24": "Likely open 10 AM to 4 PM (best day)",
     "2026-12-25": "Closed (Christmas)",
     "2026-12-26": "Likely closed",
     "2026-12-27": "Closed (Sun)",
-    "2026-12-28": "Closed (Mon)",
-    "2026-12-29": "Closed (Tue)"
+    "2026-12-28": "Closed (Mon)"
    },
    "price": "$11 adult plus $1 reservation fee",
    "reservation": "Recreation.gov timed entry, ages 16+, opens 60 days ahead. Dec 24 bookable now",
@@ -11996,12 +11798,10 @@
    "hours": "Dinner 5 to 9 PM, Tue to Sat",
    "closed_days": "Sun, Mon",
    "days": {
-    "2026-12-22": "5 to 9 PM",
     "2026-12-23": "5 to 9 PM",
     "2026-12-26": "5 to 9 PM",
     "2026-12-27": "Closed (Sun)",
-    "2026-12-28": "Closed (Mon)",
-    "2026-12-29": "5 to 9 PM"
+    "2026-12-28": "Closed (Mon)"
    },
    "price": "$$$",
    "reservation": "Recommended",
@@ -12142,7 +11942,6 @@
    "hours": "Mon to Sat 11 AM to 8 PM",
    "closed_days": "Sunday not listed (assume closed)",
    "days": {
-    "2026-12-22": "11 AM to 8 PM",
     "2026-12-23": "11 AM to 8 PM",
     "2026-12-24": "11 AM to 8 PM",
     "2026-12-25": "Likely closed, not stated",
@@ -12899,9 +12698,7 @@
    "hours": "Tue and Thu. Check-in 5:15 PM",
    "closed_days": "Wed to Mon",
    "days": {
-    "2026-12-22": "Check-in 5:15 PM",
-    "2026-12-24": "Check-in 5:15 PM",
-    "2026-12-29": "Check-in 5:15 PM"
+    "2026-12-24": "Check-in 5:15 PM"
    },
    "price": "About $193.75 adult (14+) per lovebigisland. $204 on kauai.com",
    "reservation": "",
@@ -12962,10 +12759,8 @@
    "hours": "Tue and Fri, plus Mon in December. Check-in 4:45 to 5:30 PM",
    "closed_days": "Wed, Thu, Sat, Sun",
    "days": {
-    "2026-12-22": "Show night",
     "2026-12-25": "Show night if running on Christmas",
-    "2026-12-28": "Show night",
-    "2026-12-29": "Show night"
+    "2026-12-28": "Show night"
    },
    "price": "Hawaiian $181.26 ($189.32 with tax). Silver $200.34. Gold $222.60. Manor House $262.88",
    "reservation": "",
@@ -13079,9 +12874,7 @@
    "hours": "Tue and Sat, 5:30 PM",
    "closed_days": "Sun to Mon, Wed to Fri",
    "days": {
-    "2026-12-22": "5:30 PM",
-    "2026-12-26": "5:30 PM",
-    "2026-12-29": "5:30 PM"
+    "2026-12-26": "5:30 PM"
    },
    "price": "$215.33 adult",
    "reservation": "",
@@ -13118,10 +12911,8 @@
    "hours": "Sun, Tue, Fri",
    "closed_days": "",
    "days": {
-    "2026-12-22": "Show night",
     "2026-12-25": "Show night",
-    "2026-12-27": "Show night",
-    "2026-12-29": "Show night"
+    "2026-12-27": "Show night"
    },
    "price": "$95 to $110 with a 2 to 5 PM time on another",
    "reservation": "",
@@ -14050,9 +13841,7 @@
    "hours": "Tuesdays and Thursdays 9 AM to 1 PM",
    "closed_days": "",
    "days": {
-    "2026-12-22": "9 AM to 1 PM",
-    "2026-12-24": "9 AM to 1 PM",
-    "2026-12-29": "9 AM to 1 PM"
+    "2026-12-24": "9 AM to 1 PM"
    },
    "price": "",
    "reservation": "",
@@ -14303,128 +14092,6 @@
    "book": "",
    "sources": [],
    "region": "East side and Līhuʻe"
-  },
-  {
-   "id": "waipa-christmas-craft-fair",
-   "name": "Waipa Christmas Craft Fair",
-   "short": "",
-   "island": "Kauai",
-   "chapter": "christmas",
-   "card": "xmas-events",
-   "category": "xmas",
-   "kind": "event",
-   "area": "Hanalei (Waipa)",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "blurb": "Christmas craft fair at Waipa on Dec 6, before the trip.",
-   "check": "",
-   "status": "confirmed",
-   "rows": [],
-   "hours": "",
-   "closed_days": "",
-   "days": {},
-   "price": "",
-   "reservation": "",
-   "phone": "",
-   "website": "",
-   "book": "",
-   "sources": [
-    "https://waipafoundation.org/pages/markets-festivals-events"
-   ],
-   "region": "North shore"
-  },
-  {
-   "id": "lights-on-rice-parade",
-   "name": "Lights on Rice parade",
-   "short": "",
-   "island": "Kauai",
-   "chapter": "christmas",
-   "card": "xmas-events",
-   "category": "xmas",
-   "kind": "event",
-   "area": "Līhuʻe",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "blurb": "Līhuʻe holiday parade on Dec 4, before the trip.",
-   "check": "",
-   "status": "confirmed",
-   "rows": [],
-   "hours": "",
-   "closed_days": "",
-   "days": {},
-   "price": "",
-   "reservation": "",
-   "phone": "",
-   "website": "",
-   "book": "",
-   "sources": [
-    "https://www.thegardenisland.com/2026/12/07/lifestyles/its-all-about-the-lights/",
-    "https://content.govdelivery.com/accounts/HIKAUAICOUNTY/bulletins/432433c"
-   ],
-   "region": "East side and Līhuʻe"
-  },
-  {
-   "id": "kauai-island-crafters-fair",
-   "name": "Kauaʻi Island Crafters Fair",
-   "short": "",
-   "island": "Kauai",
-   "chapter": "christmas",
-   "card": "xmas-events",
-   "category": "xmas",
-   "kind": "event",
-   "area": "Princeville",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "blurb": "Crafters fair at Church of the Pacific, Princeville, on Dec 12, 8 AM to 2 PM (before the trip. Year not confirmed as 2026).",
-   "check": "",
-   "status": "unconfirmed",
-   "rows": [],
-   "hours": "",
-   "closed_days": "",
-   "days": {},
-   "price": "",
-   "reservation": "",
-   "phone": "",
-   "website": "",
-   "book": "",
-   "sources": [
-    "https://aws.hawaii-guide.com/blog/kauai-events-in-december",
-    "https://www.suite-paradise.com/blog/holidays/how-celebrate-christmas-kauai"
-   ],
-   "region": "North shore"
-  },
-  {
-   "id": "henry-kapono-christmas-anaina-hou",
-   "name": "Henry Kapono Christmas concert, Anaina Hou",
-   "short": "",
-   "island": "Kauai",
-   "chapter": "christmas",
-   "card": "xmas-events",
-   "category": "xmas",
-   "kind": "event",
-   "area": "Kīlauea",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "blurb": "Christmas concert listed for Dec 14, 2024 only.",
-   "check": "",
-   "status": "unconfirmed",
-   "rows": [],
-   "hours": "",
-   "closed_days": "",
-   "days": {},
-   "price": "",
-   "reservation": "",
-   "phone": "",
-   "website": "",
-   "book": "",
-   "sources": [
-    "https://aws.hawaii-guide.com/blog/kauai-events-in-december"
-   ],
-   "region": "North shore"
   },
   {
    "id": "hanapepe-art-night",
@@ -17415,16 +17082,6 @@
    "blurb": "Downtown theater with no shows found Dec 19-22."
   },
   {
-   "id": "john-denver-christmas",
-   "name": "John Denver Christmas (Hawaii Theatre)",
-   "island": "Oahu",
-   "category": "music",
-   "lat": 21.3109813,
-   "lng": -157.8612348,
-   "address": "",
-   "blurb": "Christmas concert at the Hawaii Theatre on Dec 27, after the Honolulu leg."
-  },
-  {
    "id": "waikiki-shell",
    "name": "Waikiki Shell",
    "island": "Oahu",
@@ -18243,16 +17900,6 @@
    "lng": -159.5295456,
    "address": "",
    "blurb": "Wide crescent beach with black lava rock, known from South Pacific (1958). Dangerous winter shore break."
-  },
-  {
-   "id": "waipa-farmers-market",
-   "name": "Waipā Farmers Market",
-   "island": "Kauai",
-   "category": "food",
-   "lat": 22.2029394,
-   "lng": -159.5131337,
-   "address": "5-5785A Kuhio Hwy, Hanalei, HI 96714",
-   "blurb": "Weekly farmers market at Waipā near the shuttle lot, Tuesdays only."
   },
   {
    "id": "hanalei-colony-resort",
