@@ -9363,7 +9363,13 @@
   ],
   "oahu-stay": [
    [
-    "Hotels",
+    "Our Airbnb",
+    [
+     "our-airbnb-honolulu"
+    ]
+   ],
+   [
+    "Other hotels",
     [
      "surfjack-hotel",
      "the-laylow",
@@ -9549,6 +9555,12 @@
    ]
   ],
   "kauai-stay": [
+   [
+    "Our place",
+    [
+     "our-place-princeville"
+    ]
+   ],
    [
     "North shore",
     [
@@ -9927,6 +9939,44 @@
   "https://www.thegardenisland.com/?p=427961"
  ],
  "cards": {
+  "oahu-stay": [
+   "bposhtels",
+   "hotel-renew",
+   "lotus-honolulu",
+   "our-airbnb-honolulu",
+   "the-laylow",
+   "the-modern-honolulu",
+   "surfjack-hotel",
+   "waikiki-beachside-hostel",
+   "waikiki-parc"
+  ],
+  "kauai-stay": [
+   "one-hotel-hanalei-bay",
+   "aloha-beach-resort",
+   "aston-islander",
+   "banyan-harbor-resort",
+   "garden-island-inn",
+   "hanalei-bay-resort",
+   "hanalei-inn",
+   "hilton-garden-inn-wailua-bay",
+   "kauai-beach-resort",
+   "kauai-inn",
+   "kauai-palms-hotel",
+   "kauai-shores-hotel",
+   "kiahuna-plantation",
+   "koa-kea",
+   "north-shore-vacation-rentals",
+   "our-place-princeville",
+   "plantation-hale-suites",
+   "poipu-plantation",
+   "pono-kai-resort",
+   "sheraton-coconut-beach",
+   "sheraton-kauai-resort",
+   "cliffs-at-princeville",
+   "iso-hotel",
+   "waimea-plantation-cottages",
+   "westin-princeville"
+  ],
   "oahu-see": [
    "hanauma-bay-nature-preserve",
    "diamond-head-state-monument",
@@ -10054,16 +10104,6 @@
    "kaula-luau",
    "ahaaina-royal-hawaiian-luau",
    "paradise-cove-luau"
-  ],
-  "oahu-stay": [
-   "bposhtels",
-   "hotel-renew",
-   "lotus-honolulu",
-   "the-laylow",
-   "the-modern-honolulu",
-   "surfjack-hotel",
-   "waikiki-beachside-hostel",
-   "waikiki-parc"
   ],
   "getting-places": [
    "bike-doktor",
@@ -10331,32 +10371,6 @@
   "xmas-events": [
    "hanapepe-art-night",
    "kukui-grove-light-show"
-  ],
-  "kauai-stay": [
-   "one-hotel-hanalei-bay",
-   "aloha-beach-resort",
-   "aston-islander",
-   "banyan-harbor-resort",
-   "garden-island-inn",
-   "hanalei-bay-resort",
-   "hanalei-inn",
-   "hilton-garden-inn-wailua-bay",
-   "kauai-beach-resort",
-   "kauai-inn",
-   "kauai-palms-hotel",
-   "kauai-shores-hotel",
-   "kiahuna-plantation",
-   "koa-kea",
-   "north-shore-vacation-rentals",
-   "plantation-hale-suites",
-   "poipu-plantation",
-   "pono-kai-resort",
-   "sheraton-coconut-beach",
-   "sheraton-kauai-resort",
-   "cliffs-at-princeville",
-   "iso-hotel",
-   "waimea-plantation-cottages",
-   "westin-princeville"
   ]
  }
 }

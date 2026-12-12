@@ -83,7 +83,7 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
   function tile(o) {
     const img = o.art ? `<span class="tile-img tile-garn" style="--c:var(--wsp-cat-${esc(o.cat || 'landmark')})">${o.art}</span>` : o.img ? `<img class="tile-img" src="${esc(o.img)}" alt="" loading="lazy" onerror="this.classList.add('is-gone')">` : `<span class="tile-img tile-cat" style="--c:var(--wsp-cat-${esc(o.cat || 'landmark')})"></span>`;
     const bare = o.bare || (!o.art && !o.img);   /* no picture: no placeholder block */
-    return `<li class="tile${bare ? ' tile--bare' : ''}" ${o.attrs || ''}>${bare ? '' : img}<div class="tile-t"><h3>${esc(o.name)}</h3>${o.line ? `<p class="tile-line">${o.line}</p>` : ''}</div><button class="btn btn--sm tile-more" type="button" aria-label="Read more: ${esc(o.name)}" ${o.open}>Read more</button></li>`;
+    return `<li class="tile${bare ? ' tile--bare' : ''}" ${o.attrs || ''}>${bare ? '' : img}<div class="tile-t"><h3>${esc(o.name)}</h3>${o.line ? `<p class="tile-line">${o.line}</p>` : ''}${o.away ? `<p class="tile-away">${o.away}</p>` : ''}</div><button class="btn btn--sm tile-more" type="button" aria-label="Read more: ${esc(o.name)}" ${o.open}>Read more</button></li>`;
   }
   function placeRow(loc, opts = {}) {
     const cat = loc.category || 'landmark';
@@ -265,6 +265,7 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
     const add = (k, v) => { if (v) rows.push([k, v]); };
     const days = Object.keys(p.days || {}).sort();
     if (days.length) add('Your dates', days.map(d => `<b>${esc(longDate(d))}</b> ${esc(p.days[d])}`).join('<br>'));
+    if (p.from_home) add(esc(p.from_home.label), esc(p.from_home.text));   /* Snacks, Dec 12: how far from where we sleep */
     add('Hours', esc(p.hours)); add('Closed', esc(p.closed_days)); add('Price', esc(p.price)); add('Booking', esc(p.reservation));
     arr(p.rows).forEach(([k, v]) => add(esc(k), esc(v)));
     add('Address', esc(p.address));
@@ -293,7 +294,7 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
   function placeTile(p, showIsland) {
     const line = [showIsland ? ISL[p.island] : '', p.area && p.area !== (ISL[p.island] || p.island) ? p.area : ''].filter(Boolean).join(' · ');
     const st = p.status === 'closed' ? ' · Closed' : '';
-    return tile({ bare: true, cat: p.category, name: p.name, line: esc(line + st), open: `data-place="${esc(p.id)}"`, attrs: `data-id="${esc(p.id)}"${p.check && p.status !== 'closed' ? ' data-check' : ''}${p.status === 'closed' ? ' data-closed' : ''}` });
+    return tile({ bare: true, cat: p.category, name: p.name, line: esc(line + st), away: p.from_home ? esc(p.from_home.tag) : '', open: `data-place="${esc(p.id)}"`, attrs: `data-id="${esc(p.id)}"${p.check && p.status !== 'closed' ? ' data-check' : ''}${p.status === 'closed' ? ' data-closed' : ''}` });
   }
   /* a card of places, grouped: one tab per group, or one list when there is a single group */
   function renderGroups(cardId, groups, lead) {

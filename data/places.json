@@ -1,6 +1,86 @@
 {
  "places": [
   {
+   "id": "our-airbnb-honolulu",
+   "name": "Our Airbnb",
+   "short": "",
+   "island": "Oahu",
+   "chapter": "oahu",
+   "card": "oahu-stay",
+   "category": "stay",
+   "kind": "lodging",
+   "area": "Waikīkī",
+   "address": "2427 Kūhiō Avenue, Unit 2005, Honolulu, HI 96815",
+   "lat": 21.2765199,
+   "lng": -157.8238518,
+   "blurb": "Home base for the Oʻahu nights, on Kūhiō Avenue in the middle of Waikīkī.",
+   "check": "",
+   "status": "confirmed",
+   "rows": [
+    [
+     "Building",
+     "Pacific Monarch"
+    ],
+    [
+     "Unit",
+     "2005"
+    ]
+   ],
+   "hours": "",
+   "closed_days": "",
+   "days": {},
+   "price": "",
+   "reservation": "",
+   "phone": "",
+   "website": "",
+   "book": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/502084732"
+   ],
+   "home": true,
+   "region": ""
+  },
+  {
+   "id": "our-place-princeville",
+   "name": "Our Princeville place",
+   "short": "",
+   "island": "Kauai",
+   "chapter": "kauai",
+   "card": "kauai-stay",
+   "category": "stay",
+   "kind": "lodging",
+   "area": "Princeville",
+   "address": "4770 Pepelani Loop, Unit 229 B, Princeville, HI 96722",
+   "lat": 22.2217843,
+   "lng": -159.4778594,
+   "blurb": "Home base on the north shore, Dec 22 to 25.",
+   "check": "",
+   "status": "confirmed",
+   "rows": [
+    [
+     "Nights",
+     "Dec 22 to 25"
+    ],
+    [
+     "Unit",
+     "229 B"
+    ]
+   ],
+   "hours": "",
+   "closed_days": "",
+   "days": {},
+   "price": "",
+   "reservation": "",
+   "phone": "",
+   "website": "",
+   "book": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/45803650"
+   ],
+   "home": true,
+   "region": "North shore"
+  },
+  {
    "id": "uss-arizona-memorial",
    "name": "USS Arizona Memorial (Pearl Harbor National Memorial)",
    "short": "USS Arizona Memorial",
@@ -88,6 +168,11 @@
     "https://www.nps.gov/perl/planyourvisit/basicinfo.htm",
     "https://www.nps.gov/perl/faq-s.htm"
    ],
+   "from_home": {
+    "tag": "14 mi drive",
+    "text": "14 miles, about 28 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -132,6 +217,11 @@
    "sources": [
     "https://ussmissouri.org/plan-your-visit/buy-tickets"
    ],
+   "from_home": {
+    "tag": "14 mi drive",
+    "text": "14 miles, about 27 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -172,6 +262,11 @@
    "sources": [
     "https://www.pearlharboraviationmuseum.org/?p=82"
    ],
+   "from_home": {
+    "tag": "14 mi drive",
+    "text": "14 miles, about 28 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -207,6 +302,11 @@
    "sources": [
     "https://ussmissouri.org/plan-your-visit/buy-tickets"
    ],
+   "from_home": {
+    "tag": "12 mi drive",
+    "text": "12 miles, about 23 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -263,6 +363,11 @@
    "sources": [
     "https://www.iolanipalace.org/visit/hours/"
    ],
+   "from_home": {
+    "tag": "3.9 mi drive",
+    "text": "3.9 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -321,6 +426,11 @@
     "https://gostateparks.hawaii.gov/diamondhead/about",
     "https://gostateparks.hawaii.gov/diamondhead/faq"
    ],
+   "from_home": {
+    "tag": "2.6 mi drive",
+    "text": "2.6 miles, about 12 minutes by car without traffic, or 58 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -365,6 +475,11 @@
     "https://governor.hawaii.gov/?p=11072",
     "https://www.shakaguide.com/planyourtrip/oahu/manoa-falls-travel-guide"
    ],
+   "from_home": {
+    "tag": "6.0 mi drive",
+    "text": "6.0 miles, about 24 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -410,6 +525,11 @@
     "https://manoa.hawaii.edu/lyon/visit/visit-lyon",
     "https://manoa.hawaii.edu/lyon/homepage/lyon-calendar-of-events-and-closures/"
    ],
+   "from_home": {
+    "tag": "5.6 mi drive",
+    "text": "5.6 miles, about 19 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -423,8 +543,8 @@
    "kind": "hike",
    "area": "East Oahu (Makapuu)",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.3033867,
+   "lng": -157.652789,
    "blurb": "A 2-mile round-trip trail with 500 feet of gain, coastal views and whales in season.",
    "check": "Check for a Tuesday morning closure if going Dec 22.",
    "status": "likely",
@@ -458,6 +578,11 @@
     "https://dlnr.hawaii.gov/dsp/hiking/oahu/makapuu-point-lighthouse-trail/",
     "https://governor.hawaii.gov/?p=11942"
    ],
+   "from_home": {
+    "tag": "14 mi drive",
+    "text": "14 miles, about 32 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -471,8 +596,8 @@
    "kind": "beach",
    "area": "East Oahu (Hawaii Kai)",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2696208,
+   "lng": -157.6938065,
    "blurb": "Protected, east-facing snorkel bay. The best snorkeling option, open only Sat Dec 19 or Sun Dec 20 in this window.",
    "check": "Reserve at 7 a.m. HST two days ahead. Check waves and tides.",
    "status": "confirmed",
@@ -520,6 +645,11 @@
     "https://www.hawaiinewsnow.com/2026/08/05/hanauma-bay-closure-extended-additional-repairs/",
     "https://hawaii.com/blog/hanauma-bay"
    ],
+   "from_home": {
+    "tag": "10 mi drive",
+    "text": "10 miles, about 26 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -560,6 +690,11 @@
    "sources": [
     "https://www.waimeavalley.net/admissions"
    ],
+   "from_home": {
+    "tag": "39 mi drive",
+    "text": "39 miles, about 70 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -620,6 +755,11 @@
    "sources": [
     "https://www.kualoa.com/faq"
    ],
+   "from_home": {
+    "tag": "23 mi drive",
+    "text": "23 miles, about 49 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -664,6 +804,11 @@
    "sources": [
     "https://byodo-in.com/visit/"
    ],
+   "from_home": {
+    "tag": "16 mi drive",
+    "text": "16 miles, about 36 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -712,6 +857,11 @@
    "sources": [
     "https://BishopMuseum.org/visit"
    ],
+   "from_home": {
+    "tag": "6.1 mi drive",
+    "text": "6.1 miles, about 13 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -756,6 +906,11 @@
    "sources": [
     "https://honolulumuseum.org/visit"
    ],
+   "from_home": {
+    "tag": "3.3 mi drive",
+    "text": "3.3 miles, about 9 minutes by car without traffic, or 62 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -800,6 +955,11 @@
    "sources": [
     "https://www.honolulu.gov/dpr/honolulu-botanical-gardens/foster-botanical-garden/"
    ],
+   "from_home": {
+    "tag": "4.4 mi drive",
+    "text": "4.4 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -839,6 +999,11 @@
    "sources": [
     "https://www.waikikiaquarium.org"
    ],
+   "from_home": {
+    "tag": "0.8 mi walk",
+    "text": "0.8 miles, about 18 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -885,6 +1050,11 @@
     "https://hidot.hawaii.gov/?p=18444",
     "https://www.hawaiipublicradio.org/local-news/2026-04-13/highway-lane-closure-near-waimea-bay-could-last-months"
    ],
+   "from_home": {
+    "tag": "39 mi drive",
+    "text": "39 miles, about 66 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -926,6 +1096,11 @@
     "https://www.monsterenergy.com/en-us/surf/this-way-in-a-monster-energy-preview-of-the-2026-lexus-pipe-masters/",
     "https://oceansafety.hawaii.gov/hawaiis-surf-seasons/"
    ],
+   "from_home": {
+    "tag": "42 mi drive",
+    "text": "42 miles, about 74 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -939,8 +1114,8 @@
    "kind": "beach",
    "area": "North Shore (Haleiwa)",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.5926578,
+   "lng": -158.1082177,
    "blurb": "Surf town beach park, calmer on small days.",
    "check": "",
    "status": "likely",
@@ -959,6 +1134,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "35 mi drive",
+    "text": "35 miles, about 60 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -972,8 +1152,8 @@
    "kind": "beach",
    "area": "North Shore",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.6513213,
+   "lng": -158.062371,
    "blurb": "North Shore snorkel coves that are usually rough in winter.",
    "check": "",
    "status": "likely",
@@ -992,6 +1172,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "40 mi drive",
+    "text": "40 miles, about 69 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1037,6 +1222,11 @@
     "https://dlnr.hawaii.gov/?p=37816",
     "https://dlnr.hawaii.gov/blog/2026/04/11/nr26-43/"
    ],
+   "from_home": {
+    "tag": "48 mi drive",
+    "text": "48 miles, about 88 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1093,6 +1283,11 @@
     "https://www.hawaiinewsnow.com/2026/02/20/frustrations-aired-proposed-permanent-parking-ban-lanikai/",
     "https://www.honolulu.gov/dts/kailua-and-lanikai-parking-restrictions-implemented-for-christmas-and-new-years-day-weekends/"
    ],
+   "from_home": {
+    "tag": "16 mi drive",
+    "text": "16 miles, about 34 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1126,6 +1321,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "2.2 mi drive",
+    "text": "2.2 miles, about 7 minutes by car without traffic, or 44 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1159,6 +1359,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "0.2 mi walk",
+    "text": "0.2 miles, about 5 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1172,8 +1377,8 @@
    "kind": "sight",
    "area": "East Oahu",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2822906,
+   "lng": -157.6767605,
    "blurb": "Roadside blowhole and scenic coast. The cove is a swim-at-your-own-risk beach.",
    "check": "",
    "status": "unconfirmed",
@@ -1198,6 +1403,11 @@
    "sources": [
     "https://hawaii-guide-com.pages.dev/blog/hawaii-car-break-in-prevention-summer-2026"
    ],
+   "from_home": {
+    "tag": "11 mi drive",
+    "text": "11 miles, about 26 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1211,8 +1421,8 @@
    "kind": "beach",
    "area": "East Oahu",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.3113151,
+   "lng": -157.6602188,
    "blurb": "Beach with rough winter shorebreak.",
    "check": "",
    "status": "likely",
@@ -1231,6 +1441,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "14 mi drive",
+    "text": "14 miles, about 32 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1291,6 +1506,11 @@
    "sources": [
     "https://dlnr.hawaii.gov/blog/2026/04/11/nr26-43/"
    ],
+   "from_home": {
+    "tag": "25 mi drive",
+    "text": "25 miles, about 41 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1390,6 +1610,11 @@
     "https://www.hawaiinewsnow.com/2026/10/20/honolulu-city-lights-preparations-underway-with-new-light-tunnel-train-rides/",
     "https://www.honolulucitylights.org/faq"
    ],
+   "from_home": {
+    "tag": "3.7 mi drive",
+    "text": "3.7 miles, about 10 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1425,6 +1650,11 @@
    "sources": [
     "https://hawaiinewsnow.com/2026/12/03/honolulu-city-lights-open-dec-5/"
    ],
+   "from_home": {
+    "tag": "3.7 mi drive",
+    "text": "3.7 miles, about 10 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1438,8 +1668,8 @@
    "kind": "christmas",
    "area": "Hawaii Kai Marina",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2894961,
+   "lng": -157.6986427,
    "blurb": "Christmas boat parade at Hawaii Kai Marina in east Oahu.",
    "check": "",
    "status": "confirmed",
@@ -1462,6 +1692,11 @@
    "sources": [
     "https://www.hawaiimagazine.com/holiday-events-in-hawaii/"
    ],
+   "from_home": {
+    "tag": "9.4 mi drive",
+    "text": "9.4 miles, about 24 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1475,8 +1710,8 @@
    "kind": "christmas",
    "area": "Hawaii Convention Center",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2896704,
+   "lng": -157.8366057,
    "blurb": "Holiday ice show at the Hawaii Convention Center. Family-oriented.",
    "check": "",
    "status": "confirmed",
@@ -1492,6 +1727,11 @@
    "sources": [
     "https://www.hawaiimagazine.com/holiday-events-in-hawaii/"
    ],
+   "from_home": {
+    "tag": "1.4 mi walk",
+    "text": "1.4 miles, about 31 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1544,8 +1784,8 @@
    "kind": "event",
    "area": "Banzai Pipeline, Ehukai Beach Park, North Shore",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.6648415,
+   "lng": -158.050909,
    "blurb": "WSL season finale that decides the 2026 world titles. Runs only on days with surf.",
    "check": "Check the WSL site and surf forecast.",
    "status": "confirmed",
@@ -1578,6 +1818,11 @@
     "https://www.monsterenergy.com/en-us/surf/this-way-in-a-monster-energy-preview-of-the-2026-lexus-pipe-masters/",
     "https://en.wikipedia.org/wiki/2026_World_Surf_League"
    ],
+   "from_home": {
+    "tag": "41 mi drive",
+    "text": "41 miles, about 72 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1619,8 +1864,8 @@
    "kind": "event",
    "area": "Blaisdell Concert Hall",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.3010921,
+   "lng": -157.849815,
    "blurb": "Hawaii Symphony Orchestra plays the Elf film score live. Family and film fans.",
    "check": "Venue (Concert Hall vs Arena) and ticket price at myhso.org.",
    "status": "confirmed",
@@ -1645,6 +1890,11 @@
     "https://www.staradvertiser.com/2026/10/15/hawaii-news/hawaii-symphony-orchestra-2026-27-season/",
     "https://concerts50.com/show/hawaii-symphony-orchestra-in-honolulu-tickets-dec-19-2026"
    ],
+   "from_home": {
+    "tag": "3.1 mi drive",
+    "text": "3.1 miles, about 9 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1677,6 +1927,11 @@
    "sources": [
     "https://www.royalhawaiiancenter.com/Events"
    ],
+   "from_home": {
+    "tag": "0.5 mi walk",
+    "text": "0.5 miles, about 10 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1712,6 +1967,11 @@
    "sources": [
     "https://www.royalhawaiiancenter.com/Events"
    ],
+   "from_home": {
+    "tag": "0.5 mi walk",
+    "text": "0.5 miles, about 10 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1744,6 +2004,11 @@
    "sources": [
     "https://www.royalhawaiiancenter.com/Events"
    ],
+   "from_home": {
+    "tag": "0.5 mi walk",
+    "text": "0.5 miles, about 10 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1776,6 +2041,11 @@
    "sources": [
     "https://www.royalhawaiiancenter.com/Events"
    ],
+   "from_home": {
+    "tag": "0.5 mi walk",
+    "text": "0.5 miles, about 10 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1808,6 +2078,11 @@
    "sources": [
     "https://www.royalhawaiiancenter.com/Events"
    ],
+   "from_home": {
+    "tag": "0.5 mi walk",
+    "text": "0.5 miles, about 10 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1838,6 +2113,11 @@
    "sources": [
     "https://www.royalhawaiiancenter.com/Events"
    ],
+   "from_home": {
+    "tag": "0.5 mi walk",
+    "text": "0.5 miles, about 10 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1873,6 +2153,11 @@
    "sources": [
     "https://www.royalhawaiiancenter.com/Events"
    ],
+   "from_home": {
+    "tag": "0.5 mi walk",
+    "text": "0.5 miles, about 10 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1886,8 +2171,8 @@
    "kind": "christmas",
    "area": "Waikiki Beach Walk",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2795202,
+   "lng": -157.830978,
    "blurb": "Free hula and Christmas music. The 2025 edition ran nightly Dec 19-25, 6-7 PM.",
    "check": "Whether it repeats Dec 19-25, 2026.",
    "status": "unconfirmed",
@@ -1903,6 +2188,11 @@
    "sources": [
     "https://www.waikikibeachwalk.com/Events-And-News/December-2025/Holiday-Mele-2025.htm"
    ],
+   "from_home": {
+    "tag": "0.6 mi walk",
+    "text": "0.6 miles, about 14 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1948,6 +2238,11 @@
    "sources": [
     "https://waikikitrolley.com/en-kcc-farmers-market-info/"
    ],
+   "from_home": {
+    "tag": "1.9 mi drive",
+    "text": "1.9 miles, about 6 minutes by car without traffic, or 42 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -1961,8 +2256,8 @@
    "kind": "market",
    "area": "Ward Village",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2958304,
+   "lng": -157.8554274,
    "blurb": "Saturday morning market at Ward Village.",
    "check": "",
    "status": "unconfirmed",
@@ -1976,6 +2271,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "3.0 mi drive",
+    "text": "3.0 miles, about 8 minutes by car without traffic, or 63 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2011,6 +2311,11 @@
    "sources": [
     "https://theater.guide/venue/hawaii-theatre/"
    ],
+   "from_home": {
+    "tag": "4.1 mi drive",
+    "text": "4.1 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2041,6 +2346,11 @@
    "sources": [
     "https://songkick.com/venues/4443374-tom-moffatt-waikiki-shell"
    ],
+   "from_home": {
+    "tag": "0.8 mi walk",
+    "text": "0.8 miles, about 18 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2054,8 +2364,8 @@
    "kind": "music",
    "area": "Downtown Honolulu",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.3066845,
+   "lng": -157.8656242,
    "blurb": "Nothing found for the window.",
    "check": "",
    "status": "unconfirmed",
@@ -2069,6 +2379,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "4.2 mi drive",
+    "text": "4.2 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2164,6 +2479,11 @@
     "https://www.hawaiiactivities.com/en/hawaii/oahu/a/209232",
     "https://www.royal-hawaiian.com/dining-overview/ahaaina-luau/"
    ],
+   "from_home": {
+    "tag": "0.5 mi walk",
+    "text": "0.5 miles, about 10 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2177,8 +2497,8 @@
    "kind": "luau",
    "area": "Kapolei (Wet'n'Wild Hawaii)",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.3351743,
+   "lng": -158.0878683,
    "blurb": "Big, show-oriented luau with a strong fire-knife finale.",
    "check": "Confirm operating days and prices.",
    "status": "confirmed",
@@ -2208,6 +2528,11 @@
    "sources": [
     "https://thebettervacation.com/hawaii/chiefs-luau/"
    ],
+   "from_home": {
+    "tag": "26 mi drive",
+    "text": "26 miles, about 40 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2251,6 +2576,11 @@
    "sources": [
     "https://www.lovebigisland.com/tours/germaines-luau/"
    ],
+   "from_home": {
+    "tag": "29 mi drive",
+    "text": "29 miles, about 47 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2264,8 +2594,8 @@
    "kind": "luau",
    "area": "Downtown (Aloha Tower Marketplace)",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.3066845,
+   "lng": -157.8656242,
    "blurb": "Luau at Aloha Tower Marketplace, the closest to Waikiki (15-20 min). No water view and open to weather.",
    "check": "",
    "status": "likely",
@@ -2291,6 +2621,11 @@
    "sources": [
     "https://www.lovebigisland.com/tours/ka-moana-luau/"
    ],
+   "from_home": {
+    "tag": "4.2 mi drive",
+    "text": "4.2 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2304,8 +2639,8 @@
    "kind": "luau",
    "area": "Ko Olina (Ocean's Edge)",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.3281625,
+   "lng": -158.1219874,
    "blurb": "Ko Olina luau that replaced Paradise Cove. Its cocktail-and-show option is the most adult-leaning.",
    "check": "",
    "status": "confirmed",
@@ -2330,6 +2665,11 @@
     "https://www.hawaiiactivities.com/en/hawaii/oahu/a/200821",
     "https://theoahuist.com/blog/paradise-cove-closed-after-47-years-what-replaced-it-isnt-on-the-same-land"
    ],
+   "from_home": {
+    "tag": "30 mi drive",
+    "text": "30 miles, about 47 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2343,8 +2683,8 @@
    "kind": "luau",
    "area": "Ko Olina",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.3422777,
+   "lng": -158.1279907,
    "blurb": "Closed permanently after 2025. Kaula Luau at Ko Olina replaced it.",
    "check": "Do not book anything with that name.",
    "status": "closed",
@@ -2360,6 +2700,11 @@
    "sources": [
     "https://theoahuist.com/blog/paradise-cove-closed-after-47-years-what-replaced-it-isnt-on-the-same-land"
    ],
+   "from_home": {
+    "tag": "29 mi drive",
+    "text": "29 miles, about 45 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2411,6 +2756,11 @@
    "sources": [
     "https://surfjack.com/offers"
    ],
+   "from_home": {
+    "tag": "0.5 mi walk",
+    "text": "0.5 miles, about 12 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2450,6 +2800,11 @@
    "sources": [
     "https://resortfeechecker.com/16819625-resort_fee_laylow_waikiki_autograph_collection.html"
    ],
+   "from_home": {
+    "tag": "0.3 mi walk",
+    "text": "0.3 miles, about 7 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2493,6 +2848,11 @@
    "sources": [
     "https://www.hotelplanner.com/Hotels/283885/Reservations-Hotel-Renew-Honolulu-129-Paoakalani-Ave-96815?gencall=1"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 8 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2506,8 +2866,8 @@
    "kind": "lodging",
    "area": "Beside Kapiolani Park",
    "address": "",
-   "lat": 21.2624863,
-   "lng": -157.8067896,
+   "lat": 21.2628872,
+   "lng": -157.8207693,
    "blurb": "Relaxed, quiet hotel over half a mile from the strip.",
    "check": "",
    "status": "unconfirmed",
@@ -2528,6 +2888,11 @@
    "sources": [
     "https://www.shermanstravel.com/advice/waikikis-best-boutique-hotels"
    ],
+   "from_home": {
+    "tag": "1.1 mi walk",
+    "text": "1.1 miles, about 23 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2541,8 +2906,8 @@
    "kind": "lodging",
    "area": "Waikiki",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2781791,
+   "lng": -157.8307938,
    "blurb": "Lively, bar-heavy hotel. Reviews date to 2018.",
    "check": "Confirm still operating as described.",
    "status": "unconfirmed",
@@ -2558,6 +2923,11 @@
    "sources": [
     "https://www.shermanstravel.com/advice/waikikis-best-boutique-hotels"
    ],
+   "from_home": {
+    "tag": "0.6 mi walk",
+    "text": "0.6 miles, about 13 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2588,6 +2958,11 @@
    "sources": [
     "https://www.shermanstravel.com/advice/waikikis-best-boutique-hotels"
    ],
+   "from_home": {
+    "tag": "1.7 mi drive",
+    "text": "1.7 miles, about 5 minutes by car without traffic, or 35 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2601,8 +2976,8 @@
    "kind": "lodging",
    "area": "Waikiki",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2728075,
+   "lng": -157.8218705,
    "blurb": "Adults-only hostel.",
    "check": "",
    "status": "unconfirmed",
@@ -2618,6 +2993,11 @@
    "sources": [
     "https://www.expedia.com/Waikiki-Honolulu-Hotels-Adults-Only-Resorts.0-n6048741-0-tAdultsOnlyResorts.Travel-Guide-Filter-Hotels"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 8 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -2984,8 +3364,8 @@
    "kind": "car",
    "area": "Waikiki",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2835051,
+   "lng": -157.8344349,
    "blurb": "Public parking lot in Waikiki.",
    "check": "Rates may have changed.",
    "status": "likely",
@@ -3001,6 +3381,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=427478"
    ],
+   "from_home": {
+    "tag": "1.0 mi walk",
+    "text": "1.0 miles, about 23 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3014,8 +3399,8 @@
    "kind": "car",
    "area": "Waikiki",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2784599,
+   "lng": -157.8292841,
    "blurb": "Shopping center parking with validation.",
    "check": "Rates may have changed.",
    "status": "likely",
@@ -3031,6 +3416,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=427478"
    ],
+   "from_home": {
+    "tag": "0.5 mi walk",
+    "text": "0.5 miles, about 10 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3044,8 +3434,8 @@
    "kind": "car",
    "area": "Waikiki",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.277459,
+   "lng": -157.8268379,
    "blurb": "Shopping center parking with validation.",
    "check": "Rates may have changed.",
    "status": "likely",
@@ -3061,6 +3451,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=427478"
    ],
+   "from_home": {
+    "tag": "0.3 mi walk",
+    "text": "0.3 miles, about 7 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3074,8 +3469,8 @@
    "kind": "car",
    "area": "Waikiki",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2711641,
+   "lng": -157.8189222,
    "blurb": "Metered street parking by the zoo.",
    "check": "Rates may have changed.",
    "status": "likely",
@@ -3091,6 +3486,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=427478"
    ],
+   "from_home": {
+    "tag": "0.8 mi walk",
+    "text": "0.8 miles, about 16 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3104,8 +3504,8 @@
    "kind": "car",
    "area": "Downtown Honolulu",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.3052679,
+   "lng": -157.8570082,
    "blurb": "Free public parking for Honolulu City Lights.",
    "check": "",
    "status": "confirmed",
@@ -3121,6 +3521,11 @@
    "sources": [
     "https://hawaiinewsnow.com/2026/12/03/honolulu-city-lights-open-dec-5/"
    ],
+   "from_home": {
+    "tag": "3.7 mi drive",
+    "text": "3.7 miles, about 10 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3279,6 +3684,11 @@
     "https://www.fodors.com/world/north-america/usa/hawaii/oahu/things-to-do/nightlife",
     "https://www.honolulumagazine.com/?p=33607"
    ],
+   "from_home": {
+    "tag": "0.5 mi walk",
+    "text": "0.5 miles, about 10 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3341,6 +3751,11 @@
     "https://www.halekulani.com/events/kau-makali%ca%bbi/",
     "https://www.halekulani.com/events/waitiki-7-exotica-music-live-at-house-without-a-key/"
    ],
+   "from_home": {
+    "tag": "0.8 mi walk",
+    "text": "0.8 miles, about 17 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3394,6 +3809,11 @@
     "https://www.halekulani.com/dining/lewers-lounge",
     "https://www.honolulumagazine.com/?p=674136"
    ],
+   "from_home": {
+    "tag": "0.8 mi walk",
+    "text": "0.8 miles, about 17 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3442,6 +3862,11 @@
    "sources": [
     "https://www.opentable.com/tikis-grill-and-bar"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 8 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3503,6 +3928,11 @@
     "https://staradvertiser.com/?p=843653",
     "https://ultimatemaitai.com/?p=57"
    ],
+   "from_home": {
+    "tag": "7.6 mi drive",
+    "text": "7.6 miles, about 16 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3559,6 +3989,11 @@
     "https://www.honolulumagazine.com/?p=46609",
     "https://www.waitiki.com/notebook/waitiki-weekend-2026"
    ],
+   "from_home": {
+    "tag": "4.1 mi drive",
+    "text": "4.1 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3594,6 +4029,11 @@
    "sources": [
     "https://tablejourney.com/united-states/honolulu/nightlife/bar-leather-apron-speakeasy/"
    ],
+   "from_home": {
+    "tag": "3.8 mi drive",
+    "text": "3.8 miles, about 10 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3646,6 +4086,11 @@
     "https://hulas.com/",
     "https://www.fodors.com/world/north-america/usa/hawaii/oahu/things-to-do/nightlife"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 9 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3678,6 +4123,11 @@
    "sources": [
     "https://hulas.com/"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 9 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3763,6 +4213,11 @@
     "https://hiltonhawaiianvillage.com/dine/hau-tree-bar/",
     "https://www.honolulumagazine.com/?p=33607"
    ],
+   "from_home": {
+    "tag": "1.3 mi walk",
+    "text": "1.3 miles, about 27 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3801,6 +4256,11 @@
     "https://www.hawaiimagazine.com/?p=132657",
     "https://ultimatemaitai.com/?p=57"
    ],
+   "from_home": {
+    "tag": "1.0 mi walk",
+    "text": "1.0 miles, about 22 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3836,6 +4296,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=33607"
    ],
+   "from_home": {
+    "tag": "0.8 mi walk",
+    "text": "0.8 miles, about 17 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3866,6 +4331,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=33607"
    ],
+   "from_home": {
+    "tag": "3.5 mi drive",
+    "text": "3.5 miles, about 9 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3901,6 +4371,11 @@
    "sources": [
     "https://ultimatemaitai.com/?p=57"
    ],
+   "from_home": {
+    "tag": "0.3 mi walk",
+    "text": "0.3 miles, about 7 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3953,6 +4428,11 @@
     "https://www.hawaiipublicradio.org/community-calendar/event/international-market-place-celebrates-five-years-with-tiki-versary-celebration",
     "https://www.honolulumagazine.com/?p=427478"
    ],
+   "from_home": {
+    "tag": "0.3 mi walk",
+    "text": "0.3 miles, about 7 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -3966,8 +4446,8 @@
    "kind": "tiki",
    "area": "Waikiki",
    "address": "International Market Place, 2330 Kalakaua Ave",
-   "lat": null,
-   "lng": null,
+   "lat": 21.277459,
+   "lng": -157.8268379,
    "blurb": "Donn Beach's bar at the International Market Place, listed by mytiki.life as permanently closed.",
    "check": "",
    "status": "closed",
@@ -3989,6 +4469,11 @@
     "https://mytiki.life/tiki-bars/don-the-beachcomber-at-the-international-market-place",
     "https://en.wikipedia.org/wiki/International_Market_Place"
    ],
+   "from_home": {
+    "tag": "0.3 mi walk",
+    "text": "0.3 miles, about 7 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4002,8 +4487,8 @@
    "kind": "tiki",
    "area": "Honolulu",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2759714,
+   "lng": -157.8212903,
    "blurb": "Closed tiki bar whose decor now hangs at La Mariana Sailing Club.",
    "check": "No date.",
    "status": "closed",
@@ -4019,6 +4504,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=33607"
    ],
+   "from_home": {
+    "tag": "0.2 mi walk",
+    "text": "0.2 miles, about 4 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4100,6 +4590,11 @@
     "https://www.outrigger.com/hawaii/oahu/outrigger-waikiki-beach-resort/food-drink/dukes-on-sunday",
     "https://www.outrigger.com/stories/2026/may/the-best-live-music-spots-in-waikiki"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 8 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4132,6 +4627,11 @@
    "sources": [
     "https://www.outrigger.com/hawaii/oahu/outrigger-waikiki-beach-resort/food-drink/dukes-on-sunday"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 8 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4162,6 +4662,11 @@
    "sources": [
     "https://www.outrigger.com/stories/2026/may/the-best-live-music-spots-in-waikiki"
    ],
+   "from_home": {
+    "tag": "0.8 mi walk",
+    "text": "0.8 miles, about 17 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4192,6 +4697,11 @@
    "sources": [
     "https://www.outrigger.com/stories/2026/may/the-best-live-music-spots-in-waikiki"
    ],
+   "from_home": {
+    "tag": "0.3 mi walk",
+    "text": "0.3 miles, about 7 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4234,6 +4744,11 @@
     "https://americanarenas.com/venue/blue-note-hawaii/",
     "https://theater.guide/venue/hawaii-theatre/"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 8 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4269,6 +4784,11 @@
     "https://americanarenas.com/venue/blue-note-hawaii/",
     "https://theater.guide/venue/hawaii-theatre/"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 8 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4303,6 +4823,11 @@
     "https://americanarenas.com/venue/blue-note-hawaii/",
     "https://theater.guide/venue/hawaii-theatre/"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 8 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4336,6 +4861,11 @@
     "https://www.bluenotejazz.com/hawaii/shows/",
     "https://americanarenas.com/venue/blue-note-hawaii/"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 8 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4349,8 +4879,8 @@
    "kind": "music",
    "area": "Blaisdell Center",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2989457,
+   "lng": -157.8514165,
    "blurb": "Rock concert at the Blaisdell Center.",
    "check": "",
    "status": "confirmed",
@@ -4368,6 +4898,11 @@
    "sources": [
     "https://www.songkick.com/metro-areas/14752-us-honolulu/2026"
    ],
+   "from_home": {
+    "tag": "3.0 mi drive",
+    "text": "3.0 miles, about 10 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4412,6 +4947,11 @@
     "https://venunite.com/events/tropical-jazz-tuesdays-32",
     "https://www.waitiki.com/notebook/waitiki-weekend-2026"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 8 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4425,8 +4965,8 @@
    "kind": "music",
    "area": "Waikiki (Ilikai)",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2843576,
+   "lng": -157.838452,
    "blurb": "Late-night jazz Fri and Sat 10 pm-midnight through Apr 30, 2027.",
    "check": "",
    "status": "likely",
@@ -4444,6 +4984,11 @@
    "sources": [
     "https://www.hawaiipublicradio.org/community-calendar/event/late-night-jazz-28-10-2026-18-49-41"
    ],
+   "from_home": {
+    "tag": "1.4 mi walk",
+    "text": "1.4 miles, about 30 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4504,6 +5049,11 @@
    "sources": [
     "https://www.hawaiimagazine.com/listen-to-local-live-music-on-oahu-off-the-beaten-path/"
    ],
+   "from_home": {
+    "tag": "4.2 mi drive",
+    "text": "4.2 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4569,6 +5119,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=585019"
    ],
+   "from_home": {
+    "tag": "1.7 mi drive",
+    "text": "1.7 miles, about 5 minutes by car without traffic, or 37 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4582,8 +5137,8 @@
    "kind": "drink",
    "area": "Honolulu",
    "address": "1661 Kapi'olani Blvd",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2911321,
+   "lng": -157.8382827,
    "blurb": "Dive bar from Honolulu Magazine's \"6 'Ono Dive Bars\".",
    "check": "Verify for Dec 19-22.",
    "status": "unconfirmed",
@@ -4599,6 +5154,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=585019"
    ],
+   "from_home": {
+    "tag": "1.6 mi drive",
+    "text": "1.6 miles, about 5 minutes by car without traffic, or 34 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4634,6 +5194,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=585019"
    ],
+   "from_home": {
+    "tag": "2.8 mi drive",
+    "text": "2.8 miles, about 8 minutes by car without traffic, or 64 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4664,6 +5229,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=585019"
    ],
+   "from_home": {
+    "tag": "2.6 mi drive",
+    "text": "2.6 miles, about 7 minutes by car without traffic, or 49 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4694,6 +5264,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=585019"
    ],
+   "from_home": {
+    "tag": "2.5 mi drive",
+    "text": "2.5 miles, about 7 minutes by car without traffic, or 47 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4707,8 +5282,8 @@
    "kind": "drink",
    "area": "Honolulu",
    "address": "1613 Nu'uanu Ave",
-   "lat": null,
-   "lng": null,
+   "lat": 21.3167523,
+   "lng": -157.855095,
    "blurb": "Dive bar from Honolulu Magazine's \"6 'Ono Dive Bars\".",
    "check": "Verify for Dec 19-22.",
    "status": "unconfirmed",
@@ -4724,6 +5299,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=585019"
    ],
+   "from_home": {
+    "tag": "4.5 mi drive",
+    "text": "4.5 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4754,6 +5334,11 @@
    "sources": [
     "https://www.fodors.com/world/north-america/usa/hawaii/oahu/things-to-do/nightlife"
    ],
+   "from_home": {
+    "tag": "4.2 mi drive",
+    "text": "4.2 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4767,8 +5352,8 @@
    "kind": "drink",
    "area": "Downtown Honolulu",
    "address": "",
-   "lat": 21.2793161,
-   "lng": -157.787474,
+   "lat": null,
+   "lng": null,
    "blurb": "An Irish pub.",
    "check": "Verify for Dec 19-22.",
    "status": "unconfirmed",
@@ -4827,8 +5412,8 @@
    "kind": "drink",
    "area": "Waikiki",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2802786,
+   "lng": -157.829442,
    "blurb": "A Waikīkī bar for local cover bands.",
    "check": "Verify for Dec 19-22.",
    "status": "unconfirmed",
@@ -4844,6 +5429,11 @@
    "sources": [
     "https://www.fodors.com/world/north-america/usa/hawaii/oahu/things-to-do/nightlife"
    ],
+   "from_home": {
+    "tag": "0.6 mi walk",
+    "text": "0.6 miles, about 13 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4874,6 +5464,11 @@
    "sources": [
     "https://www.fodors.com/world/north-america/usa/hawaii/oahu/things-to-do/nightlife"
    ],
+   "from_home": {
+    "tag": "1.1 mi walk",
+    "text": "1.1 miles, about 24 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -4887,8 +5482,8 @@
    "kind": "drink",
    "area": "Waikiki (Romer House) / formerly Chinatown",
    "address": "Romer House Waikiki, 415 Nahua St",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2793382,
+   "lng": -157.8251099,
    "blurb": "Bar listed by Fodor's in Chinatown. Honolulu Magazine places The Lei Stand at Romer House Waikiki, formerly Chinatown's Lei Stand.",
    "check": "Confirm location.",
    "status": "unconfirmed",
@@ -4909,6 +5504,11 @@
    "sources": [
     "https://www.fodors.com/world/north-america/usa/hawaii/oahu/things-to-do/nightlife"
    ],
+   "from_home": {
+    "tag": "0.3 mi walk",
+    "text": "0.3 miles, about 6 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5013,8 +5613,8 @@
    "kind": "drink",
    "area": "Kaimuki (Waialae Ave)",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2824827,
+   "lng": -157.7986946,
    "blurb": "Reported closed.",
    "check": "",
    "status": "closed",
@@ -5028,6 +5628,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "2.5 mi drive",
+    "text": "2.5 miles, about 7 minutes by car without traffic, or 51 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5079,6 +5684,11 @@
     "https://autoreserve.com/en/restaurants/8JB5oVFB3sFdy7vb6yT8",
     "https://www.hawaiimagazine.com/?p=131250"
    ],
+   "from_home": {
+    "tag": "1.2 mi walk",
+    "text": "1.2 miles, about 25 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5092,8 +5702,8 @@
    "kind": "food",
    "area": "Waikiki",
    "address": "Unclear: 421 Lewers St / 415 Nahua St / 2250 Kalakaua Ave",
-   "lat": 21.31264,
-   "lng": -157.8627535,
+   "lat": null,
+   "lng": null,
    "blurb": "Evening poke and chirashi counter in Waikiki.",
    "check": "Verify address.",
    "status": "likely",
@@ -5133,8 +5743,8 @@
    "kind": "food",
    "area": "Chinatown",
    "address": "Kekaulike Market, 1039 Kekaulike St",
-   "lat": 21.31264,
-   "lng": -157.8627535,
+   "lat": 21.3126465,
+   "lng": -157.8637,
    "blurb": "Lunch poke counter in Kekaulike Market.",
    "check": "",
    "status": "likely",
@@ -5161,6 +5771,11 @@
     "https://www.frommers.com/destinations/oahu/restaurants/maguro-brothers",
     "https://staradvertiser.com/?p=880492"
    ],
+   "from_home": {
+    "tag": "4.3 mi drive",
+    "text": "4.3 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5200,6 +5815,11 @@
    "sources": [
     "https://thecitylane.com/tamuras-fine-wine-liquors-kaimuki"
    ],
+   "from_home": {
+    "tag": "2.3 mi drive",
+    "text": "2.3 miles, about 7 minutes by car without traffic, or 46 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5245,6 +5865,11 @@
     "https://www.toasttab.com/local/rainbowdrivein-kapahulu/r-338ef7d6-cbde-49d5-90c7-ed1a88efa522",
     "https://alohastatedaily.com/2026/05/20/rainbow-drive-in-has-a-new-happy-hour/"
    ],
+   "from_home": {
+    "tag": "0.9 mi walk",
+    "text": "0.9 miles, about 19 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5285,6 +5910,11 @@
    "sources": [
     "https://www.frommers.com/destinations/oahu/restaurants/highway-inn"
    ],
+   "from_home": {
+    "tag": "3.4 mi drive",
+    "text": "3.4 miles, about 9 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5326,6 +5956,11 @@
    "sources": [
     "https://helenashawaiianfood.com"
    ],
+   "from_home": {
+    "tag": "5.5 mi drive",
+    "text": "5.5 miles, about 12 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5339,8 +5974,8 @@
    "kind": "food",
    "area": "Liliha",
    "address": "515 N Kuakini St",
-   "lat": null,
-   "lng": null,
+   "lat": 21.3238493,
+   "lng": -157.8580832,
    "blurb": "Bakery and coffee shop, home of the original Coco Puff.",
    "check": "Monday hours.",
    "status": "likely",
@@ -5365,6 +6000,11 @@
     "https://www.lilihabakery.com/",
     "https://www.gayot.com/restaurants/liliha-bakery-honolulu-hi-96817_16hi9983.html"
    ],
+   "from_home": {
+    "tag": "5.0 mi drive",
+    "text": "5.0 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5378,8 +6018,8 @@
    "kind": "food",
    "area": "Honolulu (address not retrieved)",
    "address": "",
-   "lat": 21.278622,
-   "lng": -157.7047234,
+   "lat": null,
+   "lng": null,
    "blurb": "Breakfast cafe known for big pancakes and local breakfast.",
    "check": "",
    "status": "unconfirmed",
@@ -5433,6 +6073,11 @@
     "https://autoreserve.com/en/restaurants/VSW6jCi9bWohNWsew6se",
     "https://wanderlog.com/place/details/396589/koa-pancake-house"
    ],
+   "from_home": {
+    "tag": "2.5 mi drive",
+    "text": "2.5 miles, about 8 minutes by car without traffic, or 50 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5473,6 +6118,11 @@
    "sources": [
     "https://www.leonardshawaii.com"
    ],
+   "from_home": {
+    "tag": "1.5 mi walk",
+    "text": "1.5 miles, about 32 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5486,8 +6136,8 @@
    "kind": "food",
    "area": "Kakaʻako",
    "address": "458 Keawe St, 2nd floor above H Mart",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2999984,
+   "lng": -157.8604361,
    "blurb": "Garlic shrimp above H Mart, the easiest garlic shrimp without a North Shore drive.",
    "check": "Hours not listed.",
    "status": "unconfirmed",
@@ -5508,6 +6158,11 @@
    "sources": [
     "https://www.hawaiimagazine.com/listing/directory/giovannis-shrimp-truck-kakaako"
    ],
+   "from_home": {
+    "tag": "3.4 mi drive",
+    "text": "3.4 miles, about 9 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5538,6 +6193,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=800398"
    ],
+   "from_home": {
+    "tag": "38 mi drive",
+    "text": "38 miles, about 81 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5573,6 +6233,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=800398"
    ],
+   "from_home": {
+    "tag": "1.0 mi walk",
+    "text": "1.0 miles, about 22 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5586,8 +6251,8 @@
    "kind": "food",
    "area": "North Shore (Kahuku)",
    "address": "56-1030 Kamehameha Hwy",
-   "lat": null,
-   "lng": null,
+   "lat": 21.6842422,
+   "lng": -157.9608222,
    "blurb": "Top pick in Honolulu Magazine's garlic shrimp ranking. Car needed.",
    "check": "",
    "status": "unconfirmed",
@@ -5608,6 +6273,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=800398"
    ],
+   "from_home": {
+    "tag": "39 mi drive",
+    "text": "39 miles, about 83 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5621,8 +6291,8 @@
    "kind": "food",
    "area": "Ala Moana",
    "address": "1232 Waimanu St",
-   "lat": 21.677635,
-   "lng": -157.9509151,
+   "lat": 21.2937418,
+   "lng": -157.8481649,
    "blurb": "Poke shop that opened May 2026.",
    "check": "",
    "status": "unconfirmed",
@@ -5638,6 +6308,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=840719"
    ],
+   "from_home": {
+    "tag": "2.4 mi drive",
+    "text": "2.4 miles, about 7 minutes by car without traffic, or 49 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5678,6 +6353,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=755830"
    ],
+   "from_home": {
+    "tag": "6.7 mi drive",
+    "text": "6.7 miles, about 15 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5708,6 +6388,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "2.4 mi drive",
+    "text": "2.4 miles, about 7 minutes by car without traffic, or 43 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5738,6 +6423,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "2.1 mi drive",
+    "text": "2.1 miles, about 6 minutes by car without traffic, or 45 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5751,8 +6441,8 @@
    "kind": "food",
    "area": "Chinatown (Oahu Market)",
    "address": "Oahu Market, 145 N. King St",
-   "lat": null,
-   "lng": null,
+   "lat": 21.3126128,
+   "lng": -157.8643536,
    "blurb": "Poke stall in Oahu Market.",
    "check": "",
    "status": "unconfirmed",
@@ -5768,6 +6458,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "4.3 mi drive",
+    "text": "4.3 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5796,6 +6491,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "16 mi drive",
+    "text": "16 miles, about 33 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5835,6 +6535,11 @@
    "sources": [
     "https://eggsnthings.com/locations/"
    ],
+   "from_home": {
+    "tag": "0.2 mi walk",
+    "text": "0.2 miles, about 4 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5848,8 +6553,8 @@
    "kind": "food",
    "area": "Waikiki",
    "address": "339 Saratoga Rd",
-   "lat": null,
-   "lng": null,
+   "lat": 21.281425,
+   "lng": -157.831216,
    "blurb": "Pancake chain location on Saratoga Rd.",
    "check": "",
    "status": "likely",
@@ -5874,6 +6579,11 @@
    "sources": [
     "https://eggsnthings.com/locations/"
    ],
+   "from_home": {
+    "tag": "0.8 mi walk",
+    "text": "0.8 miles, about 17 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5887,8 +6597,8 @@
    "kind": "food",
    "area": "Ala Moana",
    "address": "451 Piikoi St",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2933463,
+   "lng": -157.8461571,
    "blurb": "Pancake chain location on Piikoi St.",
    "check": "",
    "status": "likely",
@@ -5908,6 +6618,11 @@
    "sources": [
     "https://eggsnthings.com/locations/"
    ],
+   "from_home": {
+    "tag": "2.6 mi drive",
+    "text": "2.6 miles, about 7 minutes by car without traffic, or 46 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5938,6 +6653,11 @@
    "sources": [
     "https://gowanderly.com/best-pancakes-oahu/"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 8 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -5979,6 +6699,11 @@
    "sources": [
     "https://www.frommers.com/destinations/oahu/restaurants/mahina-and-suns/"
    ],
+   "from_home": {
+    "tag": "0.5 mi walk",
+    "text": "0.5 miles, about 11 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -6011,6 +6736,11 @@
    "sources": [
     "https://www.tripadvisor.com/--d590801.html"
    ],
+   "from_home": {
+    "tag": "5.5 mi drive",
+    "text": "5.5 miles, about 15 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -6059,6 +6789,11 @@
    "sources": [
     "https://www.opentable.com/r/senia-honolulu"
    ],
+   "from_home": {
+    "tag": "4.4 mi drive",
+    "text": "4.4 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -6112,6 +6847,11 @@
     "https://www.halekulani.com/dining/la-mer/",
     "https://www.opentable.com/la-mer-at-halekulani-reservations-honolulu"
    ],
+   "from_home": {
+    "tag": "0.8 mi walk",
+    "text": "0.8 miles, about 17 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -6154,6 +6894,11 @@
    "sources": [
     "https://www.opentable.com/blog/alan-wongs-honolulu/"
    ],
+   "from_home": {
+    "tag": "1.9 mi drive",
+    "text": "1.9 miles, about 6 minutes by car without traffic, or 37 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -6167,8 +6912,8 @@
    "kind": "food",
    "area": "Chinatown",
    "address": "83 N King St",
-   "lat": 21.2825726,
-   "lng": -157.7981262,
+   "lat": 21.3114501,
+   "lng": -157.863559,
    "blurb": "Appears on tiki lists, but a lunch-only pop-up, Mama Guava, runs at the address until February.",
    "check": "Do not plan a cocktail visit without checking.",
    "status": "unconfirmed",
@@ -6184,6 +6929,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=33607"
    ],
+   "from_home": {
+    "tag": "4.4 mi drive",
+    "text": "4.4 miles, about 11 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -6214,6 +6964,11 @@
    "sources": [
     "https://www.hawaiinewsnow.com/2026/10/22/storm-damaged-oahu-eatery-struggling-keep-its-doors-open/"
    ],
+   "from_home": {
+    "tag": "1.9 mi drive",
+    "text": "1.9 miles, about 5 minutes by car without traffic, or 39 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -6262,8 +7017,8 @@
    "kind": "food",
    "area": "Kapahulu",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.278825,
+   "lng": -157.814171,
    "blurb": "Side Street Inn Kapahulu closed in 2026 (Honolulu Magazine closure list).",
    "check": "",
    "status": "closed",
@@ -6284,6 +7039,11 @@
    "sources": [
     "https://www.honolulumagazine.com/?p=855220"
    ],
+   "from_home": {
+    "tag": "1.0 mi walk",
+    "text": "1.0 miles, about 22 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -6515,6 +7275,11 @@
     "https://www.matsumotoshaveice.com/",
     "https://www.hawaiinewsnow.com/2026/07/23/matsumoto-shave-ice-turns-75-north-shore-shop-that-became-iconic/"
    ],
+   "from_home": {
+    "tag": "35 mi drive",
+    "text": "35 miles, about 59 minutes by car without traffic",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -6554,6 +7319,11 @@
     "https://www.hawaiimagazine.com/?p=133602",
     "https://www.honolulumagazine.com/?p=522936"
    ],
+   "from_home": {
+    "tag": "1.7 mi drive",
+    "text": "1.7 miles, about 5 minutes by car without traffic, or 36 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -6567,8 +7337,8 @@
    "kind": "food",
    "area": "Kapahulu",
    "address": "3113 Mokihana St",
-   "lat": null,
-   "lng": null,
+   "lat": 21.2829117,
+   "lng": -157.8136063,
    "blurb": "Kapahulu branch of Waiola Shave Ice, walkable or a short ride from Waikiki.",
    "check": "Call: closed Tuesday or not.",
    "status": "unconfirmed",
@@ -6587,6 +7357,11 @@
    "sources": [
     "https://www.waiolashaveice.co/hours-and-locations"
    ],
+   "from_home": {
+    "tag": "1.4 mi walk",
+    "text": "1.4 miles, about 30 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -6620,6 +7395,11 @@
     "https://www.hawaiimagazine.com/?p=133602",
     "https://www.honolulumagazine.com/?p=522936"
    ],
+   "from_home": {
+    "tag": "0.9 mi walk",
+    "text": "0.9 miles, about 19 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -6655,6 +7435,11 @@
    "sources": [
     "https://www.royalhawaiiancenter.com/island-vintage-shave-ice"
    ],
+   "from_home": {
+    "tag": "0.4 mi walk",
+    "text": "0.4 miles, about 10 minutes on foot",
+    "label": "From our Airbnb"
+   },
    "region": ""
   },
   {
@@ -6722,6 +7507,11 @@
     "https://coparking.ch/en/United-States/parking/43195",
     "https://www.waipafoundation.org"
    ],
+   "from_home": {
+    "tag": "4.7 mi drive",
+    "text": "4.7 miles, about 12 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -6858,6 +7648,11 @@
     "https://www.staradvertiser.com/2026/10/14/breaking-news/haena-state-park-reopened-today-for-day-hikers/",
     "https://dlnr.hawaii.gov/dsp/home/haena-napali-access/haena-napali-coast-state-park-faqs/"
    ],
+   "from_home": {
+    "tag": "4.7 mi drive",
+    "text": "4.7 miles, about 12 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -6986,6 +7781,11 @@
     "https://kawaiola.news/oha/trustees/community-stewardship-at-the-end-of-the-road/",
     "https://www.sunrise-sunset.org/us/lihue-hi/2026/12"
    ],
+   "from_home": {
+    "tag": "11 mi drive",
+    "text": "11 miles, about 30 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -6999,8 +7799,8 @@
    "kind": "beach",
    "area": "Hāʻena",
    "address": "End of Kuhio Highway, Hāʻena State Park",
-   "lat": null,
-   "lng": null,
+   "lat": 22.2220608,
+   "lng": -159.5826625,
    "blurb": "Sandy beach at the end of the road behind an offshore reef, with a shallow lagoon and views of the Nā Pali cliffs and Makana.",
    "check": "Lifeguard board and posted ocean advisory on arrival",
    "status": "confirmed",
@@ -7071,6 +7871,11 @@
     "https://gohaena.com/info-faqs/",
     "https://www.sunrise-sunset.org/us/lihue-hi/2026/12"
    ],
+   "from_home": {
+    "tag": "11 mi drive",
+    "text": "11 miles, about 30 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -7161,6 +7966,11 @@
     "https://www.kauai.gov/County-Press-Releases/Kauaʻi-Fire-Department-rescue-injured-visitor-on-Kalalau-Trail-Wednesday-07.16.26",
     "https://www.kauai.gov/County-Press-Releases/Kaua‘i-Fire-Department-rescues-hiker-on-Hanakapi‘ai-Trail-on-Saturday-10.19.25"
    ],
+   "from_home": {
+    "tag": "11 mi drive",
+    "text": "11 miles, about 30 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -7222,6 +8032,11 @@
     "https://tgftp.nws.noaa.gov/data/raw/fz/fzhw52.phfo.srf.hfo.txt",
     "https://www.hawaiinewsnow.com/video/2026/12/09/first-alert-weather-days-extended-strong-winds-surf-fire-weather-threat/"
    ],
+   "from_home": {
+    "tag": "11 mi drive",
+    "text": "11 miles, about 30 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "Around the island"
   },
   {
@@ -7745,6 +8560,11 @@
     "https://www.hawaii-guide.com/kauai/beaches/haena_beach_park",
     "https://gohaena.com/shuttle-schedule-stops/"
    ],
+   "from_home": {
+    "tag": "9.5 mi drive",
+    "text": "9.5 miles, about 26 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -7789,6 +8609,11 @@
     "https://www.hawaii-guide.com/kauai/beaches/tunnels_beach",
     "https://www.kauai.gov/County-Press-Releases/Officials-advise-no-swimming-ocean-activities-at-Hā‘ena-Beach-Park-due-to-shark-sighting"
    ],
+   "from_home": {
+    "tag": "9.5 mi drive",
+    "text": "9.5 miles, about 26 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -7873,6 +8698,11 @@
    "sources": [
     "https://www.hawaii-guide.com/kauai/sights/manini_holo_dry_cave"
    ],
+   "from_home": {
+    "tag": "9.9 mi drive",
+    "text": "9.9 miles, about 26 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -7913,6 +8743,11 @@
     "https://www.showcaves.com/english/usa/caves/Waikanaloa.html",
     "https://www.kauai.com/wet-and-dry-caves"
    ],
+   "from_home": {
+    "tag": "11 mi drive",
+    "text": "11 miles, about 29 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -7957,6 +8792,11 @@
     "https://www.showcaves.com/english/usa/caves/Waikanaloa.html",
     "https://www.kauai.com/wet-and-dry-caves"
    ],
+   "from_home": {
+    "tag": "11 mi drive",
+    "text": "11 miles, about 29 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -8021,6 +8861,11 @@
     "https://beatofhawaii.com/waimea-canyon-and-kalalau-trail-reopen-where-kauai-visitors-can-and-cannot-go/",
     "https://gohaena.com/shuttle-schedule-stops/"
    ],
+   "from_home": {
+    "tag": "11 mi drive",
+    "text": "11 miles, about 29 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -8034,8 +8879,8 @@
    "kind": "beach",
    "area": "Wainiha",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 22.2162564,
+   "lng": -159.5379394,
    "blurb": "Beach at the Wainiha River mouth with a residential area. Hurricane Lowell removed its protective sandbar.",
    "check": "",
    "status": "confirmed",
@@ -8068,6 +8913,11 @@
    "sources": [
     "https://www.hawaiinewsnow.com/2026/10/03/wainiha-residents-really-afraid-future-storm-impacts-after-lowell-devours-sandbar/"
    ],
+   "from_home": {
+    "tag": "7.3 mi drive",
+    "text": "7.3 miles, about 20 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -8116,6 +8966,11 @@
     "https://www.hawaii-guide.com/kauai/beaches/lumahai_beach",
     "https://hidot.hawaii.gov/highways/24-7-single-lane-closure-on-kuhio-highway-route-560-near-lumaha%ca%bbi/"
    ],
+   "from_home": {
+    "tag": "6.8 mi drive",
+    "text": "6.8 miles, about 19 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -8224,6 +9079,11 @@
    "sources": [
     "https://gohaena.com/shuttle-schedule-stops/"
    ],
+   "from_home": {
+    "tag": "8.6 mi drive",
+    "text": "8.6 miles, about 23 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -8992,6 +9852,11 @@
     "https://thehawaiivacationguide.com/should-you-cancel-your-trip-to-hawaii/",
     "https://www.tripadvisor.ca/Attraction_Review-g29218-d1227332-Reviews-Holoholo_Charters-Kauai_Hawaii.html"
    ],
+   "from_home": {
+    "tag": "45 mi drive",
+    "text": "45 miles, about 77 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -9105,6 +9970,11 @@
     "https://kauaistyle.com/kauai-2026-open-activities-guide-s-running-island-right-now/",
     "https://thehawaiivacationguide.com/should-you-cancel-your-trip-to-hawaii/"
    ],
+   "from_home": {
+    "tag": "45 mi drive",
+    "text": "45 miles, about 77 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -9195,6 +10065,11 @@
     "https://kauaistyle.com/kauai-2026-open-activities-guide-s-running-island-right-now/",
     "https://thehawaiivacationguide.com/should-you-cancel-your-trip-to-hawaii/"
    ],
+   "from_home": {
+    "tag": "45 mi drive",
+    "text": "45 miles, about 77 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -9271,6 +10146,11 @@
     "https://kauaiseatours.com/faqs/",
     "https://deeparrival.com/news/kauai-harbors-closed-na-pali-tours-september-2026/"
    ],
+   "from_home": {
+    "tag": "45 mi drive",
+    "text": "45 miles, about 77 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -9339,6 +10219,11 @@
     "https://kauaiseatours.com/faqs/",
     "https://deeparrival.com/news/kauai-harbors-closed-na-pali-tours-september-2026/"
    ],
+   "from_home": {
+    "tag": "45 mi drive",
+    "text": "45 miles, about 76 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -9415,6 +10300,11 @@
     "https://kauaiseatours.com/faqs/",
     "https://deeparrival.com/news/kauai-harbors-closed-na-pali-tours-september-2026/"
    ],
+   "from_home": {
+    "tag": "45 mi drive",
+    "text": "45 miles, about 77 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -9495,6 +10385,11 @@
     "https://kauaiseatours.com/faqs/",
     "https://deeparrival.com/news/kauai-harbors-closed-na-pali-tours-september-2026/"
    ],
+   "from_home": {
+    "tag": "45 mi drive",
+    "text": "45 miles, about 77 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -9563,6 +10458,11 @@
     "https://kauaiseatours.com/faqs/",
     "https://deeparrival.com/news/kauai-harbors-closed-na-pali-tours-september-2026/"
    ],
+   "from_home": {
+    "tag": "45 mi drive",
+    "text": "45 miles, about 77 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -9623,6 +10523,11 @@
     "https://kauaiseatours.com/faqs/",
     "https://deeparrival.com/news/kauai-harbors-closed-na-pali-tours-september-2026/"
    ],
+   "from_home": {
+    "tag": "45 mi drive",
+    "text": "45 miles, about 77 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -10628,6 +11533,11 @@
     "https://tunnelbeachkauai.com/kauai-na-pali-coast-tours/",
     "https://beatofhawaii.com/na-pali-tours-upended-as-two-kauai-harbors-stay-closed/"
    ],
+   "from_home": {
+    "tag": "3.9 mi drive",
+    "text": "3.9 miles, about 9 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -10792,6 +11702,11 @@
     "https://thehawaiivacationguide.com/activities/napali-coast-from-hanalei/",
     "https://bitessightsflights.com/kauai-closures/"
    ],
+   "from_home": {
+    "tag": "5.5 mi drive",
+    "text": "5.5 miles, about 15 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -10843,6 +11758,11 @@
     "https://www.hawaiipublicradio.org/local-news/2026-09-18/kauai-small-businesses-ask-tourists-to-return-after-hurricane-lowell-with-aloha-and-some-patience",
     "https://www.hawaiipublicradio.org/local-news/2026-09-23/websites-share-whats-open-and-still-closed-on-kauai-after-hurricane"
    ],
+   "from_home": {
+    "tag": "3.8 mi drive",
+    "text": "3.8 miles, about 9 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -10892,6 +11812,11 @@
     "https://www.kauai.gov/Government/Departments-Agencies/Parks-Recreation",
     "https://www.kauai.gov/County-Press-Releases/Officials-advise-no-swimming-ocean-activities-on-north-facing-shores-2026"
    ],
+   "from_home": {
+    "tag": "5.5 mi drive",
+    "text": "5.5 miles, about 15 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -10939,6 +11864,11 @@
    "sources": [
     "https://www.gohawaii.com/islands/kauai/regions/north-shore/hanalei-town"
    ],
+   "from_home": {
+    "tag": "4.5 mi drive",
+    "text": "4.5 miles, about 12 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -10952,8 +11882,8 @@
    "kind": "museum",
    "area": "Hanalei",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 22.2012088,
+   "lng": -159.5009883,
    "blurb": "Church founded 1834 with green shingles and stained glass, and a mission house built 1837 for Abner and Lucy Wilcox, restored 1921 and on the National Register of Historic Places.",
    "check": "Confirm tour days for the holiday week.",
    "status": "likely",
@@ -10988,6 +11918,11 @@
     "https://www.gohawaii.com/islands/kauai/regions/north-shore/waioli-mission-house-church",
     "https://grovefarm.org/waiolimissionhouse"
    ],
+   "from_home": {
+    "tag": "4.1 mi drive",
+    "text": "4.1 miles, about 10 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11164,6 +12099,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "3.8 mi drive",
+    "text": "3.8 miles, about 9 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11262,6 +12202,11 @@
     "https://www.fws.gov/refuge/kilauea-point/events",
     "https://www.recreation.gov/ticket/facility/300018"
    ],
+   "from_home": {
+    "tag": "7.2 mi drive",
+    "text": "7.2 miles, about 20 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11305,6 +12250,11 @@
    "sources": [
     "https://www.to-hawaii.com/kauai/beaches/secret-beach/"
    ],
+   "from_home": {
+    "tag": "5.5 mi drive",
+    "text": "5.5 miles, about 12 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11318,8 +12268,8 @@
    "kind": "hike",
    "area": "Princeville",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 22.2233445,
+   "lng": -159.4954141,
    "blurb": "Steep county path down to a small beach and reef, reopened in late September 2026 after months of repairs with new safety features.",
    "check": "",
    "status": "confirmed",
@@ -11344,6 +12294,11 @@
    "sources": [
     "https://www.hawaiinewsnow.com/2026/09/27/kauais-trail-hideaways-beach-reopens-after-months-repairs/"
    ],
+   "from_home": {
+    "tag": "1.5 mi walk",
+    "text": "1.5 miles, about 32 minutes on foot",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11383,6 +12338,11 @@
    "sources": [
     "https://www.kauai.gov/County-Press-Releases/Access-gate-to-Queen%E2%80%99s-Bath-closed-through-winter-2025"
    ],
+   "from_home": {
+    "tag": "1.3 mi walk",
+    "text": "1.3 miles, about 28 minutes on foot",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11427,6 +12387,11 @@
     "https://www.kauai.com/anini-beach",
     "https://www.hawaiinewsnow.com/2026/10/16/kauai-county-installs-new-lifeguard-tower-wanini-beach/"
    ],
+   "from_home": {
+    "tag": "5.3 mi drive",
+    "text": "5.3 miles, about 15 minutes by car without traffic, or 51 minutes on foot",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11500,6 +12465,11 @@
     "https://www.thegardenisland.com/?p=424831",
     "https://www.hawaiinewsnow.com/2026/10/15/kauai-residents-hope-reopening-state-park-will-boost-business-after-hurricane/"
    ],
+   "from_home": {
+    "tag": "7.7 mi drive",
+    "text": "7.7 miles, about 21 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11513,8 +12483,8 @@
    "kind": "sight",
    "area": "Kīlauea",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 22.2086319,
+   "lng": -159.4066942,
    "blurb": "Small town near Kīlauea Point with a bakery, fish market and bistro.",
    "check": "",
    "status": "unconfirmed",
@@ -11528,6 +12498,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "6.3 mi drive",
+    "text": "6.3 miles, about 14 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11607,6 +12582,11 @@
    "sources": [
     "https://kauaimusicscene.com/v/tahiti-nui"
    ],
+   "from_home": {
+    "tag": "3.8 mi drive",
+    "text": "3.8 miles, about 9 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11635,6 +12615,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "3.8 mi drive",
+    "text": "3.8 miles, about 9 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11648,8 +12633,8 @@
    "kind": "food",
    "area": "Hanalei",
    "address": "5-5016 Kuhio Hwy, Hanalei",
-   "lat": 22.0463888,
-   "lng": -159.336144,
+   "lat": 22.204341,
+   "lng": -159.491741,
    "blurb": "Hanalei seafood restaurant whose site shows dinner hours but also says the restaurant, Sushi Lounge and Ola's Room are \"Coming Soon.\"",
    "check": "Call: is the dinner restaurant open or still \"Coming Soon\"? Christmas hours.",
    "status": "unconfirmed",
@@ -11679,6 +12664,11 @@
     "https://www.hanaleidolphin.com/",
     "https://www.hanaleidolphin.com"
    ],
+   "from_home": {
+    "tag": "3.5 mi drive",
+    "text": "3.5 miles, about 8 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11692,8 +12682,8 @@
    "kind": "food",
    "area": "Hanalei",
    "address": "5-5016 Kuhio Hwy, Hanalei",
-   "lat": 22.0463888,
-   "lng": -159.336144,
+   "lat": 22.204341,
+   "lng": -159.491741,
    "blurb": "To-go fish market at Hanalei Dolphin that the site says is \"back open.\"",
    "check": "Dec 24/25 hours.",
    "status": "likely",
@@ -11717,6 +12707,11 @@
     "https://www.hanaleidolphin.com/",
     "https://www.hanaleidolphin.com"
    ],
+   "from_home": {
+    "tag": "3.5 mi drive",
+    "text": "3.5 miles, about 8 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11767,6 +12762,11 @@
     "https://www.hawaiianbeachrentals.com/hawaii/kauai/hanalei/restaurants/baracudatapasandwine.htm",
     "https://www.honolulumagazine.com/?p=283895"
    ],
+   "from_home": {
+    "tag": "3.8 mi drive",
+    "text": "3.8 miles, about 9 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11780,8 +12780,8 @@
    "kind": "food",
    "area": "Hanalei",
    "address": "5-5075 Kuhio Hwy, Hanalei",
-   "lat": 21.9936132,
-   "lng": -159.3568849,
+   "lat": null,
+   "lng": null,
    "blurb": "Hanalei seafood and fresh fish dinner restaurant that reopened Sept 23 after Lowell.",
    "check": "Dec 24 and 25 service. Reserve.",
    "status": "confirmed",
@@ -11824,8 +12824,8 @@
    "kind": "food",
    "area": "Hanalei",
    "address": "5-5070 Kuhio Hwy, Hanalei",
-   "lat": 22.0463171,
-   "lng": -159.3360597,
+   "lat": 22.204002,
+   "lng": -159.4927451,
    "blurb": "Hawaiian plate and taro smoothie stand across from Postcards.",
    "check": "Holiday hours.",
    "status": "likely",
@@ -11846,6 +12846,11 @@
    "sources": [
     "https://www.kauaigrown.org/hanalei-taro-and-juice"
    ],
+   "from_home": {
+    "tag": "3.6 mi drive",
+    "text": "3.6 miles, about 8 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11885,6 +12890,11 @@
    "sources": [
     "https://www.tripadvisor.com/--d9561340.html"
    ],
+   "from_home": {
+    "tag": "3.8 mi drive",
+    "text": "3.8 miles, about 9 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11898,8 +12908,8 @@
    "kind": "food",
    "area": "Kīlauea",
    "address": "Kong Lung Center, 2484 Keneke St, Kīlauea",
-   "lat": null,
-   "lng": null,
+   "lat": 22.2121582,
+   "lng": -159.4066946,
    "blurb": "Kīlauea bakery and pizza spot known for malasadas that sell out.",
    "check": "Holiday hours.",
    "status": "likely",
@@ -11915,6 +12925,11 @@
    "sources": [
     "https://www.kilaueabakery.com"
    ],
+   "from_home": {
+    "tag": "5.9 mi drive",
+    "text": "5.9 miles, about 13 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -11958,6 +12973,11 @@
     "https://www.kilaueafishmarket.com/",
     "https://www.kilaueafishmarket.com"
    ],
+   "from_home": {
+    "tag": "5.8 mi drive",
+    "text": "5.8 miles, about 13 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -12001,8 +13021,8 @@
    "kind": "food",
    "area": "Hanalei and Princeville",
    "address": "",
-   "lat": 22.076294,
-   "lng": -159.31787,
+   "lat": null,
+   "lng": null,
    "blurb": "Coffee shop in Hanalei and Princeville. Site returned an error.",
    "check": "",
    "status": "unconfirmed",
@@ -12044,6 +13064,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "3.6 mi drive",
+    "text": "3.6 miles, about 8 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -12072,6 +13097,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "3.8 mi drive",
+    "text": "3.8 miles, about 9 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -12128,6 +13158,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "8.6 mi drive",
+    "text": "8.6 miles, about 23 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -12158,6 +13193,11 @@
    "sources": [
     "https://www.hawaiinewsnow.com/2026/09/13/hurricane-lowells-fierce-winds-rip-roof-off-beloved-hanalei-bike-shop/"
    ],
+   "from_home": {
+    "tag": "1.1 mi walk",
+    "text": "1.1 miles, about 23 minutes on foot",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -12201,8 +13241,8 @@
    "kind": "food",
    "area": "Princeville",
    "address": "5520 Ka Haku Rd, Princeville",
-   "lat": 22.21,
-   "lng": -159.5091667,
+   "lat": 22.2206616,
+   "lng": -159.4972212,
    "blurb": "Restaurants at 1 Hotel Hanalei Bay. All were stated ready when the hotel reopened about Sept 28.",
    "check": "",
    "status": "confirmed",
@@ -12224,6 +13264,11 @@
     "https://thegardenisland.com/2026/10/01/business/1-hotel-hanalei-bay-reopens-following-hurricane-lowell",
     "https://www.1hotels.com/hanalei-bay/tis-the-festive-season-at-hanalei"
    ],
+   "from_home": {
+    "tag": "1.4 mi walk",
+    "text": "1.4 miles, about 31 minutes on foot",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -12237,8 +13282,8 @@
    "kind": "music",
    "area": "Princeville",
    "address": "5520 Ka Haku Rd, Princeville",
-   "lat": 22.21,
-   "lng": -159.5091667,
+   "lat": 22.2206616,
+   "lng": -159.4972212,
    "blurb": "Cocktail bar at 1 Hotel Hanalei Bay that OpenTable lists first for live music.",
    "check": "",
    "status": "unconfirmed",
@@ -12259,6 +13304,11 @@
    "sources": [
     "https://www.opentable.com/features/restaurants-with-live-music-hanalei-hi"
    ],
+   "from_home": {
+    "tag": "1.4 mi walk",
+    "text": "1.4 miles, about 31 minutes on foot",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -12272,8 +13322,8 @@
    "kind": "christmas",
    "area": "Princeville",
    "address": "5520 Ka Haku Rd, Princeville",
-   "lat": 22.21,
-   "lng": -159.5091667,
+   "lat": 22.2206616,
+   "lng": -159.4972212,
    "blurb": "Plated Christmas Eve dinner at 1 Kitchen on Thu Dec 24, 5 to 9 PM.",
    "check": "Book. Parking. Non-guest access.",
    "status": "confirmed",
@@ -12303,6 +13353,11 @@
     "https://www.1hotels.com/hanalei-bay/tis-the-festive-season-at-hanalei",
     "https://www.thegardenisland.com/?p=425496"
    ],
+   "from_home": {
+    "tag": "1.4 mi walk",
+    "text": "1.4 miles, about 31 minutes on foot",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -12316,8 +13371,8 @@
    "kind": "christmas",
    "area": "Princeville",
    "address": "5520 Ka Haku Rd, Princeville",
-   "lat": 22.21,
-   "lng": -159.5091667,
+   "lat": 22.2206616,
+   "lng": -159.4972212,
    "blurb": "All-day Christmas Day holiday meal (buffet) at 1 Kitchen on Fri Dec 25, 12:30 to 8 PM. The only confirmed Christmas Day meal on the north shore.",
    "check": "Ask the Dec 25 price and seating.",
    "status": "confirmed",
@@ -12346,6 +13401,11 @@
     "https://1hotels.com/hanalei-bay/tis-the-festive-season-at-hanalei",
     "https://www.1hotels.com/hanalei-bay/tis-the-festive-season-at-hanalei"
    ],
+   "from_home": {
+    "tag": "1.4 mi walk",
+    "text": "1.4 miles, about 31 minutes on foot",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -12390,6 +13450,11 @@
     "https://www.merrimanshawaii.com/poipu/menus",
     "https://www.merrimanshawaii.com/poipu/"
    ],
+   "from_home": {
+    "tag": "40 mi drive",
+    "text": "40 miles, about 76 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -12433,6 +13498,11 @@
    "sources": [
     "https://www.marriott.com/en-us/hotels/lihsk-sheraton-kauai-coconut-beach-resort/experiences/holidays"
    ],
+   "from_home": {
+    "tag": "22 mi drive",
+    "text": "22 miles, about 39 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -12468,6 +13538,11 @@
    "sources": [
     "https://event.outrigger.com/outrigger-kauai-beach-resort-spa/events/lihue/christmas-eve-dinner-at-naupaka-terrace"
    ],
+   "from_home": {
+    "tag": "26 mi drive",
+    "text": "26 miles, about 47 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -12590,6 +13665,11 @@
     "https://smithskauai.com/",
     "https://hawaii.com/kauai/luau"
    ],
+   "from_home": {
+    "tag": "23 mi drive",
+    "text": "23 miles, about 40 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -12603,8 +13683,8 @@
    "kind": "luau",
    "area": "Līhuʻe (Kalapaki Bay)",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.961611,
+   "lng": -159.348767,
    "blurb": "Thursday-only luau at the Royal Sonesta with open bar, heavy fire dancing and adult pricing for ages 21 and up.",
    "check": "Look up the hotel number. Does Thu Dec 24 run?",
    "status": "likely",
@@ -12651,6 +13731,11 @@
    "sources": [
     "https://www.lovebigisland.com/tours/drums-dances-of-polynesia-royal-sonesta-kauai/"
    ],
+   "from_home": {
+    "tag": "30 mi drive",
+    "text": "30 miles, about 56 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -12712,6 +13797,11 @@
     "https://kauainownews.com/community-calendar/event/g8y9x6g2a5g9j/",
     "https://www.marriott.com/en-us/hotels/lihsk-sheraton-kauai-coconut-beach-resort/experiences/holidays"
    ],
+   "from_home": {
+    "tag": "22 mi drive",
+    "text": "22 miles, about 39 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -12772,6 +13862,11 @@
     "https://www.lovebigisland.com/tours/luau-kalamaku-kilohana-plantation/",
     "https://www.kilohanakauai.com"
    ],
+   "from_home": {
+    "tag": "30 mi drive",
+    "text": "30 miles, about 56 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -12835,6 +13930,11 @@
     "https://www.lovebigisland.com/tours/aulii-luau-sheraton-kauai/",
     "https://www.lovebigisland.com/tours/aulii-luau-sheraton-kauai.md"
    ],
+   "from_home": {
+    "tag": "41 mi drive",
+    "text": "41 miles, about 78 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -12884,6 +13984,11 @@
    "sources": [
     "https://www.lovebigisland.com/tours/havaiki-nui-luau-grand-hyatt-kauai/"
    ],
+   "from_home": {
+    "tag": "42 mi drive",
+    "text": "42 miles, about 78 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -12923,6 +14028,11 @@
     "https://hawaii.com/events/wailua-nui-luau",
     "https://hawaii.com/kauai/luau"
    ],
+   "from_home": {
+    "tag": "23 mi drive",
+    "text": "23 miles, about 41 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -13000,6 +14110,11 @@
     "https://www.merrimanshawaii.com/poipu/",
     "https://www.merrimanshawaii.com/poipu/menus"
    ],
+   "from_home": {
+    "tag": "41 mi drive",
+    "text": "41 miles, about 77 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -13034,6 +14149,11 @@
    "sources": [
     "https://www.royyamaguchi.com/eating-house-koloa"
    ],
+   "from_home": {
+    "tag": "41 mi drive",
+    "text": "41 miles, about 78 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -13104,6 +14224,11 @@
    "sources": [
     "https://beatofhawaii.com/poipu-visitors-are-finding-recovery-and-devastation-side-by-side/"
    ],
+   "from_home": {
+    "tag": "42 mi drive",
+    "text": "42 miles, about 79 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -13132,6 +14257,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "21 mi drive",
+    "text": "21 miles, about 35 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -13160,6 +14290,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "28 mi drive",
+    "text": "28 miles, about 50 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -13188,6 +14323,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "30 mi drive",
+    "text": "30 miles, about 53 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -13201,8 +14341,8 @@
    "kind": "food",
    "area": "Līhuʻe",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.9789552,
+   "lng": -159.3672304,
    "blurb": "Līhuʻe breakfast spot that is the usual name for macadamia nut pancakes (not confirmed).",
    "check": "Monday closure and Christmas hours before planning breakfast.",
    "status": "unconfirmed",
@@ -13221,6 +14361,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "29 mi drive",
+    "text": "29 miles, about 51 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -13249,6 +14394,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "20 mi drive",
+    "text": "20 miles, about 34 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -13309,6 +14459,11 @@
    "sources": [
     "https://www.opentable.com/features/restaurants-with-live-music-hanalei-hi"
    ],
+   "from_home": {
+    "tag": "30 mi drive",
+    "text": "30 miles, about 53 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -13322,8 +14477,8 @@
    "kind": "food",
    "area": "Līhuʻe",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.9589782,
+   "lng": -159.3451732,
    "blurb": "Top-rated Hawaii Regional restaurant in Līhuʻe that surfaced on OpenTable's live music list.",
    "check": "",
    "status": "unconfirmed",
@@ -13339,6 +14494,11 @@
    "sources": [
     "https://www.opentable.com/features/restaurants-with-live-music-hanalei-hi"
    ],
+   "from_home": {
+    "tag": "31 mi drive",
+    "text": "31 miles, about 59 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -13367,6 +14527,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "1.0 mi walk",
+    "text": "1.0 miles, about 22 minutes on foot",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -13395,6 +14560,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "22 mi drive",
+    "text": "22 miles, about 39 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -13425,6 +14595,11 @@
    "sources": [
     "https://www.opentable.com/features/restaurants-with-live-music-hanalei-hi"
    ],
+   "from_home": {
+    "tag": "42 mi drive",
+    "text": "42 miles, about 78 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -13455,6 +14630,11 @@
    "sources": [
     "https://www.opentable.com/features/restaurants-with-live-music-hanalei-hi"
    ],
+   "from_home": {
+    "tag": "42 mi drive",
+    "text": "42 miles, about 80 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -13485,6 +14665,11 @@
    "sources": [
     "https://www.opentable.com/features/restaurants-with-live-music-hanalei-hi"
    ],
+   "from_home": {
+    "tag": "41 mi drive",
+    "text": "41 miles, about 78 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -13515,6 +14700,11 @@
    "sources": [
     "https://www.opentable.com/features/restaurants-with-live-music-hanalei-hi"
    ],
+   "from_home": {
+    "tag": "42 mi drive",
+    "text": "42 miles, about 76 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -13528,8 +14718,8 @@
    "kind": "food",
    "area": "Poipu",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.8812411,
+   "lng": -159.4754444,
    "blurb": "Poipu restaurant that earlier work said was closed after the storm.",
    "check": "Reopened?",
    "status": "unconfirmed",
@@ -13543,6 +14733,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "41 mi drive",
+    "text": "41 miles, about 78 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -13627,6 +14822,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "52 mi drive",
+    "text": "52 miles, about 87 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -13640,8 +14840,8 @@
    "kind": "food",
    "area": "Kōkeʻe",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 22.1302452,
+   "lng": -159.6580223,
    "blurb": "Lodge restaurant and museum at Kōkeʻe State Park, not expected back until mid-November at the earliest. Do not count on a lunch stop.",
    "check": "",
    "status": "unconfirmed",
@@ -13657,6 +14857,11 @@
    "sources": [
     "https://www.hawaiinewsnow.com/2026/11/09/kokee-waimea-canyon-state-parks-reopen-after-hurricane-lowell-damage/"
    ],
+   "from_home": {
+    "tag": "67 mi drive",
+    "text": "67 miles, about 133 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -13726,8 +14931,8 @@
    "kind": "market",
    "area": "Hanalei",
    "address": "5299 Kuhio Hwy, Hanalei",
-   "lat": null,
-   "lng": null,
+   "lat": 22.2020041,
+   "lng": -159.4992308,
    "blurb": "Hanalei farmers market. The guide does not name the weekday (commonly Saturday).",
    "check": "",
    "status": "unconfirmed",
@@ -13747,6 +14952,11 @@
     "https://hawaii.com/farmers-markets-on-kauai",
     "https://www.tastingkauai.com/farmers-markets/"
    ],
+   "from_home": {
+    "tag": "4.0 mi drive",
+    "text": "4.0 miles, about 10 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -13819,6 +15029,11 @@
     "https://hawaii.com/farmers-markets-on-kauai",
     "https://www.tastingkauai.com/farmers-markets/"
    ],
+   "from_home": {
+    "tag": "23 mi drive",
+    "text": "23 miles, about 41 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -13832,8 +15047,8 @@
    "kind": "market",
    "area": "Kapaa",
    "address": "4-484 Kuhio Hwy, Kapaa",
-   "lat": 21.9936132,
-   "lng": -159.3568849,
+   "lat": 22.0545215,
+   "lng": -159.3284887,
    "blurb": "Tuesday and Thursday morning market at the Coconut Marketplace.",
    "check": "",
    "status": "likely",
@@ -13852,6 +15067,11 @@
     "https://hawaii.com/farmers-markets-on-kauai",
     "https://www.tastingkauai.com/farmers-markets/"
    ],
+   "from_home": {
+    "tag": "22 mi drive",
+    "text": "22 miles, about 39 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -13885,6 +15105,11 @@
     "https://hawaii.com/farmers-markets-on-kauai",
     "https://www.tastingkauai.com/farmers-markets/"
    ],
+   "from_home": {
+    "tag": "30 mi drive",
+    "text": "30 miles, about 53 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -13946,6 +15171,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "1.1 mi walk",
+    "text": "1.1 miles, about 24 minutes on foot",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -13974,6 +15204,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "3.9 mi drive",
+    "text": "3.9 miles, about 9 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -14002,6 +15237,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "30 mi drive",
+    "text": "30 miles, about 55 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -14032,6 +15272,11 @@
    "sources": [
     "https://www.staradvertiser.com/2026/09/10/hawaii-news/grocery-store-serves-as-vital-link-with-power-out/"
    ],
+   "from_home": {
+    "tag": "30 mi drive",
+    "text": "30 miles, about 55 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -14104,8 +15349,8 @@
    "kind": "event",
    "area": "Hanapepe",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.9120882,
+   "lng": -159.5869073,
    "blurb": "Friday evening art night in Hanapepe, historically 5 to 8 PM. It falls on Christmas Day and is likely reduced or skipped.",
    "check": "",
    "status": "unconfirmed",
@@ -14123,6 +15368,11 @@
    "sources": [
     "https://beatofhawaii.com/hanapepe-art-night-returns-with-some-surprise-absences/"
    ],
+   "from_home": {
+    "tag": "45 mi drive",
+    "text": "45 miles, about 77 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -14136,8 +15386,8 @@
    "kind": "transport",
    "area": "Līhuʻe",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.9722488,
+   "lng": -159.3500201,
    "blurb": "Arrival and departure airport. Resumed flights on generator Sept 8 and normal operations are presumed.",
    "check": "Arrive 2 hours before departure.",
    "status": "likely",
@@ -14151,6 +15401,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "29 mi drive",
+    "text": "29 miles, about 53 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -14224,6 +15479,11 @@
    "sources": [
     "https://www.kilohanakauai.com"
    ],
+   "from_home": {
+    "tag": "31 mi drive",
+    "text": "31 miles, about 57 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -14259,6 +15519,11 @@
    "sources": [
     "https://www.kilohanakauai.com"
    ],
+   "from_home": {
+    "tag": "31 mi drive",
+    "text": "31 miles, about 57 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -14332,6 +15597,11 @@
    "sources": [
     "https://www.kauaimuseum.org"
    ],
+   "from_home": {
+    "tag": "29 mi drive",
+    "text": "29 miles, about 52 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -14345,8 +15615,8 @@
    "kind": "beach",
    "area": "Līhuʻe (Nawiliwili)",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.9602294,
+   "lng": -159.3517224,
    "blurb": "Calm beach in front of the resort at Nawiliwili. Harbor reopened Sept 8.",
    "check": "",
    "status": "likely",
@@ -14367,6 +15637,11 @@
    "sources": [
     "https://hawaiinewsnow.com/2026/12/01/coast-guard-assists-swimmers-distress-off-kauai-beach"
    ],
+   "from_home": {
+    "tag": "30 mi drive",
+    "text": "30 miles, about 53 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -14430,6 +15705,11 @@
    "sources": [
     "https://smithskauai.com/"
    ],
+   "from_home": {
+    "tag": "25 mi drive",
+    "text": "25 miles, about 43 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -14443,8 +15723,8 @@
    "kind": "hike",
    "area": "Wailua",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 22.0494856,
+   "lng": -159.3725101,
    "blurb": "Kayak-and-hike waterfall reported closed on Oct 14.",
    "check": "",
    "status": "closed",
@@ -14458,6 +15738,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "26 mi drive",
+    "text": "26 miles, about 46 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -14521,6 +15806,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "32 mi drive",
+    "text": "32 miles, about 61 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -14549,6 +15839,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "25 mi drive",
+    "text": "25 miles, about 43 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -14585,6 +15880,11 @@
     "https://content.govdelivery.com/accounts/HIKAUAICOUNTY/bulletins/433f793",
     "https://www.thegardenisland.com/?p=427928"
    ],
+   "from_home": {
+    "tag": "24 mi drive",
+    "text": "24 miles, about 42 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -14669,6 +15969,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "20 mi drive",
+    "text": "20 miles, about 34 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -14708,6 +16013,11 @@
    "sources": [
     "https://beatofhawaii.com/poipu-visitors-are-finding-recovery-and-devastation-side-by-side/"
    ],
+   "from_home": {
+    "tag": "42 mi drive",
+    "text": "42 miles, about 79 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -14738,6 +16048,11 @@
    "sources": [
     "https://beatofhawaii.com/poipu-visitors-are-finding-recovery-and-devastation-side-by-side/"
    ],
+   "from_home": {
+    "tag": "42 mi drive",
+    "text": "42 miles, about 79 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -14798,6 +16113,11 @@
    "sources": [
     "https://beatofhawaii.com/poipu-visitors-are-finding-recovery-and-devastation-side-by-side/"
    ],
+   "from_home": {
+    "tag": "42 mi drive",
+    "text": "42 miles, about 82 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -14831,6 +16151,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "43 mi drive",
+    "text": "43 miles, about 85 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -14844,8 +16169,8 @@
    "kind": "garden",
    "area": "Lawai",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.8863829,
+   "lng": -159.4927856,
    "blurb": "National Tropical Botanical Garden ocean garden with Jurassic Park scenes. Reservation required and closed-toe shoes.",
    "check": "Confirm open.",
    "status": "unconfirmed",
@@ -14877,6 +16202,11 @@
     "https://ntbg.org/gardens/allerton/",
     "https://ntbg.org/news/ntbg-garden-tour-holiday-hours"
    ],
+   "from_home": {
+    "tag": "42 mi drive",
+    "text": "42 miles, about 82 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -14912,6 +16242,11 @@
    "sources": [
     "https://ntbg.org/gardens/mcbryde/"
    ],
+   "from_home": {
+    "tag": "43 mi drive",
+    "text": "43 miles, about 78 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -14940,6 +16275,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "36 mi drive",
+    "text": "36 miles, about 63 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -14968,6 +16308,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "39 mi drive",
+    "text": "39 miles, about 71 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -14996,6 +16341,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "41 mi drive",
+    "text": "41 miles, about 77 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -15039,8 +16389,8 @@
    "kind": "sight",
    "area": "Hanapepe",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.9120882,
+   "lng": -159.5869073,
    "blurb": "West side town with art galleries, a bookstore and a historic swinging bridge.",
    "check": "",
    "status": "unconfirmed",
@@ -15054,6 +16404,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "45 mi drive",
+    "text": "45 miles, about 77 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -15082,6 +16437,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "45 mi drive",
+    "text": "45 miles, about 78 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -15121,6 +16481,11 @@
     "https://www.thegardenisland.com/?p=426444",
     "https://dlnr.hawaii.gov/dsp/parks/kauai/"
    ],
+   "from_home": {
+    "tag": "62 mi drive",
+    "text": "62 miles, about 118 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -15170,6 +16535,11 @@
     "https://www.thegardenisland.com/?p=426444",
     "https://dlnr.hawaii.gov/dsp/parks/kauai/"
    ],
+   "from_home": {
+    "tag": "68 mi drive",
+    "text": "68 miles, about 135 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -15230,6 +16600,11 @@
    "sources": [
     "https://www.hawaiinewsnow.com/2026/11/09/kokee-waimea-canyon-state-parks-reopen-after-hurricane-lowell-damage/"
    ],
+   "from_home": {
+    "tag": "62 mi drive",
+    "text": "62 miles, about 116 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -15260,6 +16635,11 @@
    "sources": [
     "https://www.hawaiinewsnow.com/2026/11/09/kokee-waimea-canyon-state-parks-reopen-after-hurricane-lowell-damage/"
    ],
+   "from_home": {
+    "tag": "61 mi drive",
+    "text": "61 miles, about 113 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -15290,6 +16670,11 @@
    "sources": [
     "https://www.hawaiinewsnow.com/2026/11/09/kokee-waimea-canyon-state-parks-reopen-after-hurricane-lowell-damage/"
    ],
+   "from_home": {
+    "tag": "71 mi drive",
+    "text": "71 miles, about 144 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -15423,8 +16808,8 @@
    "kind": "hike",
    "area": "Wailua (Kauaʻi)",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 22.0765862,
+   "lng": -159.4136664,
    "blurb": "Trail named as still closed as of Nov 9.",
    "check": "",
    "status": "closed",
@@ -15440,6 +16825,11 @@
    "sources": [
     "https://www.hawaiinewsnow.com/2026/11/09/kokee-waimea-canyon-state-parks-reopen-after-hurricane-lowell-damage/"
    ],
+   "from_home": {
+    "tag": "30 mi drive",
+    "text": "30 miles, about 53 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -15453,8 +16843,8 @@
    "kind": "park",
    "area": "Kōkeʻe",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 22.1293696,
+   "lng": -159.6454462,
    "blurb": "Campground that remains closed after the Nov 7 reopening.",
    "check": "",
    "status": "closed",
@@ -15470,6 +16860,11 @@
    "sources": [
     "https://www.hawaiinewsnow.com/2026/11/09/kokee-waimea-canyon-state-parks-reopen-after-hurricane-lowell-damage/"
    ],
+   "from_home": {
+    "tag": "68 mi drive",
+    "text": "68 miles, about 135 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -15483,8 +16878,8 @@
    "kind": "sight",
    "area": "Kōkeʻe",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 22.1511199,
+   "lng": -159.6458545,
    "blurb": "Top-end viewpoints over Kalalau Valley, included in the reopening description with no individual notice.",
    "check": "",
    "status": "likely",
@@ -15500,6 +16895,11 @@
    "sources": [
     "https://www.hawaiinewsnow.com/2026/11/09/kokee-waimea-canyon-state-parks-reopen-after-hurricane-lowell-damage/"
    ],
+   "from_home": {
+    "tag": "70 mi drive",
+    "text": "70 miles, about 141 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -15540,6 +16940,11 @@
     "https://dlnr.hawaii.gov/dsp/parks/kauai/polihale-state-park",
     "https://www.hawaiinewsnow.com/2026/11/09/kokee-waimea-canyon-state-parks-reopen-after-hurricane-lowell-damage/"
    ],
+   "from_home": {
+    "tag": "66 mi drive",
+    "text": "66 miles, about 177 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -15568,6 +16973,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "51 mi drive",
+    "text": "51 miles, about 86 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -15596,6 +17006,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "47 mi drive",
+    "text": "47 miles, about 82 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -15629,6 +17044,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "28 mi drive",
+    "text": "28 miles, about 51 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -15662,6 +17082,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "28 mi drive",
+    "text": "28 miles, about 50 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -15675,8 +17100,8 @@
    "kind": "lodging",
    "area": "Princeville",
    "address": "",
-   "lat": 22.21,
-   "lng": -159.5091667,
+   "lat": 22.2206616,
+   "lng": -159.4972212,
    "blurb": "Luxury eco hotel in Princeville, open since about Sept 28 with no structural damage.",
    "check": "Call: fully open with power, water and all room categories? Storm damage? Cancellation window for Dec 22 to 29? Waiving fees for storm closures?",
    "status": "confirmed",
@@ -15719,6 +17144,11 @@
     "https://www.1hotels.com/hanalei-bay/renewal",
     "https://www.thegardenisland.com/?p=425496"
    ],
+   "from_home": {
+    "tag": "1.4 mi walk",
+    "text": "1.4 miles, about 31 minutes on foot",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -15732,8 +17162,8 @@
    "kind": "lodging",
    "area": "Princeville",
    "address": "",
-   "lat": 22.21,
-   "lng": -159.5091667,
+   "lat": null,
+   "lng": null,
    "blurb": "Condo-hotel on the Princeville cliffs.",
    "check": "Call: fully open with power, water and all room categories? Storm damage? Cancellation window for Dec 22 to 29? Waiving fees for storm closures?",
    "status": "unconfirmed",
@@ -15881,6 +17311,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "4.3 mi drive",
+    "text": "4.3 miles, about 11 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "North shore"
   },
   {
@@ -15963,6 +17398,11 @@
    "sources": [
     "https://www.expedia.com/3Star-Hanalei-Hotels.s30-0-d5929.Travel-Guide-Filter-Hotels"
    ],
+   "from_home": {
+    "tag": "22 mi drive",
+    "text": "22 miles, about 38 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -16010,6 +17450,11 @@
    "sources": [
     "https://www.expedia.com/3Star-Hanalei-Hotels.s30-0-d5929.Travel-Guide-Filter-Hotels"
    ],
+   "from_home": {
+    "tag": "23 mi drive",
+    "text": "23 miles, about 41 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -16049,6 +17494,11 @@
    "sources": [
     "https://www.expedia.com/3Star-Hanalei-Hotels.s30-0-d5929.Travel-Guide-Filter-Hotels"
    ],
+   "from_home": {
+    "tag": "22 mi drive",
+    "text": "22 miles, about 40 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -16088,6 +17538,11 @@
    "sources": [
     "https://www.expedia.com/3Star-Hanalei-Hotels.s30-0-d5929.Travel-Guide-Filter-Hotels"
    ],
+   "from_home": {
+    "tag": "22 mi drive",
+    "text": "22 miles, about 39 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -16127,6 +17582,11 @@
    "sources": [
     "https://www.expedia.com/3Star-Hanalei-Hotels.s30-0-d5929.Travel-Guide-Filter-Hotels"
    ],
+   "from_home": {
+    "tag": "22 mi drive",
+    "text": "22 miles, about 39 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -16208,6 +17668,11 @@
     "https://www.travelpulse.com/news/impacting-travel/hawaii-travel-update-latest-on-kauai-reopening-plans",
     "https://www.marriott.com/en-us/hotels/lihsk-sheraton-kauai-coconut-beach-resort/experiences/holidays"
    ],
+   "from_home": {
+    "tag": "22 mi drive",
+    "text": "22 miles, about 39 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -16247,6 +17712,11 @@
    "sources": [
     "https://www.staradvertiser.com/2026/10/30/hawaii-news/hurricane-fallout-batters-kauai-tourism-weighs-on-statewide-visitor-numbers/"
    ],
+   "from_home": {
+    "tag": "21 mi drive",
+    "text": "21 miles, about 36 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -16284,6 +17754,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "26 mi drive",
+    "text": "26 miles, about 47 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -16360,6 +17835,11 @@
    "sources": [
     "https://www.expedia.com/3Star-Hanalei-Hotels.s30-0-d5929.Travel-Guide-Filter-Hotels"
    ],
+   "from_home": {
+    "tag": "31 mi drive",
+    "text": "31 miles, about 55 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -16399,6 +17879,11 @@
    "sources": [
     "https://www.expedia.com/3Star-Hanalei-Hotels.s30-0-d5929.Travel-Guide-Filter-Hotels"
    ],
+   "from_home": {
+    "tag": "30 mi drive",
+    "text": "30 miles, about 54 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -16436,6 +17921,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "30 mi drive",
+    "text": "30 miles, about 53 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -16449,8 +17939,8 @@
    "kind": "lodging",
    "area": "Poipu",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.8751665,
+   "lng": -159.4572619,
    "blurb": "Boutique oceanfront hotel that reopened Sept 16. Pool area damaged and beach walkway washed away.",
    "check": "Call: fully open with power, water and all room categories? Storm damage? Cancellation window for Dec 22 to 29? Waiving fees for storm closures?",
    "status": "confirmed",
@@ -16475,6 +17965,11 @@
    "sources": [
     "https://www.hawaiinewsnow.com/2026/09/25/rapid-recovery-koa-kea-resort-reopens-after-hurricane-lowells-storm-surge/"
    ],
+   "from_home": {
+    "tag": "42 mi drive",
+    "text": "42 miles, about 80 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -16515,6 +18010,11 @@
     "https://www.hawaiinewsnow.com/2026/10/02/poipu-resort-recovery-major-resort-vacation-rentals-face-extensive-damage-hurricane-lowell/",
     "https://www.marriott.com/hotels/travel/LIHSI-sheraton-kauai-resort/"
    ],
+   "from_home": {
+    "tag": "41 mi drive",
+    "text": "41 miles, about 78 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -16550,6 +18050,11 @@
    "sources": [
     "https://www.hawaiinewsnow.com/2026/10/02/poipu-resort-recovery-major-resort-vacation-rentals-face-extensive-damage-hurricane-lowell/"
    ],
+   "from_home": {
+    "tag": "41 mi drive",
+    "text": "41 miles, about 78 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -16583,6 +18088,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "42 mi drive",
+    "text": "42 miles, about 79 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "South shore"
   },
   {
@@ -16616,6 +18126,11 @@
    "website": "",
    "book": "",
    "sources": [],
+   "from_home": {
+    "tag": "52 mi drive",
+    "text": "52 miles, about 88 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "West side and Kōkeʻe"
   },
   {
@@ -16629,8 +18144,8 @@
    "kind": "car",
    "area": "Līhuʻe",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 21.9722488,
+   "lng": -159.3500201,
    "blurb": "Main national brands operate at the airport, with off-airport and Turo options. Book a cancellable rate.",
    "check": "Cancellable rate. Refueling policy.",
    "status": "unconfirmed",
@@ -16671,6 +18186,11 @@
    "sources": [
     "https://www.yahoo.com/news/articles/renting-car-hawaii-outrageous-travelers-130000612.html"
    ],
+   "from_home": {
+    "tag": "29 mi drive",
+    "text": "29 miles, about 53 minutes by car without traffic",
+    "label": "From our Princeville place"
+   },
    "region": "East side and Līhuʻe"
   },
   {
@@ -16752,6 +18272,26 @@
  ],
  "pins": [
   {
+   "id": "our-airbnb-honolulu",
+   "name": "Our Airbnb",
+   "island": "Oahu",
+   "category": "stay",
+   "lat": 21.2765199,
+   "lng": -157.8238518,
+   "address": "2427 Kūhiō Avenue, Unit 2005, Honolulu, HI 96815",
+   "blurb": "Home base for the Oʻahu nights, on Kūhiō Avenue in the middle of Waikīkī."
+  },
+  {
+   "id": "our-place-princeville",
+   "name": "Our Princeville place",
+   "island": "Kauai",
+   "category": "stay",
+   "lat": 22.2217843,
+   "lng": -159.4778594,
+   "address": "4770 Pepelani Loop, Unit 229 B, Princeville, HI 96722",
+   "blurb": "Home base on the north shore, Dec 22 to 25."
+  },
+  {
    "id": "uss-arizona-memorial",
    "name": "USS Arizona Memorial (Pearl Harbor National Memorial)",
    "island": "Oahu",
@@ -16830,6 +18370,26 @@
    "lng": -157.8033873,
    "address": "",
    "blurb": "University of Hawaii rainforest botanical garden next to Manoa Falls."
+  },
+  {
+   "id": "makapuu-point-lighthouse-trail",
+   "name": "Makapuʻu Point Lighthouse Trail",
+   "island": "Oahu",
+   "category": "outdoors",
+   "lat": 21.3033867,
+   "lng": -157.652789,
+   "address": "",
+   "blurb": "A 2-mile round-trip trail with 500 feet of gain, coastal views and whales in season."
+  },
+  {
+   "id": "hanauma-bay-nature-preserve",
+   "name": "Hanauma Bay Nature Preserve",
+   "island": "Oahu",
+   "category": "outdoors",
+   "lat": 21.2696208,
+   "lng": -157.6938065,
+   "address": "",
+   "blurb": "Protected, east-facing snorkel bay. The best snorkeling option, open only Sat Dec 19 or Sun Dec 20 in this window."
   },
   {
    "id": "waimea-valley",
@@ -16922,6 +18482,26 @@
    "blurb": "Powerful, dangerous North Shore breaks. Watch only in winter."
   },
   {
+   "id": "haleiwa-alii-beach-park",
+   "name": "Haleʻiwa, Aliʻi Beach Park",
+   "island": "Oahu",
+   "category": "outdoors",
+   "lat": 21.5926578,
+   "lng": -158.1082177,
+   "address": "",
+   "blurb": "Surf town beach park, calmer on small days."
+  },
+  {
+   "id": "sharks-cove-three-tables",
+   "name": "Shark's Cove and Three Tables",
+   "island": "Oahu",
+   "category": "outdoors",
+   "lat": 21.6513213,
+   "lng": -158.062371,
+   "address": "",
+   "blurb": "North Shore snorkel coves that are usually rough in winter."
+  },
+  {
    "id": "kaena-point-keawaula",
    "name": "Kaʻena Point (Keawaʻula)",
    "island": "Oahu",
@@ -16962,6 +18542,26 @@
    "blurb": "Default swim spot with gentle surf near Kuhio and Queen's. Winter south swell is small."
   },
   {
+   "id": "halona-blowhole-cove",
+   "name": "Halona Blowhole and Halona Cove",
+   "island": "Oahu",
+   "category": "see",
+   "lat": 21.2822906,
+   "lng": -157.6767605,
+   "address": "",
+   "blurb": "Roadside blowhole and scenic coast. The cove is a swim-at-your-own-risk beach."
+  },
+  {
+   "id": "makapuu-beach-tide-pools",
+   "name": "Makapuʻu Beach and tide pools",
+   "island": "Oahu",
+   "category": "outdoors",
+   "lat": 21.3113151,
+   "lng": -157.6602188,
+   "address": "",
+   "blurb": "Beach with rough winter shorebreak."
+  },
+  {
    "id": "wahiawa-freshwater",
    "name": "Wahiawa Freshwater",
    "island": "Oahu",
@@ -16990,6 +18590,46 @@
    "lng": -157.8570082,
    "address": "Mission Memorial Auditorium",
    "blurb": "Part of Honolulu City Lights at Mission Memorial Auditorium. Family-geared."
+  },
+  {
+   "id": "festival-of-lights-boat-parade",
+   "name": "Festival of Lights Christmas Boat Parade",
+   "island": "Oahu",
+   "category": "xmas",
+   "lat": 21.2894961,
+   "lng": -157.6986427,
+   "address": "",
+   "blurb": "Christmas boat parade at Hawaii Kai Marina in east Oahu."
+  },
+  {
+   "id": "twas-the-light-before-christmas-on-ice",
+   "name": "'Twas the Light Before Christmas on Ice",
+   "island": "Oahu",
+   "category": "xmas",
+   "lat": 21.2896704,
+   "lng": -157.8366057,
+   "address": "",
+   "blurb": "Holiday ice show at the Hawaii Convention Center. Family-oriented."
+  },
+  {
+   "id": "lexus-pipe-masters",
+   "name": "Lexus Pipe Masters",
+   "island": "Oahu",
+   "category": "xmas",
+   "lat": 21.6648415,
+   "lng": -158.050909,
+   "address": "",
+   "blurb": "WSL season finale that decides the 2026 world titles. Runs only on days with surf."
+  },
+  {
+   "id": "elf-in-concert",
+   "name": "Hawaii Symphony: Elf in Concert",
+   "island": "Oahu",
+   "category": "xmas",
+   "lat": 21.3010921,
+   "lng": -157.849815,
+   "address": "",
+   "blurb": "Hawaii Symphony Orchestra plays the Elf film score live. Family and film fans."
   },
   {
    "id": "rhc-hula-kahiko",
@@ -17062,6 +18702,16 @@
    "blurb": "Monthly free stargazing on the center's rooftop lanai."
   },
   {
+   "id": "waikiki-beach-walk-holiday-mele",
+   "name": "Waikiki Beach Walk \"Holiday Mele\"",
+   "island": "Oahu",
+   "category": "xmas",
+   "lat": 21.2795202,
+   "lng": -157.830978,
+   "address": "",
+   "blurb": "Free hula and Christmas music. The 2025 edition ran nightly Dec 19-25, 6-7 PM."
+  },
+  {
    "id": "kcc-farmers-market",
    "name": "KCC Farmers Market",
    "island": "Oahu",
@@ -17070,6 +18720,16 @@
    "lng": -157.801686,
    "address": "4303 Diamond Head Rd",
    "blurb": "Saturday morning farmers market at Kapiolani Community College."
+  },
+  {
+   "id": "kakaako-ward-village-market",
+   "name": "Kakaʻako (Ward Village) Saturday market",
+   "island": "Oahu",
+   "category": "food",
+   "lat": 21.2958304,
+   "lng": -157.8554274,
+   "address": "",
+   "blurb": "Saturday morning market at Ward Village."
   },
   {
    "id": "hawaii-theatre",
@@ -17092,6 +18752,16 @@
    "blurb": "Outdoor venue with no December 2026 events found."
   },
   {
+   "id": "aloha-tower-stage",
+   "name": "Aloha Tower stage",
+   "island": "Oahu",
+   "category": "music",
+   "lat": 21.3066845,
+   "lng": -157.8656242,
+   "address": "",
+   "blurb": "Nothing found for the window."
+  },
+  {
    "id": "ahaaina-royal-hawaiian-luau",
    "name": "ʻAhaʻaina, Royal Hawaiian Hotel (Holiday Luau)",
    "island": "Oahu",
@@ -17102,6 +18772,16 @@
    "blurb": "Royal Hawaiian Hotel's holiday luau on the Ocean Lawn, the most upscale and walkable option."
   },
   {
+   "id": "chiefs-luau",
+   "name": "Chief's Luau",
+   "island": "Oahu",
+   "category": "luau",
+   "lat": 21.3351743,
+   "lng": -158.0878683,
+   "address": "",
+   "blurb": "Big, show-oriented luau with a strong fire-knife finale."
+  },
+  {
    "id": "germaines-luau",
    "name": "Germaine's Luau",
    "island": "Oahu",
@@ -17110,6 +18790,36 @@
    "lng": -158.1053905,
    "address": "",
    "blurb": "Classic, casual luau in Kapolei."
+  },
+  {
+   "id": "ka-moana-luau",
+   "name": "Ka Moana Luau",
+   "island": "Oahu",
+   "category": "luau",
+   "lat": 21.3066845,
+   "lng": -157.8656242,
+   "address": "",
+   "blurb": "Luau at Aloha Tower Marketplace, the closest to Waikiki (15-20 min). No water view and open to weather."
+  },
+  {
+   "id": "kaula-luau",
+   "name": "Kaula Luʻau",
+   "island": "Oahu",
+   "category": "luau",
+   "lat": 21.3281625,
+   "lng": -158.1219874,
+   "address": "",
+   "blurb": "Ko Olina luau that replaced Paradise Cove. Its cocktail-and-show option is the most adult-leaning."
+  },
+  {
+   "id": "paradise-cove-luau",
+   "name": "Paradise Cove Luau",
+   "island": "Oahu",
+   "category": "luau",
+   "lat": 21.3422777,
+   "lng": -158.1279907,
+   "address": "",
+   "blurb": "Closed permanently after 2025. Kaula Luau at Ko Olina replaced it."
   },
   {
    "id": "surfjack-hotel",
@@ -17146,10 +18856,20 @@
    "name": "Lotus Honolulu at Diamond Head",
    "island": "Oahu",
    "category": "stay",
-   "lat": 21.2624863,
-   "lng": -157.8067896,
+   "lat": 21.2628872,
+   "lng": -157.8207693,
    "address": "",
    "blurb": "Relaxed, quiet hotel over half a mile from the strip."
+  },
+  {
+   "id": "waikiki-parc",
+   "name": "Waikiki Parc",
+   "island": "Oahu",
+   "category": "stay",
+   "lat": 21.2781791,
+   "lng": -157.8307938,
+   "address": "",
+   "blurb": "Lively, bar-heavy hotel. Reviews date to 2018."
   },
   {
    "id": "the-modern-honolulu",
@@ -17160,6 +18880,66 @@
    "lng": -157.8388619,
    "address": "",
    "blurb": "Lively hotel with a nightclub. Reviews date to 2018."
+  },
+  {
+   "id": "waikiki-beachside-hostel",
+   "name": "Waikiki Beachside Hostel",
+   "island": "Oahu",
+   "category": "stay",
+   "lat": 21.2728075,
+   "lng": -157.8218705,
+   "address": "",
+   "blurb": "Adults-only hostel."
+  },
+  {
+   "id": "fort-derussy-parking",
+   "name": "Fort DeRussy public lot",
+   "island": "Oahu",
+   "category": "getting",
+   "lat": 21.2835051,
+   "lng": -157.8344349,
+   "address": "",
+   "blurb": "Public parking lot in Waikiki."
+  },
+  {
+   "id": "royal-hawaiian-center-parking",
+   "name": "Royal Hawaiian Center parking",
+   "island": "Oahu",
+   "category": "getting",
+   "lat": 21.2784599,
+   "lng": -157.8292841,
+   "address": "",
+   "blurb": "Shopping center parking with validation."
+  },
+  {
+   "id": "international-market-place-parking",
+   "name": "International Market Place parking",
+   "island": "Oahu",
+   "category": "getting",
+   "lat": 21.277459,
+   "lng": -157.8268379,
+   "address": "",
+   "blurb": "Shopping center parking with validation."
+  },
+  {
+   "id": "honolulu-zoo-meters",
+   "name": "Honolulu Zoo meters",
+   "island": "Oahu",
+   "category": "getting",
+   "lat": 21.2711641,
+   "lng": -157.8189222,
+   "address": "",
+   "blurb": "Metered street parking by the zoo."
+  },
+  {
+   "id": "fasi-municipal-lot",
+   "name": "Fasi Municipal lot (Beretania St.)",
+   "island": "Oahu",
+   "category": "getting",
+   "lat": 21.3052679,
+   "lng": -157.8570082,
+   "address": "",
+   "blurb": "Free public parking for Honolulu City Lights."
   },
   {
    "id": "royal-hawaiian-mai-tai-bar",
@@ -17312,6 +19092,26 @@
    "blurb": "Rebuilt Waikiki shopping center on Donn Beach's old Market Place site, with the banyan kept and a tribute \"Don's Treehouse.\""
   },
   {
+   "id": "don-the-beachcomber-imp",
+   "name": "Don the Beachcomber bar (International Market Place)",
+   "island": "Oahu",
+   "category": "drink",
+   "lat": 21.277459,
+   "lng": -157.8268379,
+   "address": "International Market Place, 2330 Kalakaua Ave",
+   "blurb": "Donn Beach's bar at the International Market Place, listed by mytiki.life as permanently closed."
+  },
+  {
+   "id": "kon-tiki-honolulu",
+   "name": "Kon Tiki (Honolulu)",
+   "island": "Oahu",
+   "category": "drink",
+   "lat": 21.2759714,
+   "lng": -157.8212903,
+   "address": "",
+   "blurb": "Closed tiki bar whose decor now hangs at La Mariana Sailing Club."
+  },
+  {
    "id": "dukes-waikiki",
    "name": "Duke's Waikiki (Barefoot Bar)",
    "island": "Oahu",
@@ -17392,6 +19192,16 @@
    "blurb": "R&B/soul show at Blue Note Hawaii."
   },
   {
+   "id": "blaisdell-a-perfect-circle",
+   "name": "A Perfect Circle, Puscifer, Dave Hill (Blaisdell Center)",
+   "island": "Oahu",
+   "category": "music",
+   "lat": 21.2989457,
+   "lng": -157.8514165,
+   "address": "",
+   "blurb": "Rock concert at the Blaisdell Center."
+  },
+  {
    "id": "green-lady-tropical-jazz-tuesdays",
    "name": "Tropical Jazz Tuesdays (Green Lady Cocktail Room)",
    "island": "Oahu",
@@ -17400,6 +19210,16 @@
    "lng": -157.825519,
    "address": "431 Nohonani St, Honolulu 96815",
    "blurb": "Weekly jazz night with a tropical bent, curated by bassist Randy Wong with rotating duo partners. The closest thing to an exotica night."
+  },
+  {
+   "id": "empire-steakhouse-late-night-jazz",
+   "name": "Empire Steakhouse Late Night Jazz (Ilikai, 30th floor)",
+   "island": "Oahu",
+   "category": "music",
+   "lat": 21.2843576,
+   "lng": -157.838452,
+   "address": "",
+   "blurb": "Late-night jazz Fri and Sat 10 pm-midnight through Apr 30, 2027."
   },
   {
    "id": "manifest",
@@ -17419,6 +19239,16 @@
    "lat": 21.2951303,
    "lng": -157.8301432,
    "address": "1018 McCully St",
+   "blurb": "Dive bar from Honolulu Magazine's \"6 'Ono Dive Bars\"."
+  },
+  {
+   "id": "red-cafe",
+   "name": "Red Cafe",
+   "island": "Oahu",
+   "category": "drink",
+   "lat": 21.2911321,
+   "lng": -157.8382827,
+   "address": "1661 Kapi'olani Blvd",
    "blurb": "Dive bar from Honolulu Magazine's \"6 'Ono Dive Bars\"."
   },
   {
@@ -17452,6 +19282,16 @@
    "blurb": "Dive bar from Honolulu Magazine's \"6 'Ono Dive Bars\"."
   },
   {
+   "id": "shinsho-tei",
+   "name": "Shinsho Tei",
+   "island": "Oahu",
+   "category": "drink",
+   "lat": 21.3167523,
+   "lng": -157.855095,
+   "address": "1613 Nu'uanu Ave",
+   "blurb": "Dive bar from Honolulu Magazine's \"6 'Ono Dive Bars\"."
+  },
+  {
    "id": "murphys-bar-and-grill",
    "name": "Murphy's Bar & Grill",
    "island": "Oahu",
@@ -17462,14 +19302,14 @@
    "blurb": "An Irish pub."
   },
   {
-   "id": "j-dolans",
-   "name": "J. Dolan's",
+   "id": "kelley-oneills",
+   "name": "Kelley O'Neill's",
    "island": "Oahu",
    "category": "drink",
-   "lat": 21.2793161,
-   "lng": -157.787474,
+   "lat": 21.2802786,
+   "lng": -157.829442,
    "address": "",
-   "blurb": "An Irish pub."
+   "blurb": "A Waikīkī bar for local cover bands."
   },
   {
    "id": "irish-rose-saloon",
@@ -17482,6 +19322,26 @@
    "blurb": "A Waikīkī bar for local cover bands."
   },
   {
+   "id": "the-lei-stand",
+   "name": "The Lei Stand",
+   "island": "Oahu",
+   "category": "drink",
+   "lat": 21.2793382,
+   "lng": -157.8251099,
+   "address": "Romer House Waikiki, 415 Nahua St",
+   "blurb": "Bar listed by Fodor's in Chinatown. Honolulu Magazine places The Lei Stand at Romer House Waikiki, formerly Chinatown's Lei Stand."
+  },
+  {
+   "id": "salt-bar-and-kitchen",
+   "name": "Salt Bar and Kitchen",
+   "island": "Oahu",
+   "category": "drink",
+   "lat": 21.2824827,
+   "lng": -157.7986946,
+   "address": "",
+   "blurb": "Reported closed."
+  },
+  {
    "id": "ono-seafood",
    "name": "Ono Seafood",
    "island": "Oahu",
@@ -17492,22 +19352,12 @@
    "blurb": "Kapahulu poke counter, Yelp's top Oahu poke spot per Hawaii Magazine. Poke often sells out before closing."
   },
   {
-   "id": "maguro-brothers-waikiki",
-   "name": "Maguro Brothers (Waikiki)",
-   "island": "Oahu",
-   "category": "food",
-   "lat": 21.31264,
-   "lng": -157.8627535,
-   "address": "Unclear: 421 Lewers St / 415 Nahua St / 2250 Kalakaua Ave",
-   "blurb": "Evening poke and chirashi counter in Waikiki."
-  },
-  {
    "id": "maguro-brothers-chinatown",
    "name": "Maguro Brothers (Chinatown, Kekaulike Market)",
    "island": "Oahu",
    "category": "food",
-   "lat": 21.31264,
-   "lng": -157.8627535,
+   "lat": 21.3126465,
+   "lng": -157.8637,
    "address": "Kekaulike Market, 1039 Kekaulike St",
    "blurb": "Lunch poke counter in Kekaulike Market."
   },
@@ -17552,14 +19402,14 @@
    "blurb": "Hawaiian food restaurant probably closed for the holidays through the trip."
   },
   {
-   "id": "moena-cafe",
-   "name": "Moena Cafe",
+   "id": "liliha-bakery",
+   "name": "Liliha Bakery (original)",
    "island": "Oahu",
    "category": "food",
-   "lat": 21.278622,
-   "lng": -157.7047234,
-   "address": "",
-   "blurb": "Breakfast cafe known for big pancakes and local breakfast."
+   "lat": 21.3238493,
+   "lng": -157.8580832,
+   "address": "515 N Kuakini St",
+   "blurb": "Bakery and coffee shop, home of the original Coco Puff."
   },
   {
    "id": "koa-pancake-house",
@@ -17582,6 +19432,16 @@
    "blurb": "Kapahulu bakery known for malasadas."
   },
   {
+   "id": "giovannis-kakaako",
+   "name": "Giovanni's Shrimp Truck, Kakaʻako",
+   "island": "Oahu",
+   "category": "food",
+   "lat": 21.2999984,
+   "lng": -157.8604361,
+   "address": "458 Keawe St, 2nd floor above H Mart",
+   "blurb": "Garlic shrimp above H Mart, the easiest garlic shrimp without a North Shore drive."
+  },
+  {
    "id": "giovannis-north-shore",
    "name": "Giovanni's Shrimp Truck (Kahuku)",
    "island": "Oahu",
@@ -17602,12 +19462,22 @@
    "blurb": "A Waikīkī garlic shrimp spot."
   },
   {
+   "id": "romys-kahuku-prawns",
+   "name": "Romy's Kahuku Prawns & Shrimp",
+   "island": "Oahu",
+   "category": "food",
+   "lat": 21.6842422,
+   "lng": -157.9608222,
+   "address": "56-1030 Kamehameha Hwy",
+   "blurb": "Top pick in Honolulu Magazine's garlic shrimp ranking. Car needed."
+  },
+  {
    "id": "rys-poke-shack",
    "name": "Ry's Poke Shack",
    "island": "Oahu",
    "category": "food",
-   "lat": 21.677635,
-   "lng": -157.9509151,
+   "lat": 21.2937418,
+   "lng": -157.8481649,
    "address": "1232 Waimanu St",
    "blurb": "Poke shop that opened May 2026."
   },
@@ -17642,6 +19512,16 @@
    "blurb": "Fish market closed Mondays."
   },
   {
+   "id": "morning-catch",
+   "name": "Morning Catch",
+   "island": "Oahu",
+   "category": "food",
+   "lat": 21.3126128,
+   "lng": -157.8643536,
+   "address": "Oahu Market, 145 N. King St",
+   "blurb": "Poke stall in Oahu Market."
+  },
+  {
    "id": "boots-and-kimos",
    "name": "Boots & Kimo's",
    "island": "Oahu",
@@ -17660,6 +19540,26 @@
    "lng": -157.8242859,
    "address": "2464 Kalakaua Ave",
    "blurb": "Pancake chain's earliest-opening Waikiki location."
+  },
+  {
+   "id": "eggs-n-things-saratoga",
+   "name": "Eggs 'n Things, Saratoga",
+   "island": "Oahu",
+   "category": "food",
+   "lat": 21.281425,
+   "lng": -157.831216,
+   "address": "339 Saratoga Rd",
+   "blurb": "Pancake chain location on Saratoga Rd."
+  },
+  {
+   "id": "eggs-n-things-ala-moana",
+   "name": "Eggs 'n Things, Ala Moana",
+   "island": "Oahu",
+   "category": "food",
+   "lat": 21.2933463,
+   "lng": -157.8461571,
+   "address": "451 Piikoi St",
+   "blurb": "Pancake chain location on Piikoi St."
   },
   {
    "id": "hula-grill-waikiki",
@@ -17726,8 +19626,8 @@
    "name": "The Pig and the Lady (Mama Guava pop-up)",
    "island": "Oahu",
    "category": "food",
-   "lat": 21.2825726,
-   "lng": -157.7981262,
+   "lat": 21.3114501,
+   "lng": -157.863559,
    "address": "83 N King St",
    "blurb": "Appears on tiki lists, but a lunch-only pop-up, Mama Guava, runs at the address until February."
   },
@@ -17740,6 +19640,16 @@
    "lng": -157.8271625,
    "address": "",
    "blurb": "Vegan cafe reported in October as struggling with storm repair costs but still serving."
+  },
+  {
+   "id": "side-street-inn-kapahulu",
+   "name": "Side Street Inn Kapahulu",
+   "island": "Oahu",
+   "category": "food",
+   "lat": 21.278825,
+   "lng": -157.814171,
+   "address": "",
+   "blurb": "Side Street Inn Kapahulu closed in 2026 (Honolulu Magazine closure list)."
   },
   {
    "id": "matsumoto-shave-ice",
@@ -17760,6 +19670,16 @@
    "lng": -157.8286789,
    "address": "2135 Waiola St",
    "blurb": "Shave ice shop about 10 minutes by car from Waikiki."
+  },
+  {
+   "id": "waiola-shave-ice-kapahulu",
+   "name": "Waiola Shave Ice, Kapahulu",
+   "island": "Oahu",
+   "category": "food",
+   "lat": 21.2829117,
+   "lng": -157.8136063,
+   "address": "3113 Mokihana St",
+   "blurb": "Kapahulu branch of Waiola Shave Ice, walkable or a short ride from Waikiki."
   },
   {
    "id": "shimazu-store",
@@ -17810,6 +19730,16 @@
    "lng": -159.597828,
    "address": "End of Kuhio Highway (Route 560) past Wainiha, Hāʻena",
    "blurb": "State park at the end of Kuhio Highway with Kēʻē Beach, the Kalalau Trailhead, cultural sites and restored loʻi kalo. Nonresidents need a reservation."
+  },
+  {
+   "id": "kee-beach",
+   "name": "Kēʻē Beach and Lagoon",
+   "island": "Kauai",
+   "category": "outdoors",
+   "lat": 22.2220608,
+   "lng": -159.5826625,
+   "address": "End of Kuhio Highway, Hāʻena State Park",
+   "blurb": "Sandy beach at the end of the road behind an offshore reef, with a shallow lagoon and views of the Nā Pali cliffs and Makana."
   },
   {
    "id": "kalalau-trail-to-hanakapiai",
@@ -17890,6 +19820,16 @@
    "lng": -159.5764736,
    "address": "5-8291 Kuhio Highway, Hanalei",
    "blurb": "National Tropical Botanical Garden site in a valley below Makana with a 0.75-mile loop trail. Outside the state park."
+  },
+  {
+   "id": "wainiha-bay",
+   "name": "Wainiha Bay and Valley",
+   "island": "Kauai",
+   "category": "outdoors",
+   "lat": 22.2162564,
+   "lng": -159.5379394,
+   "address": "",
+   "blurb": "Beach at the Wainiha River mouth with a residential area. Hurricane Lowell removed its protective sandbar."
   },
   {
    "id": "lumahai-beach",
@@ -18052,6 +19992,16 @@
    "blurb": "Historic 1892 pier where locals fish and play music. A sunset spot made famous by the 1957 film South Pacific."
   },
   {
+   "id": "waioli-huiia-church-mission-house",
+   "name": "Waiʻoli Huiʻia Church and Waiʻoli Mission House",
+   "island": "Kauai",
+   "category": "see",
+   "lat": 22.2012088,
+   "lng": -159.5009883,
+   "address": "",
+   "blurb": "Church founded 1834 with green shingles and stained glass, and a mission house built 1837 for Abner and Lucy Wilcox, restored 1921 and on the National Register of Historic Places."
+  },
+  {
    "id": "hanalei-surf-company",
    "name": "Hanalei Surf Company",
    "island": "Kauai",
@@ -18080,6 +20030,16 @@
    "lng": -159.417568,
    "address": "",
    "blurb": "Wide, wild beach reached by a steep 10 to 15 minute muddy trail from Kīlauea."
+  },
+  {
+   "id": "kaumumene-trail-hideaways",
+   "name": "Kaumumene Trail to Hideaways Beach",
+   "island": "Kauai",
+   "category": "outdoors",
+   "lat": 22.2233445,
+   "lng": -159.4954141,
+   "address": "",
+   "blurb": "Steep county path down to a small beach and reef, reopened in late September 2026 after months of repairs with new safety features."
   },
   {
    "id": "queens-bath",
@@ -18112,6 +20072,16 @@
    "blurb": "Quiet residential valley beyond Lumahai with no tourist services. Treat as a drive-through."
   },
   {
+   "id": "kilauea-town",
+   "name": "Kīlauea town",
+   "island": "Kauai",
+   "category": "see",
+   "lat": 22.2086319,
+   "lng": -159.4066942,
+   "address": "",
+   "blurb": "Small town near Kīlauea Point with a bakery, fish market and bistro."
+  },
+  {
    "id": "tahiti-nui",
    "name": "Tahiti Nui",
    "island": "Kauai",
@@ -18136,8 +20106,8 @@
    "name": "Hanalei Dolphin Restaurant and Sushi Lounge (and Ola's Room)",
    "island": "Kauai",
    "category": "food",
-   "lat": 22.0463888,
-   "lng": -159.336144,
+   "lat": 22.204341,
+   "lng": -159.491741,
    "address": "5-5016 Kuhio Hwy, Hanalei",
    "blurb": "Hanalei seafood restaurant whose site shows dinner hours but also says the restaurant, Sushi Lounge and Ola's Room are \"Coming Soon.\""
   },
@@ -18146,8 +20116,8 @@
    "name": "Hanalei Dolphin Fish Market",
    "island": "Kauai",
    "category": "food",
-   "lat": 22.0463888,
-   "lng": -159.336144,
+   "lat": 22.204341,
+   "lng": -159.491741,
    "address": "5-5016 Kuhio Hwy, Hanalei",
    "blurb": "To-go fish market at Hanalei Dolphin that the site says is \"back open.\""
   },
@@ -18162,22 +20132,12 @@
    "blurb": "Hanalei tapas and fine-dinner restaurant."
   },
   {
-   "id": "postcards-restaurant",
-   "name": "Postcards Restaurant",
-   "island": "Kauai",
-   "category": "food",
-   "lat": 21.9936132,
-   "lng": -159.3568849,
-   "address": "5-5075 Kuhio Hwy, Hanalei",
-   "blurb": "Hanalei seafood and fresh fish dinner restaurant that reopened Sept 23 after Lowell."
-  },
-  {
    "id": "hanalei-taro-juice",
    "name": "Hanalei Taro and Juice Co.",
    "island": "Kauai",
    "category": "food",
-   "lat": 22.0463171,
-   "lng": -159.3360597,
+   "lat": 22.204002,
+   "lng": -159.4927451,
    "address": "5-5070 Kuhio Hwy, Hanalei",
    "blurb": "Hawaiian plate and taro smoothie stand across from Postcards."
   },
@@ -18192,6 +20152,16 @@
    "blurb": "Breakfast bakery in The Hanalei Center."
   },
   {
+   "id": "kilauea-bakery-pizza",
+   "name": "Kīlauea Bakery and Pizza",
+   "island": "Kauai",
+   "category": "food",
+   "lat": 22.2121582,
+   "lng": -159.4066946,
+   "address": "Kong Lung Center, 2484 Keneke St, Kīlauea",
+   "blurb": "Kīlauea bakery and pizza spot known for malasadas that sell out."
+  },
+  {
    "id": "kilauea-fish-market",
    "name": "Kīlauea Fish Market",
    "island": "Kauai",
@@ -18200,16 +20170,6 @@
    "lng": -159.408104,
    "address": "Kīlauea town (street address not on site)",
    "blurb": "Kīlauea fish market for poke, fish plates, wraps and local plate lunches."
-  },
-  {
-   "id": "java-kai",
-   "name": "Java Kai",
-   "island": "Kauai",
-   "category": "food",
-   "lat": 22.076294,
-   "lng": -159.31787,
-   "address": "",
-   "blurb": "Coffee shop in Hanalei and Princeville. Site returned an error."
   },
   {
    "id": "wishing-well-shave-ice",
@@ -18256,8 +20216,8 @@
    "name": "1 Hotel Hanalei Bay dining (1 Kitchen, Neighbors Cafe, Sandbox Poolside)",
    "island": "Kauai",
    "category": "food",
-   "lat": 22.21,
-   "lng": -159.5091667,
+   "lat": 22.2206616,
+   "lng": -159.4972212,
    "address": "5520 Ka Haku Rd, Princeville",
    "blurb": "Restaurants at 1 Hotel Hanalei Bay. All were stated ready when the hotel reopened about Sept 28."
   },
@@ -18266,8 +20226,8 @@
    "name": "Welina Terrace Lounge (1 Hotel Hanalei Bay)",
    "island": "Kauai",
    "category": "music",
-   "lat": 22.21,
-   "lng": -159.5091667,
+   "lat": 22.2206616,
+   "lng": -159.4972212,
    "address": "5520 Ka Haku Rd, Princeville",
    "blurb": "Cocktail bar at 1 Hotel Hanalei Bay that OpenTable lists first for live music."
   },
@@ -18276,8 +20236,8 @@
    "name": "Christmas Eve Dinner at 1 Kitchen, 1 Hotel Hanalei Bay",
    "island": "Kauai",
    "category": "xmas",
-   "lat": 22.21,
-   "lng": -159.5091667,
+   "lat": 22.2206616,
+   "lng": -159.4972212,
    "address": "5520 Ka Haku Rd, Princeville",
    "blurb": "Plated Christmas Eve dinner at 1 Kitchen on Thu Dec 24, 5 to 9 PM."
   },
@@ -18286,8 +20246,8 @@
    "name": "Christmas Day at 1 Kitchen, 1 Hotel Hanalei Bay",
    "island": "Kauai",
    "category": "xmas",
-   "lat": 22.21,
-   "lng": -159.5091667,
+   "lat": 22.2206616,
+   "lng": -159.4972212,
    "address": "5520 Ka Haku Rd, Princeville",
    "blurb": "All-day Christmas Day holiday meal (buffet) at 1 Kitchen on Fri Dec 25, 12:30 to 8 PM. The only confirmed Christmas Day meal on the north shore."
   },
@@ -18330,6 +20290,16 @@
    "lng": -159.336144,
    "address": "3-5971 Kuhio Hwy, Kapaa (Wailua River)",
    "blurb": "Garden luau on the Wailua River with an open bar and a large show."
+  },
+  {
+   "id": "drums-and-dances-of-polynesia",
+   "name": "Drums and Dances of Polynesia, Royal Sonesta Kauaʻi",
+   "island": "Kauai",
+   "category": "luau",
+   "lat": 21.961611,
+   "lng": -159.348767,
+   "address": "",
+   "blurb": "Thursday-only luau at the Royal Sonesta with open bar, heavy fire dancing and adult pricing for ages 21 and up."
   },
   {
    "id": "luau-ka-hikina",
@@ -18442,6 +20412,16 @@
    "blurb": "Classic saimin counter in Līhuʻe."
   },
   {
+   "id": "tip-top-cafe",
+   "name": "Tip Top Cafe",
+   "island": "Kauai",
+   "category": "food",
+   "lat": 21.9789552,
+   "lng": -159.3672304,
+   "address": "",
+   "blurb": "Līhuʻe breakfast spot that is the usual name for macadamia nut pancakes (not confirmed)."
+  },
+  {
    "id": "kountry-kitchen",
    "name": "Kountry Kitchen",
    "island": "Kauai",
@@ -18460,6 +20440,16 @@
    "lng": -159.3516825,
    "address": "",
    "blurb": "Kalapaki restaurant that OpenTable lists under live music."
+  },
+  {
+   "id": "hualanis",
+   "name": "Hualani's",
+   "island": "Kauai",
+   "category": "food",
+   "lat": 21.9589782,
+   "lng": -159.3451732,
+   "address": "",
+   "blurb": "Top-rated Hawaii Regional restaurant in Līhuʻe that surfaced on OpenTable's live music list."
   },
   {
    "id": "tiki-iniki",
@@ -18522,6 +20512,16 @@
    "blurb": "Poipu restaurant on OpenTable's list at the top price tier."
   },
   {
+   "id": "the-beach-house",
+   "name": "The Beach House",
+   "island": "Kauai",
+   "category": "food",
+   "lat": 21.8812411,
+   "lng": -159.4754444,
+   "address": "",
+   "blurb": "Poipu restaurant that earlier work said was closed after the storm."
+  },
+  {
    "id": "shrimp-station",
    "name": "Shrimp Station",
    "island": "Kauai",
@@ -18530,6 +20530,26 @@
    "lng": -159.6713189,
    "address": "",
    "blurb": "Waimea shrimp restaurant on the west side."
+  },
+  {
+   "id": "kokee-lodge",
+   "name": "Kōkeʻe Lodge restaurant and museum",
+   "island": "Kauai",
+   "category": "food",
+   "lat": 22.1302452,
+   "lng": -159.6580223,
+   "address": "",
+   "blurb": "Lodge restaurant and museum at Kōkeʻe State Park, not expected back until mid-November at the earliest. Do not count on a lunch stop."
+  },
+  {
+   "id": "hanalei-hale-halawai-market",
+   "name": "Hanalei market (Hale Halawai)",
+   "island": "Kauai",
+   "category": "food",
+   "lat": 22.2020041,
+   "lng": -159.4992308,
+   "address": "5299 Kuhio Hwy, Hanalei",
+   "blurb": "Hanalei farmers market. The guide does not name the weekday (commonly Saturday)."
   },
   {
    "id": "kapaa-sunshine-market",
@@ -18546,8 +20566,8 @@
    "name": "Kapaa Coconut Marketplace market",
    "island": "Kauai",
    "category": "food",
-   "lat": 21.9936132,
-   "lng": -159.3568849,
+   "lat": 22.0545215,
+   "lng": -159.3284887,
    "address": "4-484 Kuhio Hwy, Kapaa",
    "blurb": "Tuesday and Thursday morning market at the Coconut Marketplace."
   },
@@ -18602,6 +20622,26 @@
    "blurb": "Grocery stores in Līhuʻe and Kapaa. The Kapaa store stayed open on generator power right after Lowell, so it is a safe fallback for supplies."
   },
   {
+   "id": "hanapepe-art-night",
+   "name": "Hanapepe Art Night",
+   "island": "Kauai",
+   "category": "xmas",
+   "lat": 21.9120882,
+   "lng": -159.5869073,
+   "address": "",
+   "blurb": "Friday evening art night in Hanapepe, historically 5 to 8 PM. It falls on Christmas Day and is likely reduced or skipped."
+  },
+  {
+   "id": "lihue-airport",
+   "name": "Līhuʻe Airport (LIH)",
+   "island": "Kauai",
+   "category": "getting",
+   "lat": 21.9722488,
+   "lng": -159.3500201,
+   "address": "",
+   "blurb": "Arrival and departure airport. Resumed flights on generator Sept 8 and normal operations are presumed."
+  },
+  {
    "id": "koloa-rum-kilohana",
    "name": "Koloa Rum tasting room (Kilohana)",
    "island": "Kauai",
@@ -18632,6 +20672,16 @@
    "blurb": "Museum of Hawaiian culture and history with a hula exhibit."
   },
   {
+   "id": "kalapaki-beach",
+   "name": "Kalapaki Beach and Nawiliwili Harbor",
+   "island": "Kauai",
+   "category": "outdoors",
+   "lat": 21.9602294,
+   "lng": -159.3517224,
+   "address": "",
+   "blurb": "Calm beach in front of the resort at Nawiliwili. Harbor reopened Sept 8."
+  },
+  {
    "id": "fern-grotto",
    "name": "Fern Grotto",
    "island": "Kauai",
@@ -18640,6 +20690,16 @@
    "lng": -159.3584111,
    "address": "",
    "blurb": "Grotto reached by Smith's boat tours and a short walk. Individual kayakers cannot enter the grotto."
+  },
+  {
+   "id": "secret-falls-uluwehi",
+   "name": "Secret Falls (Uluwehi)",
+   "island": "Kauai",
+   "category": "outdoors",
+   "lat": 22.0494856,
+   "lng": -159.3725101,
+   "address": "",
+   "blurb": "Kayak-and-hike waterfall reported closed on Oct 14."
   },
   {
    "id": "wailua-falls",
@@ -18722,6 +20782,16 @@
    "blurb": "Coastal walk with cliffs and Gillin's and Kawailoa beaches. Gate rules at the Grand Hyatt."
   },
   {
+   "id": "allerton-garden",
+   "name": "Allerton Garden (NTBG)",
+   "island": "Kauai",
+   "category": "see",
+   "lat": 21.8863829,
+   "lng": -159.4927856,
+   "address": "",
+   "blurb": "National Tropical Botanical Garden ocean garden with Jurassic Park scenes. Reservation required and closed-toe shoes."
+  },
+  {
    "id": "mcbryde-garden",
    "name": "McBryde Garden (NTBG)",
    "island": "Kauai",
@@ -18760,6 +20830,16 @@
    "lng": -159.4685921,
    "address": "",
    "blurb": "Shore dive and snorkel entry where surge was strong."
+  },
+  {
+   "id": "hanapepe-town",
+   "name": "Hanapepe town and swinging bridge",
+   "island": "Kauai",
+   "category": "see",
+   "lat": 21.9120882,
+   "lng": -159.5869073,
+   "address": "",
+   "blurb": "West side town with art galleries, a bookstore and a historic swinging bridge."
   },
   {
    "id": "glass-beach",
@@ -18822,6 +20902,36 @@
    "blurb": "Kōkeʻe day hike reported open with the Nov 7 reopening."
   },
   {
+   "id": "kuilau-trail",
+   "name": "Kuilau Trail",
+   "island": "Kauai",
+   "category": "outdoors",
+   "lat": 22.0765862,
+   "lng": -159.4136664,
+   "address": "",
+   "blurb": "Trail named as still closed as of Nov 9."
+  },
+  {
+   "id": "kokee-campground",
+   "name": "Kōkeʻe campground",
+   "island": "Kauai",
+   "category": "outdoors",
+   "lat": 22.1293696,
+   "lng": -159.6454462,
+   "address": "",
+   "blurb": "Campground that remains closed after the Nov 7 reopening."
+  },
+  {
+   "id": "puu-o-kila-kalalau-lookout",
+   "name": "Puʻu o Kila and Kalalau Lookout area",
+   "island": "Kauai",
+   "category": "see",
+   "lat": 22.1511199,
+   "lng": -159.6458545,
+   "address": "",
+   "blurb": "Top-end viewpoints over Kalalau Valley, included in the reopening description with no individual notice."
+  },
+  {
    "id": "polihale-state-park",
    "name": "Polihale State Park",
    "island": "Kauai",
@@ -18876,20 +20986,10 @@
    "name": "1 Hotel Hanalei Bay",
    "island": "Kauai",
    "category": "stay",
-   "lat": 22.21,
-   "lng": -159.5091667,
+   "lat": 22.2206616,
+   "lng": -159.4972212,
    "address": "",
    "blurb": "Luxury eco hotel in Princeville, open since about Sept 28 with no structural damage."
-  },
-  {
-   "id": "hanalei-bay-resort",
-   "name": "Hanalei Bay Resort",
-   "island": "Kauai",
-   "category": "stay",
-   "lat": 22.21,
-   "lng": -159.5091667,
-   "address": "",
-   "blurb": "Condo-hotel on the Princeville cliffs."
   },
   {
    "id": "hanalei-inn",
@@ -19012,6 +21112,16 @@
    "blurb": "Basic budget hotel. The cheapest sensible option near the airport."
   },
   {
+   "id": "koa-kea",
+   "name": "Koa Kea Hotel and Resort",
+   "island": "Kauai",
+   "category": "stay",
+   "lat": 21.8751665,
+   "lng": -159.4572619,
+   "address": "",
+   "blurb": "Boutique oceanfront hotel that reopened Sept 16. Pool area damaged and beach walkway washed away."
+  },
+  {
    "id": "sheraton-kauai-resort",
    "name": "Sheraton Kauaʻi Resort",
    "island": "Kauai",
@@ -19050,6 +21160,16 @@
    "lng": -159.6758548,
    "address": "",
    "blurb": "Historic cottages on the west side."
+  },
+  {
+   "id": "rental-car-lih",
+   "name": "Rental car at Līhuʻe Airport",
+   "island": "Kauai",
+   "category": "getting",
+   "lat": 21.9722488,
+   "lng": -159.3500201,
+   "address": "",
+   "blurb": "Main national brands operate at the airport, with off-airport and Turo options. Book a cancellable rate."
   }
  ],
  "cats": [
