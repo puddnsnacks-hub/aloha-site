@@ -419,6 +419,18 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
       <details class="kw-sources"><summary>Every source (${allSources.length}), checked ${esc(longDate(k.checked_on))}</summary><ul>${allSources.map(u => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(shortUrl(u))}</a></li>`).join('')}</ul></details>`;
     tabs(bd.querySelector('.kw-days'), 'kw', arr(k.days).map(d => [d.date.slice(8), d.label, dayPanel(d)]));
   }
+  /* ---------- the look: Aloha or Quiet, chosen in the menu and remembered ---------- */
+  const themeMeta = document.querySelector('meta[name="theme-color"]'); const alohaTheme = themeMeta && themeMeta.content;
+  function setLook(look, save) {
+    const q = look === 'quiet';
+    if (q) document.documentElement.dataset.look = 'quiet'; else delete document.documentElement.dataset.look;
+    document.querySelectorAll('[data-set-look]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setLook === (q ? 'quiet' : 'aloha'))));
+    if (themeMeta) themeMeta.content = q ? '#12120c' : alohaTheme;
+    if (save) { try { localStorage.setItem('aloha-look', q ? 'quiet' : 'aloha'); } catch (e) {} }
+  }
+  setLook(document.documentElement.dataset.look === 'quiet' ? 'quiet' : 'aloha', false);
+  document.addEventListener('click', (ev) => { const b = ev.target.closest('[data-set-look]'); if (b) { ev.preventDefault(); setLook(b.dataset.setLook, true); } });
+
   /* ---------- Boot ---------- */
   async function boot() {
     const wxP = WSP.weather.init();

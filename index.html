@@ -21,6 +21,8 @@
 <link rel="stylesheet" href="assets/css/reverse.css">
 <link rel="stylesheet" href="assets/css/timeline.css">
 <link rel="stylesheet" href="assets/css/aloha.css?v=14">
+<link rel="stylesheet" href="assets/css/quiet.css?v=1">
+<script>try{if(localStorage.getItem("aloha-look")==="quiet")document.documentElement.dataset.look="quiet"}catch(e){}</script>
 <script>document.documentElement.setAttribute("data-theme","light");</script>
 </head>
 <body>
@@ -53,7 +55,7 @@
     <div class="mega-inner">
       <div class="mega-top"><span class="mega-label">Menu</span><button class="mega-close" type="button" aria-label="Close the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
       <ul class="mega-cats"><li><a class="mega-cat" href="#scene-home" data-chapter-link="home" style="--chip: var(--chip-home)"><span class="mega-chip" aria-hidden="true"></span><span class="mega-t">Aloha</span><span class="mega-d">The note</span></a></li><li><a class="mega-cat" href="#scene-trip" data-chapter-link="trip" style="--chip: var(--chip-trip)"><span class="mega-chip" aria-hidden="true"></span><span class="mega-t">The trip</span><span class="mega-d">Dec 19 to 29, day by day, book these first, calls to make, heads up</span></a></li><li><a class="mega-cat" href="#scene-haena" data-chapter-link="haena" style="--chip: var(--chip-haena)"><span class="mega-chip" aria-hidden="true"></span><span class="mega-t">Hāʻena, Dec 23</span><span class="mega-d">Wed Dec 23, hour by hour, in the park and on the way, what to bring and the rules</span></a></li><li><a class="mega-cat" href="#scene-napali" data-chapter-link="napali" style="--chip: var(--chip-napali)"><span class="mega-chip" aria-hidden="true"></span><span class="mega-t">Nā Pali by boat</span><span class="mega-d">The plan, the boats, surf, harbors and backups</span></a></li><li><a class="mega-cat" href="#scene-christmas" data-chapter-link="christmas" style="--chip: var(--chip-christmas)"><span class="mega-chip" aria-hidden="true"></span><span class="mega-t">Christmas on Kauaʻi</span><span class="mega-d">Dec 24 and 25, fairs, lights and parades, Dec 23 to 27, night by night</span></a></li><li><a class="mega-cat" href="#scene-oahu" data-chapter-link="oahu" style="--chip: var(--chip-oahu)"><span class="mega-chip" aria-hidden="true"></span><span class="mega-t">Honolulu</span><span class="mega-d">Sights, beaches and hikes, poke, plate lunch, pancakes and shave ice, tiki bars and cocktail bars, shows, Dec 19 to 22, luaus, where to sleep</span></a></li><li><a class="mega-cat" href="#scene-kauai" data-chapter-link="kauai" style="--chip: var(--chip-kauai)"><span class="mega-chip" aria-hidden="true"></span><span class="mega-t">Kauaʻi</span><span class="mega-d">Sights, beaches and hikes, food, markets and bars, luaus and music, where to sleep</span></a></li><li><a class="mega-cat" href="#scene-tiki" data-chapter-link="tiki" style="--chip: var(--chip-tiki)"><span class="mega-chip" aria-hidden="true"></span><span class="mega-t">Tiki</span><span class="mega-d">Donn Beach, 1907–1989</span></a></li><li><a class="mega-cat" href="#scene-around" data-chapter-link="around" style="--chip: var(--chip-around)"><span class="mega-chip" aria-hidden="true"></span><span class="mega-t">Getting around</span><span class="mega-d">Flights, cars, roads, the map, the weather</span></a></li></ul>
-      <ul class="mega-x"><li><a class="mega-xl" href="#top" data-x="top">Top of the page</a></li></ul>
+      <ul class="mega-x"><li><a class="mega-xl" href="#top" data-x="top">Top of the page</a></li><li class="mega-look" role="group" aria-label="Look"><span class="mega-look-l" aria-hidden="true">Look</span><button type="button" data-set-look="aloha" aria-pressed="true">Aloha</button><button type="button" data-set-look="quiet" aria-pressed="false">Quiet</button></li></ul>
     </div>
   </div>
 </nav>
@@ -255,6 +257,6 @@
 <script src="assets/js/weather.js?v=1"></script>
 <script src="assets/js/map.js?v=5"></script>
 <script src="assets/js/shell.js?v=8"></script>
-<script src="assets/js/app.js?v=17"></script>
+<script src="assets/js/app.js?v=18"></script>
 </body>
 </html>

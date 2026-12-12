@@ -1,0 +1,230 @@
+/* ==========================================================================
+   Quiet: the conservative look, chosen in the menu (Snacks, Dec 12, 2026:
+   "more conservative. Match the look of the fivewordfortune site").
+   fivewordfortune.com's palette, type and shapes: near-black olive ground, sage text,
+   a spaced Chakra Petch wordmark, Cormorant Garamond headings, Readex Pro body,
+   mint caps eyebrows, pink links, chamfered outline buttons, hairlines.
+   Everything here is scoped to html[data-look="quiet"]; the Aloha look is untouched.
+   ========================================================================== */
+@font-face { font-family: "Q Chakra"; font-weight: 300; font-display: swap; src: url("../fonts/quiet/chakra-petch-300-latin.woff2") format("woff2"); }
+@font-face { font-family: "Q Chakra"; font-weight: 400; font-display: swap; src: url("../fonts/quiet/chakra-petch-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Q Chakra"; font-weight: 400; font-display: swap; src: url("../fonts/quiet/chakra-petch-400-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F; }
+@font-face { font-family: "Q Chakra"; font-weight: 600; font-display: swap; src: url("../fonts/quiet/chakra-petch-600-latin.woff2") format("woff2"); }
+@font-face { font-family: "Q Cormorant"; font-weight: 300 700; font-display: swap; src: url("../fonts/quiet/cormorant-garamond-variable-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Q Cormorant"; font-weight: 300 700; font-display: swap; src: url("../fonts/quiet/cormorant-garamond-variable-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F; }
+@font-face { font-family: "Q Readex"; font-weight: 160 700; font-display: swap; src: url("../fonts/quiet/readex-pro-160-700-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Q Readex"; font-weight: 160 700; font-display: swap; src: url("../fonts/quiet/readex-pro-160-700-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F; }
+
+html[data-look="quiet"] {
+  color-scheme: dark;
+  /* fivewordfortune's tokens */
+  --q-page: #12120c; --q-raised: #191a14; --q-sunken: #0a0b06; --q-line: #3a3b34; --q-line-2: #52544a;
+  --q-text: #d1d2c6; --q-strong: #f3f5e9; --q-2: #9ea094; --q-3: #86877c;
+  --q-mint: #00f894; --q-mint-l: #66ffbd; --q-gold: #edb100; --q-gold-l: #ffc533; --q-pink: #e34b7c; --q-pink-l: #ff6f9e; --q-orange: #ff8a00; --q-focus: #d3cf34;
+  /* the Aloha palette, pointed at those tokens: light surfaces go dark, dark ink goes light */
+  --wsp-paper-5: var(--q-raised); --wsp-paper-10: var(--q-page); --wsp-paper-20: #23231d; --wsp-paper-30: #2e2e28; --wsp-paper-40: var(--q-line);
+  --wsp-ink-90: var(--q-text); --wsp-ink-80: #b7b9ad; --wsp-ink-70: var(--q-2); --wsp-ink-60: var(--q-3); --wsp-ink-50: #6c6d62; --wsp-ink-20: var(--q-line);
+  --wsp-teal-20: #1f2421; --wsp-teal-30: #2a2f2c; --wsp-teal-40: #4d5550; --wsp-teal-50: var(--q-mint-l); --wsp-teal-60: var(--q-mint); --wsp-teal-70: var(--q-mint); --wsp-teal-80: #161b18; --wsp-teal-90: #0e1310;
+  --wsp-gold-20: #302d28; --wsp-gold-30: var(--q-gold); --wsp-gold-40: var(--q-gold-l); --wsp-gold-50: var(--q-gold); --wsp-gold-60: var(--q-gold-l);
+  --wsp-orange-40: var(--q-orange); --wsp-orange-50: var(--q-orange); --wsp-orange-60: var(--q-orange);
+  --wsp-pink-20: #332c2d; --wsp-pink-30: var(--q-pink-l); --wsp-pink-50: var(--q-pink); --wsp-pink-60: var(--q-pink-l);
+  --wsp-green-40: var(--q-mint-l); --wsp-green-50: var(--q-mint); --wsp-green-60: var(--q-mint);
+  --pds-font-sans: "Okina", "Q Readex", system-ui, sans-serif;
+  --pds-font-display: "Q Cormorant", Georgia, serif;
+  --pds-font-mono: "Q Chakra", ui-monospace, monospace;
+  /* map pins keep their own colors, toned to the palette */
+  --wsp-cat-see: var(--q-mint); --wsp-cat-see-ink: var(--q-sunken);
+  --wsp-cat-outdoors: var(--q-mint-l); --wsp-cat-outdoors-ink: var(--q-sunken);
+  --wsp-cat-boat: #5fb3ff; --wsp-cat-boat-ink: var(--q-sunken);
+  --wsp-cat-food: var(--q-gold); --wsp-cat-food-ink: var(--q-sunken);
+  --wsp-cat-drink: var(--q-gold-l); --wsp-cat-drink-ink: var(--q-sunken);
+  --wsp-cat-music: var(--q-pink-l); --wsp-cat-music-ink: var(--q-sunken);
+  --wsp-cat-luau: var(--q-orange); --wsp-cat-luau-ink: var(--q-sunken);
+  --wsp-cat-xmas: var(--q-pink); --wsp-cat-xmas-ink: var(--q-sunken);
+  --wsp-cat-stay: var(--q-2); --wsp-cat-stay-ink: var(--q-sunken);
+  --wsp-cat-getting: var(--q-3); --wsp-cat-getting-ink: var(--q-sunken);
+  background: var(--q-page);
+}
+html[data-look="quiet"] body { background: var(--q-page); color: var(--q-text); font-family: "Okina", "Q Readex", system-ui, sans-serif; font-weight: 300; }
+html[data-look="quiet"] ::selection { background: var(--q-mint); color: var(--q-sunken); }
+html[data-look="quiet"] :focus-visible { outline: 2px solid var(--q-focus) !important; outline-offset: 3px; }
+html[data-look="quiet"] a { color: var(--q-pink); }
+html[data-look="quiet"] b, html[data-look="quiet"] strong, html[data-look="quiet"] .strong { color: var(--q-strong); font-weight: 500; }
+
+/* ---- no tilt, no torn paper, no starbursts, no offset shadows ---- */
+html[data-look="quiet"] .scene, html[data-look="quiet"] .hero2, html[data-look="quiet"] .mega, html[data-look="quiet"] .eyebrow,
+html[data-look="quiet"] .strip, html[data-look="quiet"] .mega-chip { clip-path: none !important; }
+html[data-look="quiet"] .w, html[data-look="quiet"] .cat-btn, html[data-look="quiet"] .eyebrow, html[data-look="quiet"] .letter-title,
+html[data-look="quiet"] .menu-btn, html[data-look="quiet"] .mega, html[data-look="quiet"] .star-filter { transform: none !important; }
+html[data-look="quiet"] .w, html[data-look="quiet"] .tile, html[data-look="quiet"] .cat-btn, html[data-look="quiet"] .eyebrow, html[data-look="quiet"] .strip,
+html[data-look="quiet"] .sheet, html[data-look="quiet"] .to-top, html[data-look="quiet"] .coach-note, html[data-look="quiet"] .map-lock,
+html[data-look="quiet"] .mega-chip, html[data-look="quiet"] .pin { box-shadow: none !important; }
+html[data-look="quiet"] .menu-btn, html[data-look="quiet"] .next-up, html[data-look="quiet"] .h2-ghost { filter: none !important; }
+html[data-look="quiet"] .scene::before, html[data-look="quiet"] .scene::after, html[data-look="quiet"] .h2-ghost, html[data-look="quiet"] .h2-print,
+html[data-look="quiet"] .w-star, html[data-look="quiet"] .art-break--pair, html[data-look="quiet"] .sp-pic, html[data-look="quiet"] .ab-stage,
+html[data-look="quiet"] figure.print { display: none !important; }
+html[data-look="quiet"] .scene-head svg:not(.chev), html[data-look="quiet"] .w > header > svg, html[data-look="quiet"] .w > header .burst { display: none !important; }
+html[data-look="quiet"] .ft { background-image: none !important; background: var(--q-page); border-top: 1px solid var(--q-line); color: var(--q-2); }
+html[data-look="quiet"] .day-x, html[data-look="quiet"] .ents li.key .ent-x b, html[data-look="quiet"] .tt li.key .tt-x b { background: none !important; }
+html[data-look="quiet"] .ents li.key .ent-x b, html[data-look="quiet"] .day-list li.key .day-open { color: var(--q-gold-l); }
+
+/* ---- the page: flat ground, chapters separated by hairlines ---- */
+html[data-look="quiet"] .scene { --ground: var(--q-page); --c-title: var(--q-strong); --c-shadow: transparent; --c-w1: var(--q-raised); --c-w1-ink: var(--q-text); --c-w2: var(--q-raised); --c-w2-ink: var(--q-text);
+  background: var(--q-page) !important; border-top: 1px solid var(--q-line); }
+html[data-look="quiet"] .space, html[data-look="quiet"] .space--gap, html[data-look="quiet"] .space--end { background: var(--q-page) !important; --sg: var(--q-page); min-height: 0 !important; height: 28px !important; }
+html[data-look="quiet"] .space * { display: none !important; }
+
+/* the hero: a spaced wordmark, a short mint rule, a hairline */
+html[data-look="quiet"] .hero2 { background: var(--q-page) !important; color: var(--q-text); min-height: 0 !important; border-bottom: 1px solid var(--q-line); }
+html[data-look="quiet"] .hero2 .h2-stage { background: none !important; }
+html[data-look="quiet"] .h2-title { font: 300 clamp(26px, 7vw, 40px)/1.1 "Q Chakra", sans-serif !important; letter-spacing: .5em; text-transform: uppercase; text-shadow: none !important; transform: none !important; }
+html[data-look="quiet"] .h2-title .h2-w { color: var(--q-gold) !important; font: inherit !important; letter-spacing: inherit; text-shadow: none !important; -webkit-text-stroke: 0 !important; transform: none !important; }
+html[data-look="quiet"] .h2-title .h2-mke { display: block; margin-top: 14px; color: var(--q-mint) !important; font: 400 13px/1.4 "Q Chakra", sans-serif !important; letter-spacing: .32em; transform: none !important; text-shadow: none !important; }
+html[data-look="quiet"] .h2-title::after { content: ""; display: block; width: 28px; height: 3px; margin-top: 14px; background: var(--q-mint); }
+html[data-look="quiet"] .h2-day { background: none !important; border: 1px solid var(--q-line) !important; color: var(--q-text) !important; box-shadow: none !important; transform: none !important; }
+html[data-look="quiet"] .h2-code { font: 300 30px/1 "Q Chakra", sans-serif !important; color: var(--q-strong) !important; letter-spacing: .12em; }
+html[data-look="quiet"] .h2-date { font: 400 11px/1.4 "Q Chakra", sans-serif !important; color: var(--q-mint) !important; letter-spacing: .18em; text-transform: uppercase; }
+/* buttons: fivewordfortune's chamfered pink outline */
+html[data-look="quiet"] .h2-btn, html[data-look="quiet"] .btn, html[data-look="quiet"] .link-pill, html[data-look="quiet"] .temp-pill {
+  --cut: 10px; position: relative; background: transparent !important; color: var(--q-pink) !important; border: 0 !important; box-shadow: none !important; transform: none !important; border-radius: 0 !important;
+  clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut)) !important;
+  font-family: "Q Readex", sans-serif !important; font-weight: 400 !important; }
+html[data-look="quiet"] .h2-btn::before, html[data-look="quiet"] .btn::before, html[data-look="quiet"] .link-pill::before, html[data-look="quiet"] .temp-pill::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; background: var(--q-pink);
+  clip-path: polygon(evenodd, var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut), var(--cut) 0,
+    calc(var(--cut) + .7px) 1.5px, 1.5px calc(var(--cut) + .7px), 1.5px calc(100% - 1.5px), calc(100% - var(--cut) - .7px) calc(100% - 1.5px), calc(100% - 1.5px) calc(100% - var(--cut) - .7px), calc(100% - 1.5px) 1.5px, calc(var(--cut) + .7px) 1.5px); }
+html[data-look="quiet"] .h2-btn span, html[data-look="quiet"] .h2-btn { text-shadow: none !important; }
+html[data-look="quiet"] .h2-btn:hover, html[data-look="quiet"] .btn:hover, html[data-look="quiet"] .link-pill:hover { color: var(--q-pink-l) !important; }
+html[data-look="quiet"] .link-pill svg, html[data-look="quiet"] .btn svg { color: currentColor; }
+html[data-look="quiet"] .temp-pill { color: var(--q-text) !important; }
+
+/* the sticky bar and the menu button */
+html[data-look="quiet"] .site-nav, html[data-look="quiet"] .site-nav .inner { background: var(--q-page) !important; border-bottom: 1px solid var(--q-line); }
+html[data-look="quiet"] .menu-btn { background: transparent !important; color: var(--q-strong) !important; border: 1px solid var(--q-line) !important; border-radius: 0 !important; clip-path: none !important; }
+html[data-look="quiet"] .next-up { color: var(--q-2) !important; background: none !important; font-family: "Q Chakra", sans-serif; letter-spacing: .08em; }
+
+/* chapter heads: a serif title, a quiet line under it */
+html[data-look="quiet"] .cat-btn { background: transparent !important; border: 0 !important; border-bottom: 1px solid var(--q-line) !important; color: var(--q-text) !important; border-radius: 0 !important; }
+html[data-look="quiet"] .strip, html[data-look="quiet"] .strip--title { background: none !important; color: var(--q-strong) !important; font: 300 clamp(28px, 7vw, 40px)/1.1 "Q Cormorant", Georgia, serif !important; letter-spacing: .01em; padding: 0 !important; text-shadow: none !important; }
+html[data-look="quiet"] .cat-desc { color: var(--q-2) !important; font-family: "Q Readex", sans-serif !important; font-weight: 300 !important; }
+html[data-look="quiet"] .cat-chev { background: transparent !important; color: var(--q-mint) !important; border: 1px solid var(--q-line) !important; border-radius: 0 !important; }
+
+/* cards: a raised panel with a hairline, a mint caps eyebrow, a serif heading */
+html[data-look="quiet"] .w { background: var(--q-raised) !important; border: 1px solid var(--q-line) !important; border-radius: 0 !important; color: var(--q-text); }
+html[data-look="quiet"] .w > header { background: transparent !important; color: var(--q-strong) !important; border-bottom: 1px solid var(--q-line); }
+html[data-look="quiet"] .eyebrow { background: none !important; color: var(--q-mint) !important; font: 400 11px/1.4 "Q Chakra", sans-serif !important; letter-spacing: .18em !important; text-transform: uppercase; padding: 0 !important; border: 0 !important; }
+html[data-look="quiet"] .w > header h2, html[data-look="quiet"] .heading-sm, html[data-look="quiet"] #sheet-title, html[data-look="quiet"] .letter-title {
+  font: 400 clamp(24px, 6vw, 30px)/1.15 "Q Cormorant", Georgia, serif !important; color: var(--q-strong) !important; text-shadow: none !important; letter-spacing: .005em; }
+html[data-look="quiet"] .w-toggle { background: transparent !important; color: var(--q-mint) !important; border: 1px solid var(--q-line) !important; border-radius: 0 !important; }
+html[data-look="quiet"] .prose, html[data-look="quiet"] .body p, html[data-look="quiet"] .caption { color: var(--q-text); font-weight: 300; }
+html[data-look="quiet"] .caption, html[data-look="quiet"] .src-list { color: var(--q-3) !important; }
+html[data-look="quiet"] .isle-h, html[data-look="quiet"] .kw-count { color: var(--q-gold) !important; font: 400 11px/1.4 "Q Chakra", sans-serif !important; letter-spacing: .18em; text-transform: uppercase; }
+html[data-look="quiet"] .num, html[data-look="quiet"] .ent-t, html[data-look="quiet"] .day-t, html[data-look="quiet"] .tt-t, html[data-look="quiet"] .first-by { font-family: "Q Chakra", sans-serif !important; color: var(--q-mint) !important; letter-spacing: .04em; }
+
+/* tabs: plain words, a mint underline for the one you're on */
+html[data-look="quiet"] .tabs { border-bottom: 1px solid var(--q-line) !important; }
+html[data-look="quiet"] .tab { background: none !important; color: var(--q-2) !important; border: 0 !important; font-family: "Q Readex", sans-serif !important; font-weight: 300 !important; }
+html[data-look="quiet"] .tab[aria-selected="true"] { color: var(--q-strong) !important; box-shadow: inset 0 -2px 0 var(--q-mint) !important; }
+
+/* tiles and rows */
+html[data-look="quiet"] .tile { background: var(--q-page) !important; border: 1px solid var(--q-line) !important; border-radius: 0 !important; color: var(--q-text) !important; }
+html[data-look="quiet"] .tile:hover { border-color: var(--q-pink) !important; }
+html[data-look="quiet"] .tile-t { color: var(--q-strong) !important; font-weight: 400 !important; }
+html[data-look="quiet"] .tile-line, html[data-look="quiet"] .tile-more { color: var(--q-2) !important; }
+html[data-look="quiet"] .ents, html[data-look="quiet"] .ents li, html[data-look="quiet"] .kw.kw--row, html[data-look="quiet"] .kw-list:has(.kw--row) { border-color: var(--q-line) !important; }
+html[data-look="quiet"] .ent-x b { color: var(--q-strong); font-weight: 400; }
+html[data-look="quiet"] .ent-x span, html[data-look="quiet"] .kw-area { color: var(--q-2) !important; }
+html[data-look="quiet"] .ent-go { color: var(--q-pink) !important; }
+html[data-look="quiet"] .day-isle { background: none !important; color: var(--q-gold) !important; border: 1px solid var(--q-line); font-family: "Q Chakra", sans-serif !important; }
+html[data-look="quiet"] .day-closed, html[data-look="quiet"] .check-first, html[data-look="quiet"] .needs-info { background: var(--q-sunken) !important; color: var(--q-text) !important; border: 1px solid var(--q-line) !important; border-left: 3px solid var(--q-orange) !important; }
+html[data-look="quiet"] .check-first b, html[data-look="quiet"] .day-closed b { color: var(--q-orange) !important; }
+
+/* status badges: outlined caps */
+html[data-look="quiet"] .badge { background: transparent !important; border: 1px solid currentColor !important; border-radius: 0 !important; font: 400 10px/1.6 "Q Chakra", sans-serif !important; letter-spacing: .16em; }
+html[data-look="quiet"] .badge--kw-confirmed { color: var(--q-mint) !important; }
+html[data-look="quiet"] .badge--kw-likely { color: var(--q-gold) !important; }
+html[data-look="quiet"] .badge--kw-unconfirmed { color: var(--q-2) !important; }
+html[data-look="quiet"] .badge--kw-closed { color: var(--q-pink-l) !important; }
+
+/* the sheet and the menu */
+html[data-look="quiet"] .sheet { background: var(--q-raised) !important; color: var(--q-text) !important; border: 1px solid var(--q-line) !important; border-radius: 0 !important; }
+html[data-look="quiet"] .sheet .eyebrow { color: var(--q-mint) !important; }
+html[data-look="quiet"] dl dt { color: var(--q-2) !important; font-family: "Q Chakra", sans-serif; letter-spacing: .06em; }
+html[data-look="quiet"] dl dd { color: var(--q-text) !important; }
+html[data-look="quiet"] .mega { background: var(--q-page) !important; color: var(--q-text) !important; border-left: 1px solid var(--q-line); }
+html[data-look="quiet"] .mega-scrim { background: rgba(10, 11, 6, .7) !important; }
+html[data-look="quiet"] .mega-label { color: var(--q-mint) !important; font-family: "Q Chakra", sans-serif !important; }
+html[data-look="quiet"] .mega-cat { border-bottom: 1px solid var(--q-line) !important; background: none !important; }
+html[data-look="quiet"] .mega-chip { width: 3px !important; height: 26px !important; background: var(--chip, var(--q-mint)) !important; border: 0 !important; }
+html[data-look="quiet"] .mega-t { font: 300 26px/1.15 "Q Cormorant", Georgia, serif !important; color: var(--q-strong) !important; }
+html[data-look="quiet"] .mega-d { color: var(--q-2) !important; font-weight: 300 !important; }
+html[data-look="quiet"] .mega-xl { color: var(--q-pink) !important; }
+html[data-look="quiet"] .mega-close { background: transparent !important; color: var(--q-strong) !important; border: 1px solid var(--q-line) !important; }
+html[data-look="quiet"] { --chip-home: var(--q-gold); --chip-trip: var(--q-mint); --chip-haena: var(--q-mint-l); --chip-napali: #5fb3ff; --chip-christmas: var(--q-pink); --chip-oahu: var(--q-orange); --chip-kauai: var(--q-mint); --chip-tiki: var(--q-gold-l); --chip-around: var(--q-2); }
+
+/* the map: dark tiles */
+html[data-look="quiet"] .leaflet-tile { filter: invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.4) !important; }
+html[data-look="quiet"] .leaflet-container { background: var(--q-sunken) !important; }
+html[data-look="quiet"] .leaflet-popup-content-wrapper, html[data-look="quiet"] .leaflet-popup-tip { background: var(--q-raised) !important; color: var(--q-text) !important; border-radius: 0 !important; }
+
+/* ---- the look switch in the menu (both looks) ---- */
+.mega-look { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; margin-top: 6px; }
+.mega-look-l { font: 600 12px/1.4 var(--pds-font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--wsp-gold-30); margin-right: 4px; }
+.mega-look button { min-height: 44px; min-width: 88px; padding: 0 16px; border: 2px solid currentColor; background: transparent; color: var(--wsp-paper-5); font: 600 16px/1 var(--pds-font-sans); cursor: pointer; }
+.mega-look button[aria-pressed="true"] { background: var(--wsp-gold-30); color: var(--wsp-ink-90); border-color: var(--wsp-gold-30); }
+html[data-look="quiet"] .mega-look-l { color: var(--q-mint); font-family: "Q Chakra", sans-serif; }
+html[data-look="quiet"] .mega-look button { border: 1px solid var(--q-line); color: var(--q-text); font-family: "Q Readex", sans-serif; font-weight: 400; }
+html[data-look="quiet"] .mega-look button[aria-pressed="true"] { background: transparent; color: var(--q-pink); border-color: var(--q-pink); }
+
+/* ---- the hero as a plain column: wordmark, date, the two islands, three buttons, the forecast ---- */
+html[data-look="quiet"] .hero2 .h2-stage { position: relative !important; height: auto !important; min-height: 0 !important; width: auto !important; max-width: 760px; margin: 0 auto;
+  display: flex !important; flex-direction: column; align-items: flex-start; gap: 22px; padding: 28px 24px 34px; }
+html[data-look="quiet"] .hero2 .h2-stage > *, html[data-look="quiet"] .hero2 .h2-title, html[data-look="quiet"] .hero2 .h2-w, html[data-look="quiet"] .hero2 .h2-mke,
+html[data-look="quiet"] .hero2 .h2-days, html[data-look="quiet"] .hero2 .h2-go, html[data-look="quiet"] .hero2 .h2-btn, html[data-look="quiet"] .hero2 .temp-pill, html[data-look="quiet"] .hero2 .h2-day {
+  position: static !important; left: auto !important; right: auto !important; top: auto !important; bottom: auto !important; width: auto !important; height: auto !important; min-height: 0; transform: none !important; animation: none !important; }
+html[data-look="quiet"] .hero2 .h2-w, html[data-look="quiet"] .hero2 .h2-w * { display: inline; line-height: 1.1 !important; font-size: inherit !important; transform: none !important; animation: none !important; vertical-align: baseline !important; }
+html[data-look="quiet"] .hero2 .h2-days { display: flex !important; gap: 12px; }
+html[data-look="quiet"] .hero2 .h2-day { display: grid !important; gap: 4px; padding: 10px 14px !important; min-width: 96px; text-decoration: none; }
+html[data-look="quiet"] .hero2 .h2-go { display: flex !important; flex-wrap: wrap; gap: 12px; }
+html[data-look="quiet"] .hero2 .h2-btn { display: inline-flex !important; align-items: center; min-height: 48px; padding: 0 22px !important; font-size: 18px !important; text-decoration: none; }
+html[data-look="quiet"] .hero2 .h2-btn > span { background: none !important; min-width: 0 !important; width: auto !important; padding: 0 !important; color: inherit !important; box-shadow: none !important; transform: none !important; }
+html[data-look="quiet"] .hero2 .h2-btn::before { width: auto !important; height: auto !important; inset: 0 !important; transform: none !important; top: 0 !important; left: 0 !important; }
+html[data-look="quiet"] .hero2 .h2-btn::after { display: none !important; }
+html[data-look="quiet"] .hero2 .temp-pill { display: inline-flex !important; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px !important; }
+
+/* card headers: no inner box, a flat toggle */
+html[data-look="quiet"] .w > header .t, html[data-look="quiet"] .w-toggle { background: none !important; border: 0 !important; box-shadow: none !important; }
+html[data-look="quiet"] .w-toggle .chev, html[data-look="quiet"] .w > header .chev { background: transparent !important; color: var(--q-mint) !important; border: 1px solid var(--q-line) !important; border-radius: 0 !important; box-shadow: none !important; }
+html[data-look="quiet"] .mega-top { background: var(--q-page) !important; border-bottom: 1px solid var(--q-line); }
+/* the favorites star: an outline in marigold */
+html[data-look="quiet"] .star-filter { background: transparent !important; filter: none !important; }
+html[data-look="quiet"] .star-filter svg { width: 30px !important; height: 30px !important; }
+html[data-look="quiet"] .star-filter polygon, html[data-look="quiet"] .star-filter path { fill: none !important; stroke: var(--q-gold) !important; stroke-width: 1.5 !important; }
+html[data-look="quiet"] .star-filter[aria-pressed="true"] polygon, html[data-look="quiet"] .star-filter[aria-pressed="true"] path { fill: var(--q-gold) !important; }
+html[data-look="quiet"] .hero2 .h2-btn, html[data-look="quiet"] .hero2 .temp-pill { position: relative !important; }
+/* the Aloha look also tilts with the individual rotate / translate / scale properties */
+html[data-look="quiet"] .hero2, html[data-look="quiet"] .hero2 *, html[data-look="quiet"] .w, html[data-look="quiet"] .w > header, html[data-look="quiet"] .w > header *,
+html[data-look="quiet"] .cat-btn, html[data-look="quiet"] .cat-btn *, html[data-look="quiet"] .eyebrow, html[data-look="quiet"] .strip, html[data-look="quiet"] .mega, html[data-look="quiet"] .mega *,
+html[data-look="quiet"] .menu-btn, html[data-look="quiet"] .letter-title, html[data-look="quiet"] .tile, html[data-look="quiet"] .sheet { rotate: none !important; translate: none !important; scale: none !important; }
+html[data-look="quiet"] .sheet .prose b, html[data-look="quiet"] .sheet .strong { font-weight: 400; }
+html[data-look="quiet"] .sheet dd b { font-weight: 500; }
+html[data-look="quiet"] .hero2 .h2-btn::before, html[data-look="quiet"] .hero2 .h2-btn > span::before, html[data-look="quiet"] .hero2 .h2-btn > span::after { rotate: none !important; translate: none !important; scale: none !important; }
+html[data-look="quiet"] .hero2 .temp-pill * { color: inherit !important; fill: currentColor; }
+/* one centered column on wide screens, where the art used to sit beside the cards */
+@media (min-width: 820px) {
+  html[data-look="quiet"] .scene:not(.scene--stars), html[data-look="quiet"] body.stars-only .scene--stars { display: flex !important; flex-direction: column !important; align-items: center !important; grid-template-columns: none !important; padding-inline: 24px !important; }
+  html[data-look="quiet"] .scene > * { width: min(760px, 100%) !important; max-width: 760px !important; margin-inline: auto !important; grid-column: auto !important; justify-self: auto !important; }
+}
+html[data-look="quiet"] .scene--stars { display: none !important; }
+html[data-look="quiet"] body.stars-only .scene--stars { display: flex !important; flex-direction: column; }
+html[data-look="quiet"] body.stars-only .scene:not(.scene--stars) { display: none !important; }
+@media (max-width: 819px) { html[data-look="quiet"] body.stars-only .scene--stars { display: grid !important; } }
+html[data-look="quiet"] .src-list, html[data-look="quiet"] .src-list a, html[data-look="quiet"] .sheet a { overflow-wrap: anywhere; }
+/* chips: outlined; the one you're on in mint */
+html[data-look="quiet"] .chip { background: transparent !important; color: var(--q-text) !important; border: 1px solid var(--q-line) !important; border-radius: 0 !important; font-family: "Q Readex", sans-serif !important; font-weight: 300 !important; }
+html[data-look="quiet"] .chip[aria-pressed="true"], html[data-look="quiet"] .chip[aria-current="true"] { color: var(--q-mint) !important; border-color: var(--q-mint) !important; background: transparent !important; }
+html[data-look="quiet"] .chip .num { color: inherit !important; }
+html[data-look="quiet"] .map-lock { background: var(--q-page) !important; color: var(--q-text) !important; border: 1px solid var(--q-line) !important; border-radius: 0 !important; }
+html[data-look="quiet"] .map-note { font-weight: 300 !important; font-size: 16px !important; color: var(--q-2) !important; }
+html[data-look="quiet"] #sheet-title { white-space: normal !important; overflow-wrap: anywhere; padding-right: 56px; }
+html[data-look="quiet"] .sheet-close, html[data-look="quiet"] .sheet .x, html[data-look="quiet"] #sheet button[aria-label^="Close"] { background: transparent !important; color: var(--q-strong) !important; border: 1px solid var(--q-line) !important; }
