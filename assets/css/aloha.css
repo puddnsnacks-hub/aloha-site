@@ -570,3 +570,14 @@ a.src, .src-list a, .src { font-size: 16px !important; min-height: 32px; line-he
 .kw--row .badge { vertical-align: 2px; margin-right: 4px; }
 .kw--row .kw-area { font: 600 13px/1.4 var(--pds-font-mono); letter-spacing: .04em; text-transform: uppercase; color: var(--wsp-ink-70); }
 .kw.kw--sheet { padding: 0; border: 0; background: none; }
+
+/* label-and-value lists: the label never takes more than a third, and on phones it sits above its value (Snacks, Dec 12) */
+.hrs--wide, .gloss { grid-template-columns: minmax(6em, 32%) minmax(0, 1fr); }
+.hrs--wide dt, .gloss dt { overflow-wrap: anywhere; hyphens: auto; }
+.hrs--wide dd, .gloss dd { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .hrs--wide, .gloss { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
+  .hrs--wide dt, .gloss dt { margin-top: 12px; }
+  .hrs--wide dt:first-child, .gloss dt:first-child { margin-top: 0; }
+  .hrs--wide dd, .gloss dd { margin-bottom: 0; }
+}
