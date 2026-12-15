@@ -9361,6 +9361,32 @@
     ]
    ]
   ],
+  "oahu-thrift": [
+   [
+    "Thrift",
+    [
+     "savers-honolulu",
+     "goodwill-beretania",
+     "goodwill-kaimuki",
+     "goodwill-outlet",
+     "salvation-army-sumner",
+     "assistance-league-thrift",
+     "central-union-thrift",
+     "holy-nativity-thrift",
+     "odds-and-ends-kuakini",
+     "uh-thrift-shop",
+     "christy-second-hand"
+    ]
+   ],
+   [
+    "Vintage and aloha shirts",
+    [
+     "baileys-aloha-shirts",
+     "harbors-vintage-waikiki",
+     "destash-hawaii"
+    ]
+   ]
+  ],
   "oahu-stay": [
    [
     "Our Airbnb",
@@ -9807,6 +9833,7 @@
   ]
  },
  "leads": {
+  "oahu-thrift": "The church shops keep short hours, so build the day around them. Holy Nativity closes for the year after Saturday, Dec 19.",
   "kauai-stay": "Sleep on the north shore the night of Dec 22, so Waipā is 10 to 15 minutes away in the morning instead of 50 to 80. The research suggests three nights north, then the east side, with the last night within 20 minutes of the airport.",
   "napali-boats": "Prices are per adult before tax. Every December schedule is the captain's call on the morning.",
   "oahu-food": "Monday is the day most of these take off. Ono Seafood, La Mer and Alan Wong's are among the places closed Dec 21.",
@@ -10162,6 +10189,22 @@
    "smiths-union-bar",
    "tahitian-lanai",
    "tchin-tchin-bar"
+  ],
+  "oahu-thrift": [
+   "assistance-league-thrift",
+   "baileys-aloha-shirts",
+   "central-union-thrift",
+   "christy-second-hand",
+   "destash-hawaii",
+   "goodwill-outlet",
+   "goodwill-kaimuki",
+   "goodwill-beretania",
+   "harbors-vintage-waikiki",
+   "holy-nativity-thrift",
+   "odds-and-ends-kuakini",
+   "savers-honolulu",
+   "salvation-army-sumner",
+   "uh-thrift-shop"
   ],
   "haena-places": [
    "haena-shuttle",

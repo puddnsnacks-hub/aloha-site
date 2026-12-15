@@ -11,6 +11,7 @@ WSP.map = (function () {
     'music':    { label: 'Music',         glyph: '♫' },
     'luau':     { label: 'Luaus',         glyph: 'L' },
     'xmas':     { label: 'Christmas',     glyph: '✶' },
+    'shop':     { label: 'Thrift and vintage', glyph: '$' },
     'stay':     { label: 'Stays',         glyph: 'Z' },
     'getting':  { label: 'Getting there', glyph: '✈' },
   };

@@ -243,3 +243,6 @@ html[data-look="quiet"] .scene.is-on .eyebrow, html[data-look="quiet"] .scene.is
 html[data-look="quiet"] .scene.is-on .tab[aria-selected="true"] { box-shadow: inset 0 -2px 0 var(--tint) !important; }
 @media (prefers-reduced-motion: reduce) { html[data-look="quiet"] .scene { transition: none; } }
 html[data-look="quiet"] .tile-line { font: 300 15px/1.4 "Q Readex", sans-serif !important; }
+
+/* thrift and vintage pins (Snacks, Dec 14) */
+html[data-look="quiet"] { --wsp-cat-shop: #c9a0ff; --wsp-cat-shop-ink: var(--q-sunken); }
