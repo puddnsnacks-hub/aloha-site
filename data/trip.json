@@ -297,6 +297,7 @@
    [
     "Hāʻena",
     [
+     "adv-haena-princeville-shuttle-stop",
      "adv-haena-princeville-hanalei-beacon",
      "adv-haena-roving-herbicide-closures",
      "adv-haena-hanalei-bridge",
@@ -580,6 +581,7 @@
    ],
    "sources": [
     "https://www.hawaiiactivities.com/en/hawaii/oahu/a/209232",
+    "https://www.openstreetmap.org/way/61759072",
     "https://www.royal-hawaiian.com/dining-overview/ahaaina-luau/"
    ],
    "eyebrow": "Book this · Now"
@@ -2953,10 +2955,12 @@
    "label": "Lumahai",
    "text": "A single-lane closure near mile marker 5.5 on Kuhio Highway runs around the clock with no firm end date. Expect a wait on the way to Waipā.",
    "more": [
-    "24/7 northbound single-lane closure near Lumahai Beach (near mile marker 5.5) for emergency slope stabilization, no end date given, as of the week of Dec 5-11. It sits between Hanalei and Hāʻena, so expect a delay on the Dec 23 shuttle ride and drive to Waipa. Do not stop on the shoulder there.",
-    "HDOT 24/7 northbound single-lane closure on Kuhio Highway near milepost 5.5 (Lumahai Beach) for emergency slope stabilization (drain, shotcrete, anchor nails). Traffic alternates under a temporary signal. Notice dated Nov 13, 2026 (Traffic Emergency Zone designated Nov 10). Completion March 2027 on the notice. A site headline says June 2027. No delay estimate."
+    "24/7 single-lane closure near Lumahaʻi Beach (about mile 5.5) for slope repair, with a temporary signal running traffic both ways through one lane. HDOT's Dec 8 update: the lower slope first, the whole job done by June 2027, weather permitting.",
+    "24/7 single-lane closure near Lumahaʻi Beach (about mile 5.5) for slope repair, with a temporary signal running traffic both ways through one lane. HDOT's Dec 8 update: the lower slope first, the whole job done by June 2027, weather permitting."
    ],
    "sources": [
+    "https://deeparrival.com/news/kauai-kuhio-highway-lumahai-one-lane-slope-repairs-june-2027/",
+    "https://hidot.hawaii.gov/blog/2026/12/08/kuhio-highway-slope-work-near-lumaha%CA%BBi-to-be-completed-june-2027/",
     "https://hidot.hawaii.gov/highways/24-7-single-lane-closure-on-kuhio-highway-route-560-near-lumaha%ca%bbi/",
     "https://hidot.hawaii.gov/highways/roadwork/kauai/",
     "https://www.thegardenisland.com/2026/12/06/hawaii-news/road-closures-for-the-week-of-december-5-11/"
@@ -3361,11 +3365,13 @@
   "adv-kauai-lumahai-lane-closure": {
    "id": "adv-kauai-lumahai-lane-closure",
    "label": "Lumahai 24/7 single-lane closure on Kuhio Highway",
-   "text": "24/7 northbound single-lane closure near Lumahai Beach (near mile marker 5.5) for emergency slope stabilization, no end date given, as of the week of Dec 5-11.",
+   "text": "24/7 single-lane closure near Lumahaʻi Beach (about mile 5.5) for slope repair, with a temporary signal running traffic both ways through one lane.",
    "more": [
-    "24/7 northbound single-lane closure near Lumahai Beach (near mile marker 5.5) for emergency slope stabilization, no end date given, as of the week of Dec 5-11. It sits between Hanalei and Hāʻena, so expect a delay on the Dec 23 shuttle ride and drive to Waipa. Do not stop on the shoulder there."
+    "24/7 single-lane closure near Lumahaʻi Beach (about mile 5.5) for slope repair, with a temporary signal running traffic both ways through one lane. HDOT's Dec 8 update: the lower slope first, the whole job done by June 2027, weather permitting."
    ],
    "sources": [
+    "https://deeparrival.com/news/kauai-kuhio-highway-lumahai-one-lane-slope-repairs-june-2027/",
+    "https://hidot.hawaii.gov/blog/2026/12/08/kuhio-highway-slope-work-near-lumaha%CA%BBi-to-be-completed-june-2027/",
     "https://www.thegardenisland.com/2026/12/06/hawaii-news/road-closures-for-the-week-of-december-5-11/"
    ],
    "status": "confirmed",
@@ -3978,6 +3984,21 @@
    "eyebrow": "Heads up · Kauaʻi",
    "places": []
   },
+  "adv-haena-princeville-shuttle-stop": {
+   "id": "adv-haena-princeville-shuttle-stop",
+   "label": "There's a Princeville shuttle stop",
+   "text": "Shuttles to the park leave the Princeville Makai Golf Club at 7:00 and 9:00 am, a 1.1-mile walk from the Princeville place.",
+   "more": [
+    "Shuttles to the park leave the Princeville Makai Golf Club at 7:00 and 9:00 am, a 1.1-mile walk from the Princeville place. Coming back, Princeville riders change shuttles in Hanalei, and the last one from Hanalei to Princeville leaves at 7:20 pm. A booking from Waipā stays as booked unless GoHāʻena changes it."
+   ],
+   "sources": [
+    "https://gohaena.com/shuttle-schedule-stops/",
+    "https://kauaiticketsandtours.com/haena-state-park/shuttle/"
+   ],
+   "status": "confirmed",
+   "eyebrow": "Heads up · Hāʻena",
+   "places": []
+  },
   "adv-haena-princeville-hanalei-beacon": {
    "id": "adv-haena-princeville-hanalei-beacon",
    "label": "Princeville to Hanalei daytime lane closure",
@@ -4041,35 +4062,32 @@
   },
   "adv-haena-kalalau-beyond-mile-2": {
    "id": "adv-haena-kalalau-beyond-mile-2",
-   "label": "Kalalau Trail closed beyond mile 2",
-   "text": "Oct 13-14 news: day hiking to Hanakāpīʻai reopened.",
+   "label": "Kalalau Trail past Hanakāpīʻai: camping permit only",
+   "text": "Day use covers Kēʻē, Hanakāpīʻai Beach and the falls.",
    "more": [
-    "Oct 13-14 news: day hiking to Hanakāpīʻai reopened. Overnight camping and hiking beyond the two-mile point closed until further notice. No later change found."
+    "Day use covers Kēʻē, Hanakāpīʻai Beach and the falls. Permitted overnight camping on the Kalalau Trail reopened Nov 2, and going past Hanakāpīʻai needs a Nā Pali camping permit, even on a day hike."
    ],
    "sources": [
-    "https://beatofhawaii.com/kalalau-trail-open-or-closed-hawaii-says-both/",
-    "https://dlnr.hawaii.gov/dsp/important-park-notices",
-    "https://www.hawaiinewsnow.com/2026/10/14/haena-state-park-reopen-oct-15-after-hurricane-lowell-closure/",
-    "https://www.staradvertiser.com/2026/10/14/breaking-news/haena-state-park-reopened-today-for-day-hikers/"
+    "https://dlnr.hawaii.gov/dsp/home/haena-napali-access",
+    "https://islandcarguide.com/haena-state-park-reservations-guide/",
+    "https://www.hawaii-guide.com/kauai/sights/haena-state-park"
    ],
-   "status": "likely",
+   "status": "confirmed",
    "eyebrow": "Heads up · Hāʻena",
    "places": []
   },
   "adv-haena-shuttle-resume-notice": {
    "id": "adv-haena-shuttle-resume-notice",
-   "label": "Shuttle \"resume today 11/18/26\" notice",
-   "text": "Park and shuttle reopened Oct 15.",
+   "label": "Shuttle running since Nov 18",
+   "text": "The park reopened Oct 15 after Hurricane Lowell and the shuttle resumed Nov 18.",
    "more": [
-    "Park and shuttle reopened Oct 15. No page suspends service for Dec 23."
+    "The park reopened Oct 15 after Hurricane Lowell and the shuttle resumed Nov 18. The park is open daily, holidays included, 7 am to 6:45 pm. Last winter pickup at the park is 5:40 pm."
    ],
    "sources": [
-    "https://gohaena.com",
-    "https://gohaena.com/info-faqs/",
-    "https://www.hawaiinewsnow.com/2026/10/14/haena-state-park-reopen-oct-15-after-hurricane-lowell-closure/",
-    "https://www.staradvertiser.com/2026/10/14/breaking-news/haena-state-park-reopened-today-for-day-hikers/"
+    "https://gohaena.com/shuttle-schedule-stops/",
+    "https://hawaiibulletin.com/haena-state-park-reservations/"
    ],
-   "status": "likely",
+   "status": "confirmed",
    "eyebrow": "Heads up · Hāʻena",
    "places": []
   },
@@ -6916,9 +6934,11 @@
    "label": "Lumahai",
    "text": "A single-lane closure near mile marker 5.5, around the clock. The state notice says March 2027.",
    "more": [
-    "24/7 northbound single-lane closure near Lumahai Beach (near mile marker 5.5) for emergency slope stabilization, no end date given, as of the week of Dec 5-11. It sits between Hanalei and Hāʻena, so expect a delay on the Dec 23 shuttle ride and drive to Waipa. Do not stop on the shoulder there."
+    "24/7 single-lane closure near Lumahaʻi Beach (about mile 5.5) for slope repair, with a temporary signal running traffic both ways through one lane. HDOT's Dec 8 update: the lower slope first, the whole job done by June 2027, weather permitting."
    ],
    "sources": [
+    "https://deeparrival.com/news/kauai-kuhio-highway-lumahai-one-lane-slope-repairs-june-2027/",
+    "https://hidot.hawaii.gov/blog/2026/12/08/kuhio-highway-slope-work-near-lumaha%CA%BBi-to-be-completed-june-2027/",
     "https://www.thegardenisland.com/2026/12/06/hawaii-news/road-closures-for-the-week-of-december-5-11/"
    ],
    "places": [],
@@ -9289,7 +9309,8 @@
      "empire-steakhouse-late-night-jazz",
      "hawaiian-brians-slack-key-lounge",
      "manifest",
-     "slack-key-leads-2026"
+     "slack-key-leads-2026",
+     "kalani-pea-hawaiian-christmas-show"
     ]
    ],
    [
@@ -9300,7 +9321,9 @@
      "festival-of-lights-boat-parade",
      "twas-the-light-before-christmas-on-ice",
      "rhc-weekly-holiday-show",
-     "waikiki-beach-walk-holiday-mele"
+     "waikiki-beach-walk-holiday-mele",
+     "ala-moana-hula-show",
+     "hukilau-marketplace-christmas"
     ]
    ],
    [
@@ -9814,13 +9837,13 @@
   "https://adventureinhawaii.com/kauai/blue-ocean-adventures",
   "https://beatofhawaii.com/71-rescues-on-one-hawaii-trail-this-year-what-happens-next/",
   "https://beatofhawaii.com/is-kauai-ready-for-visitors-right-now/",
-  "https://beatofhawaii.com/kalalau-trail-open-or-closed-hawaii-says-both/",
   "https://beatofhawaii.com/na-pali-tours-upended-as-two-kauai-harbors-stay-closed/",
   "https://beatofhawaii.com/poipu-visitors-are-finding-recovery-and-devastation-side-by-side/",
   "https://bitessightsflights.com/kauai-closures/",
   "https://cocowire.com",
   "https://content.govdelivery.com/accounts/HIKAUAICOUNTY/bulletins/42d82a8",
   "https://content.govdelivery.com/accounts/HIKAUAICOUNTY/bulletins/434e257",
+  "https://deeparrival.com/news/kauai-kuhio-highway-lumahai-one-lane-slope-repairs-june-2027/",
   "https://dlnr.hawaii.gov/?p=37709",
   "https://dlnr.hawaii.gov/?p=37816",
   "https://dlnr.hawaii.gov/blog/2026/04/11/nr26-43/",
@@ -9828,7 +9851,7 @@
   "https://dlnr.hawaii.gov/dsp/announcements/reopening-of-ha%CA%BBena-state-park-and-napali-coast-state-wilderness-park/",
   "https://dlnr.hawaii.gov/dsp/files/2022/12/Wahi-Pana-brochure-1.pdf",
   "https://dlnr.hawaii.gov/dsp/hiking/kauai/",
-  "https://dlnr.hawaii.gov/dsp/important-park-notices",
+  "https://dlnr.hawaii.gov/dsp/home/haena-napali-access",
   "https://dlnr.hawaii.gov/dsp/parks/Kauai/haena-state-park/",
   "https://dlnr.hawaii.gov/dsp/parks/kauai/napali-coast-state-wilderness-park/boating/",
   "https://dlnr.hawaii.gov/dsp/parks/kauai/polihale-state-park",
@@ -9836,25 +9859,29 @@
   "https://forecast.weather.gov/MapClick.php?lat=22.2036&lon=-159.5023",
   "https://forecast.weather.gov/product.php?site=HFO&issuedby=HFO&product=CWF",
   "https://forecast.weather.gov/product.php?site=HFO&issuedby=HFO&product=SRF",
-  "https://gohaena.com",
   "https://gohaena.com/info-faqs/",
+  "https://gohaena.com/shuttle-schedule-stops/",
   "https://governor.hawaii.gov/?p=11942",
   "https://hawaii-guide-com.pages.dev/blog/hawaii-car-break-in-prevention-summer-2026",
   "https://hawaii.com/kauai/things-to-do/boat-tours",
   "https://hawaii.com/reef-safe-sunscreen/",
+  "https://hawaiibulletin.com/haena-state-park-reservations/",
   "https://hawaiihumpbackwhale.noaa.gov/protect/regulations.html",
   "https://hawaiinewsnow.com/2026/12/01/coast-guard-assists-swimmers-distress-off-kauai-beach",
   "https://health.hawaii.gov/docd/?p=7524",
   "https://helenashawaiianfood.com",
   "https://hidot.hawaii.gov/?p=18093",
   "https://hidot.hawaii.gov/?p=18444",
+  "https://hidot.hawaii.gov/blog/2026/12/08/kuhio-highway-slope-work-near-lumaha%CA%BBi-to-be-completed-june-2027/",
   "https://hidot.hawaii.gov/highways/24-7-single-lane-closure-on-kuhio-highway-route-560-near-lumaha%ca%bbi/",
   "https://hidot.hawaii.gov/highways/roadwork/",
   "https://hidot.hawaii.gov/highways/roadwork/kauai/",
   "https://holoholocharters.com/blog/niihau-forbidden-island/",
   "https://holoholocharters.com/faq/",
   "https://honolulumuseum.org/visit",
+  "https://islandcarguide.com/haena-state-park-reservations-guide/",
   "https://kauai.gov/government/departments-agencies/planning/transient-vacation-rentals",
+  "https://kauaiticketsandtours.com/haena-state-park/shuttle/",
   "https://kauaitourguy.com/should-you-still-come-to-kauai-after-hurricane-lowell/",
   "https://makanacharters.com/about/faq/",
   "https://manoa.hawaii.edu/lyon/homepage/lyon-calendar-of-events-and-closures/",
@@ -9878,6 +9905,7 @@
   "https://www.gohawaii.com/islands/kauai/regions/north-shore/hanalei-town",
   "https://www.halekulani.com/dining/la-mer/",
   "https://www.hawaii-guide.com/kauai/beaches/haena_beach_park",
+  "https://www.hawaii-guide.com/kauai/sights/haena-state-park",
   "https://www.hawaiinewsnow.com/2026/02/20/frustrations-aired-proposed-permanent-parking-ban-lanikai/",
   "https://www.hawaiinewsnow.com/2026/06/01/hawaiis-oldest-bar-closes-chinatown-after-92-years/?outputType=amp",
   "https://www.hawaiinewsnow.com/2026/08/05/hanauma-bay-closure-extended-additional-repairs/",
@@ -9927,7 +9955,6 @@
   "https://www.nps.gov/perl/uss-arizona-memorial-programs.htm",
   "https://www.openkauai.org",
   "https://www.staradvertiser.com/2026/09/12/hawaii-news/lowell-aftermath-hotel-damage-visitor-alerts-disrupting-kauai-tourism/",
-  "https://www.staradvertiser.com/2026/10/14/breaking-news/haena-state-park-reopened-today-for-day-hikers/",
   "https://www.staradvertiser.com/2026/10/30/hawaii-news/hurricane-fallout-batters-kauai-tourism-weighs-on-statewide-visitor-numbers/",
   "https://www.staradvertiser.com/2026/11/14/breaking-news/kauai-firefighters-rescue-injured-hikers-from-kalalau-trail/",
   "https://www.thegardenisland.com/2026/12/03/breaking-news/restrictions-to-ocean-activities-continue-through-friday/",
@@ -10017,16 +10044,19 @@
    "blue-note-hawaii",
    "blue-note-chico-bean",
    "blue-note-chrisette-michele",
+   "hukilau-marketplace-christmas",
    "dukes-waikiki",
    "dukes-on-sunday-henry-kapono",
    "eddie-aikau-invitational",
    "empire-steakhouse-late-night-jazz",
    "festival-of-lights-boat-parade",
+   "ala-moana-hula-show",
    "elf-in-concert",
    "hawaii-theatre",
    "hawaiian-brians-slack-key-lounge",
    "honolulu-city-lights",
    "hulas-johnny-stahley-dec19",
+   "kalani-pea-hawaiian-christmas-show",
    "kani-ka-pila-grille",
    "lewers-lounge",
    "lexus-pipe-masters",

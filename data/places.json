@@ -341,7 +341,7 @@
    "category": "see",
    "kind": "museum",
    "area": "Pearl Harbor",
-   "address": "",
+   "address": "11 Arizona Memorial Drive, Aiea",
    "lat": 21.3685663,
    "lng": -157.9386171,
    "blurb": "World War II submarine museum, included with the Passport to Pearl Harbor.",
@@ -362,7 +362,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://ussmissouri.org/plan-your-visit/buy-tickets"
+    "https://ussmissouri.org/plan-your-visit/buy-tickets",
+    "https://www.openstreetmap.org/node/4485013491"
    ],
    "from_home": [
     {
@@ -384,7 +385,7 @@
    "category": "see",
    "kind": "sight",
    "area": "Downtown Honolulu",
-   "address": "",
+   "address": "364 South King Street, Honolulu",
    "lat": 21.3068147,
    "lng": -157.8587655,
    "blurb": "The only royal palace on U.S. Soil, covering the Kingdom's history and the 1893 overthrow.",
@@ -426,7 +427,8 @@
    "website": "https://www.iolanipalace.org/visit/hours/",
    "book": "",
    "sources": [
-    "https://www.iolanipalace.org/visit/hours/"
+    "https://www.iolanipalace.org/visit/hours/",
+    "https://www.openstreetmap.org/way/67136074"
    ],
    "from_home": [
     {
@@ -566,7 +568,7 @@
    "category": "see",
    "kind": "garden",
    "area": "Manoa",
-   "address": "",
+   "address": "Manoa Road, Honolulu",
    "lat": 21.3333815,
    "lng": -157.8033873,
    "blurb": "University of Hawaii rainforest botanical garden next to Manoa Falls.",
@@ -597,7 +599,8 @@
    "book": "",
    "sources": [
     "https://manoa.hawaii.edu/lyon/visit/visit-lyon",
-    "https://manoa.hawaii.edu/lyon/homepage/lyon-calendar-of-events-and-closures/"
+    "https://manoa.hawaii.edu/lyon/homepage/lyon-calendar-of-events-and-closures/",
+    "https://www.openstreetmap.org/node/12646691901"
    ],
    "from_home": [
     {
@@ -745,7 +748,7 @@
    "category": "see",
    "kind": "garden",
    "area": "North Shore",
-   "address": "",
+   "address": "59-864 Kamehameha Highway, Haleʻiwa",
    "lat": 21.636374,
    "lng": -158.0548,
    "blurb": "Hawaiian cultural botanical valley with a waterfall on the North Shore.",
@@ -771,7 +774,8 @@
    "website": "https://www.waimeavalley.net/admissions",
    "book": "",
    "sources": [
-    "https://www.waimeavalley.net/admissions"
+    "https://www.waimeavalley.net/admissions",
+    "https://www.openstreetmap.org/node/4472135689"
    ],
    "from_home": [
     {
@@ -793,7 +797,7 @@
    "category": "see",
    "kind": "tour",
    "area": "Windward Oahu",
-   "address": "",
+   "address": "49-560 Kamehameha Highway, Kaneohe",
    "lat": 21.5208318,
    "lng": -157.8372577,
    "blurb": "Ranch offering movie-set tours, UTVs, ziplines and an ocean voyage.",
@@ -839,7 +843,8 @@
    "website": "https://www.kualoa.com",
    "book": "",
    "sources": [
-    "https://www.kualoa.com/faq"
+    "https://www.kualoa.com/faq",
+    "https://www.openstreetmap.org/way/303850827"
    ],
    "from_home": [
     {
@@ -913,7 +918,7 @@
    "category": "see",
    "kind": "museum",
    "area": "Kalihi",
-   "address": "",
+   "address": "1525 Bernice Street, Honolulu",
    "lat": 21.3330841,
    "lng": -157.8707112,
    "blurb": "Museum of Hawaiian history and natural history with a planetarium.",
@@ -947,7 +952,8 @@
    "website": "https://BishopMuseum.org/visit",
    "book": "https://bishopmuseum.org/tickets",
    "sources": [
-    "https://BishopMuseum.org/visit"
+    "https://BishopMuseum.org/visit",
+    "https://www.openstreetmap.org/node/9342185593"
    ],
    "from_home": [
     {
@@ -969,7 +975,7 @@
    "category": "see",
    "kind": "museum",
    "area": "Downtown Honolulu",
-   "address": "",
+   "address": "900 South Beretania Street, Honolulu",
    "lat": 21.3041931,
    "lng": -157.84808,
    "blurb": "Art museum with Asian and Pacific collections.",
@@ -999,7 +1005,8 @@
    "website": "https://honolulumuseum.org/visit",
    "book": "",
    "sources": [
-    "https://honolulumuseum.org/visit"
+    "https://honolulumuseum.org/visit",
+    "https://www.openstreetmap.org/relation/14355002"
    ],
    "from_home": [
     {
@@ -1021,7 +1028,7 @@
    "category": "see",
    "kind": "garden",
    "area": "Chinatown",
-   "address": "",
+   "address": "North Vineyard Boulevard, Honolulu",
    "lat": 21.3163517,
    "lng": -157.8577925,
    "blurb": "Historic tropical garden near Chinatown.",
@@ -1051,7 +1058,8 @@
    "website": "https://www.honolulu.gov/dpr/honolulu-botanical-gardens/foster-botanical-garden/",
    "book": "",
    "sources": [
-    "https://www.honolulu.gov/dpr/honolulu-botanical-gardens/foster-botanical-garden/"
+    "https://www.honolulu.gov/dpr/honolulu-botanical-gardens/foster-botanical-garden/",
+    "https://www.openstreetmap.org/node/2485949458"
    ],
    "from_home": [
     {
@@ -1073,7 +1081,7 @@
    "category": "see",
    "kind": "sight",
    "area": "Waikiki",
-   "address": "",
+   "address": "2777 Kalākaua Avenue, Honolulu",
    "lat": 21.2656733,
    "lng": -157.8217238,
    "blurb": "Small Hawaii-focused aquarium on the Waikiki shore.",
@@ -1098,7 +1106,8 @@
    "website": "https://www.waikikiaquarium.org",
    "book": "",
    "sources": [
-    "https://www.waikikiaquarium.org"
+    "https://www.waikikiaquarium.org",
+    "https://www.openstreetmap.org/way/1111853537"
    ],
    "from_home": [
     {
@@ -1504,7 +1513,7 @@
    "category": "see",
    "kind": "sight",
    "area": "East Oahu",
-   "address": "",
+   "address": "Kalaniana’ole Highway, Honolulu",
    "lat": 21.2822906,
    "lng": -157.6767605,
    "blurb": "Roadside blowhole and scenic coast. The cove is a swim-at-your-own-risk beach.",
@@ -1529,7 +1538,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://hawaii-guide-com.pages.dev/blog/hawaii-car-break-in-prevention-summer-2026"
+    "https://hawaii-guide-com.pages.dev/blog/hawaii-car-break-in-prevention-summer-2026",
+    "https://www.openstreetmap.org/node/1255218824"
    ],
    "from_home": [
     {
@@ -1810,7 +1820,7 @@
    "category": "xmas",
    "kind": "christmas",
    "area": "Hawaii Kai Marina",
-   "address": "",
+   "address": "Hawai’i Kai Drive, Honolulu",
    "lat": 21.2894961,
    "lng": -157.6986427,
    "blurb": "Christmas boat parade at Hawaii Kai Marina in east Oahu.",
@@ -1833,7 +1843,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.hawaiimagazine.com/holiday-events-in-hawaii/"
+    "https://www.hawaiimagazine.com/holiday-events-in-hawaii/",
+    "https://www.openstreetmap.org/relation/1988830"
    ],
    "from_home": [
     {
@@ -1855,7 +1866,7 @@
    "category": "xmas",
    "kind": "christmas",
    "area": "Hawaii Convention Center",
-   "address": "",
+   "address": "1801 Kalākaua Avenue, Honolulu",
    "lat": 21.2896704,
    "lng": -157.8366057,
    "blurb": "Holiday ice show at the Hawaii Convention Center. Family-oriented.",
@@ -1871,7 +1882,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.hawaiimagazine.com/holiday-events-in-hawaii/"
+    "https://www.hawaiimagazine.com/holiday-events-in-hawaii/",
+    "https://www.openstreetmap.org/way/61720485"
    ],
    "from_home": [
     {
@@ -1902,11 +1914,11 @@
    "rows": [
     [
      "Holding period",
-     "Open through March 4 (ceremony Dec 3-4)."
+     "Dec 6, 2026 to Mar 4, 2027 (opening ceremony Dec 3)"
     ],
     [
-     "El Nino",
-     "Star-Advertiser notes it is likelier in an El Nino year."
+     "Rule",
+     "Runs only on a day of consistent 40-foot faces. It has run 11 times in 41 years."
     ]
    ],
    "hours": "",
@@ -1918,7 +1930,9 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.staradvertiser.com/2026/12/04/hawaii-news/surfers-hopeful-eddie-will-run-amid-strong-el-nino/"
+    "https://www.staradvertiser.com/2026/12/04/hawaii-news/surfers-hopeful-eddie-will-run-amid-strong-el-nino/",
+    "https://www.theinertia.com/surf/eddie-aikau-invitational-announces-2026-2027-invitees/",
+    "https://alohastatedaily.com/2026/12/04/opening-ceremony-held-for-2026-2027-eddie-aikau-big-wave-invitational/"
    ],
    "region": ""
   },
@@ -1941,22 +1955,22 @@
    "rows": [
     [
      "Window",
-     "Dec 8-20, 2026. Finals could land Dec 19 or 20."
+     "Dec 8 to 20. The world titles are decided here."
+    ],
+    [
+     "Status Dec 16",
+     "The women's final, Carissa Moore against Molly Picklum, is on hold for oversized surf. The WSL posts its call each morning at 7:30."
     ],
     [
      "Traffic",
-     "A Dec 19-20 finals day would mean heavy traffic and no parking."
-    ],
-    [
-     "Note",
-     "The window usually ends early if conditions are good. Dec 8-10 headlines refer to the contest underway."
+     "A run day on Dec 19 or 20 means heavy North Shore traffic and no parking."
     ]
    ],
    "hours": "",
    "closed_days": "",
    "days": {
-    "2026-12-19": "Possible run day",
-    "2026-12-20": "Last day of window"
+    "2026-12-19": "Possible run day. Check the 7:30 am call",
+    "2026-12-20": "Last day of the window"
    },
    "price": "Free to watch from the beach",
    "reservation": "",
@@ -1965,7 +1979,10 @@
    "book": "",
    "sources": [
     "https://www.monsterenergy.com/en-us/surf/this-way-in-a-monster-energy-preview-of-the-2026-lexus-pipe-masters/",
-    "https://en.wikipedia.org/wiki/2026_World_Surf_League"
+    "https://en.wikipedia.org/wiki/2026_World_Surf_League",
+    "https://www.worldsurfleague.com/events/2026/ct/446/lexus-pipe-masters/results",
+    "https://www.abc.net.au/news/2026-12-17/surfing-pipe-masters-molly-picklum-carissa-moore/107509830",
+    "https://www.khon2.com/sports/carissa-moore-advances-to-lexus-pipe-masters-final-with-world-title-on-the-line/"
    ],
    "from_home": [
     {
@@ -2015,7 +2032,7 @@
    "category": "xmas",
    "kind": "event",
    "area": "Blaisdell Concert Hall",
-   "address": "",
+   "address": "777 Ward Avenue, Honolulu",
    "lat": 21.3010921,
    "lng": -157.849815,
    "blurb": "Hawaii Symphony Orchestra plays the Elf film score live. Family and film fans.",
@@ -2040,7 +2057,8 @@
    "book": "",
    "sources": [
     "https://www.staradvertiser.com/2026/10/15/hawaii-news/hawaii-symphony-orchestra-2026-27-season/",
-    "https://concerts50.com/show/hawaii-symphony-orchestra-in-honolulu-tickets-dec-19-2026"
+    "https://concerts50.com/show/hawaii-symphony-orchestra-in-honolulu-tickets-dec-19-2026",
+    "https://www.openstreetmap.org/way/66833119"
    ],
    "from_home": [
     {
@@ -2102,28 +2120,36 @@
    "category": "xmas",
    "kind": "christmas",
    "area": "Waikiki (Royal Grove)",
-   "address": "",
+   "address": "Royal Hawaiian Center, 2201 Kalākaua Avenue, Honolulu",
    "lat": 21.2784599,
    "lng": -157.8292841,
-   "blurb": "Free family holiday show.",
+   "blurb": "Free holiday performances and Santa photos at the Royal Hawaiian Center, Wednesdays and Saturdays through Dec 19.",
    "check": "",
    "status": "confirmed",
    "rows": [
     [
-     "Listing",
-     "Listed as Wednesdays through Dec 19."
+     "Schedule",
+     "Wednesdays and Saturdays, 5 to 7:30 pm, through Sat Dec 19"
+    ],
+    [
+     "Santa",
+     "Last visit Sat Dec 19, from 5:30 pm"
     ]
    ],
    "hours": "",
    "closed_days": "",
-   "days": {},
+   "days": {
+    "2026-12-19": "5-7:30 pm, last night. Santa from 5:30"
+   },
    "price": "Free",
    "reservation": "",
    "phone": "",
    "website": "",
    "book": "",
    "sources": [
-    "https://www.royalhawaiiancenter.com/Events"
+    "https://www.royalhawaiiancenter.com/Events",
+    "https://www.govisithawaii.com/waikiki-christmas-events-dining",
+    "https://www.openstreetmap.org/node/14132703049"
    ],
    "from_home": [
     {
@@ -2145,7 +2171,7 @@
    "category": "xmas",
    "kind": "event",
    "area": "Waikiki (Royal Grove / Helumoa Hale)",
-   "address": "",
+   "address": "Royal Hawaiian Center, 2201 Kalākaua Avenue, Honolulu",
    "lat": 21.2784599,
    "lng": -157.8292841,
    "blurb": "Free ukulele lesson.",
@@ -2163,7 +2189,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.royalhawaiiancenter.com/Events"
+    "https://www.royalhawaiiancenter.com/Events",
+    "https://www.openstreetmap.org/node/14132703049"
    ],
    "from_home": [
     {
@@ -2185,7 +2212,7 @@
    "category": "xmas",
    "kind": "event",
    "area": "Waikiki (Royal Grove / Helumoa Hale)",
-   "address": "",
+   "address": "Royal Hawaiian Center, 2201 Kalākaua Avenue, Honolulu",
    "lat": 21.2784599,
    "lng": -157.8292841,
    "blurb": "Free hula lesson.",
@@ -2203,7 +2230,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.royalhawaiiancenter.com/Events"
+    "https://www.royalhawaiiancenter.com/Events",
+    "https://www.openstreetmap.org/node/14132703049"
    ],
    "from_home": [
     {
@@ -2225,7 +2253,7 @@
    "category": "music",
    "kind": "music",
    "area": "Waikiki (Royal Grove)",
-   "address": "",
+   "address": "Royal Hawaiian Center, 2201 Kalākaua Avenue, Honolulu",
    "lat": 21.2784599,
    "lng": -157.8292841,
    "blurb": "Free performance by the Kawika Trask Trio.",
@@ -2243,7 +2271,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.royalhawaiiancenter.com/Events"
+    "https://www.royalhawaiiancenter.com/Events",
+    "https://www.openstreetmap.org/node/14132703049"
    ],
    "from_home": [
     {
@@ -2265,7 +2294,7 @@
    "category": "music",
    "kind": "music",
    "area": "Waikiki (Royal Grove)",
-   "address": "",
+   "address": "Royal Hawaiian Center, 2201 Kalākaua Avenue, Honolulu",
    "lat": 21.2784599,
    "lng": -157.8292841,
    "blurb": "Free performance on Wednesdays, not in the Dec 19-22 window.",
@@ -2281,7 +2310,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.royalhawaiiancenter.com/Events"
+    "https://www.royalhawaiiancenter.com/Events",
+    "https://www.openstreetmap.org/node/14132703049"
    ],
    "from_home": [
     {
@@ -2303,7 +2333,7 @@
    "category": "xmas",
    "kind": "event",
    "area": "Waikiki (Ka Lewa Lanai, Bldg A, Level 4)",
-   "address": "",
+   "address": "Royal Hawaiian Center, 2201 Kalākaua Avenue, Honolulu",
    "lat": 21.2784599,
    "lng": -157.8292841,
    "blurb": "Monthly free stargazing on the center's rooftop lanai.",
@@ -2324,7 +2354,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.royalhawaiiancenter.com/Events"
+    "https://www.royalhawaiiancenter.com/Events",
+    "https://www.openstreetmap.org/node/14132703049"
    ],
    "from_home": [
     {
@@ -2346,23 +2377,36 @@
    "category": "xmas",
    "kind": "christmas",
    "area": "Waikiki Beach Walk",
-   "address": "",
+   "address": "Don Ho Street, Honolulu",
    "lat": 21.2795202,
    "lng": -157.830978,
-   "blurb": "Free hula and Christmas music. The 2025 edition ran nightly Dec 19-25, 6-7 PM.",
+   "blurb": "Free Christmas music and hula, the Seven Days of Christmas Holiday Mele, nightly Dec 19 to 25.",
    "check": "Whether it repeats Dec 19-25, 2026.",
-   "status": "unconfirmed",
-   "rows": [],
+   "status": "likely",
+   "rows": [
+    [
+     "Schedule",
+     "Nightly Dec 19 to 25, from 6 pm. Last year ran 6 to 7 pm."
+    ]
+   ],
    "hours": "",
    "closed_days": "",
-   "days": {},
+   "days": {
+    "2026-12-19": "From 6 pm",
+    "2026-12-20": "From 6 pm",
+    "2026-12-21": "From 6 pm",
+    "2026-12-22": "From 6 pm",
+    "2026-12-23": "From 6 pm"
+   },
    "price": "Free",
    "reservation": "",
    "phone": "",
    "website": "",
    "book": "",
    "sources": [
-    "https://www.waikikibeachwalk.com/Events-And-News/December-2025/Holiday-Mele-2025.htm"
+    "https://www.waikikibeachwalk.com/Events-And-News/December-2025/Holiday-Mele-2025.htm",
+    "https://www.govisithawaii.com/waikiki-christmas-events-dining",
+    "https://www.openstreetmap.org/way/1116178995"
    ],
    "from_home": [
     {
@@ -2437,7 +2481,7 @@
    "category": "food",
    "kind": "market",
    "area": "Ward Village",
-   "address": "",
+   "address": "Halekauwila Street, Honolulu",
    "lat": 21.2958304,
    "lng": -157.8554274,
    "blurb": "Saturday morning market at Ward Village.",
@@ -2452,7 +2496,9 @@
    "phone": "",
    "website": "",
    "book": "",
-   "sources": [],
+   "sources": [
+    "https://www.openstreetmap.org/way/1571563707"
+   ],
    "from_home": [
     {
      "tag": "Bus 13 + W Line · 32 min",
@@ -2473,28 +2519,31 @@
    "category": "music",
    "kind": "music",
    "area": "Downtown Honolulu",
-   "address": "",
+   "address": "1130 Bethel St, Honolulu",
    "lat": 21.3109813,
    "lng": -157.8612348,
-   "blurb": "Downtown theater with no shows found Dec 19-22.",
+   "blurb": "Restored 1922 downtown theater. Kalani Peʻa's Hawaiian Christmas Show plays Sat Dec 19.",
    "check": "",
    "status": "confirmed",
    "rows": [
     [
-     "Listings",
-     "Run Dec 13 to Jan 1."
+     "Dec 19",
+     "The 5th Annual Kalani Peʻa Hawaiian Christmas Show (its only show Dec 18 to 24)"
     ]
    ],
    "hours": "",
    "closed_days": "",
-   "days": {},
+   "days": {
+    "2026-12-19": "Kalani Peʻa Hawaiian Christmas Show, 7 pm"
+   },
    "price": "",
    "reservation": "",
    "phone": "",
    "website": "",
    "book": "",
    "sources": [
-    "https://theater.guide/venue/hawaii-theatre/"
+    "https://theater.guide/venue/hawaii-theatre/",
+    "https://www.hawaiitheatre.com/events/"
    ],
    "from_home": [
     {
@@ -2516,7 +2565,7 @@
    "category": "music",
    "kind": "music",
    "area": "Waikiki (Kapiolani Park)",
-   "address": "",
+   "address": "2805 Monsarrat Avenue, Honolulu",
    "lat": 21.2681868,
    "lng": -157.818564,
    "blurb": "Outdoor venue with no December 2026 events found.",
@@ -2532,7 +2581,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://songkick.com/venues/4443374-tom-moffatt-waikiki-shell"
+    "https://songkick.com/venues/4443374-tom-moffatt-waikiki-shell",
+    "https://www.openstreetmap.org/way/116792767"
    ],
    "from_home": [
     {
@@ -2554,7 +2604,7 @@
    "category": "music",
    "kind": "music",
    "area": "Downtown Honolulu",
-   "address": "",
+   "address": "1 Aloha Tower Drive, Honolulu",
    "lat": 21.3066845,
    "lng": -157.8656242,
    "blurb": "Nothing found for the window.",
@@ -2569,7 +2619,9 @@
    "phone": "",
    "website": "",
    "book": "",
-   "sources": [],
+   "sources": [
+    "https://www.openstreetmap.org/way/1554537522"
+   ],
    "from_home": [
     {
      "tag": "Bus 13 + W Line · 38 min",
@@ -2623,7 +2675,7 @@
    "category": "luau",
    "kind": "luau",
    "area": "Waikiki (Ocean Lawn, Royal Hawaiian)",
-   "address": "",
+   "address": "2259 Kalākaua Avenue, Honolulu",
    "lat": 21.2773331,
    "lng": -157.8289679,
    "blurb": "Royal Hawaiian Hotel's holiday luau on the Ocean Lawn, the most upscale and walkable option.",
@@ -2671,7 +2723,8 @@
    "book": "https://www.hawaiiactivities.com/en/hawaii/oahu/a/209232",
    "sources": [
     "https://www.hawaiiactivities.com/en/hawaii/oahu/a/209232",
-    "https://www.royal-hawaiian.com/dining-overview/ahaaina-luau/"
+    "https://www.royal-hawaiian.com/dining-overview/ahaaina-luau/",
+    "https://www.openstreetmap.org/way/61759072"
    ],
    "from_home": [
     {
@@ -2693,7 +2746,7 @@
    "category": "luau",
    "kind": "luau",
    "area": "Kapolei (Wet'n'Wild Hawaii)",
-   "address": "",
+   "address": "Farrington Highway, Kapolei",
    "lat": 21.3351743,
    "lng": -158.0878683,
    "blurb": "Big, show-oriented luau with a strong fire-knife finale.",
@@ -2723,7 +2776,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://thebettervacation.com/hawaii/chiefs-luau/"
+    "https://thebettervacation.com/hawaii/chiefs-luau/",
+    "https://www.openstreetmap.org/way/61759144"
    ],
    "from_home": [
     {
@@ -2745,7 +2799,7 @@
    "category": "luau",
    "kind": "luau",
    "area": "Kapolei",
-   "address": "",
+   "address": "91-119 Olai Street, Kapolei",
    "lat": 21.2966178,
    "lng": -158.1053905,
    "blurb": "Classic, casual luau in Kapolei.",
@@ -2774,7 +2828,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.lovebigisland.com/tours/germaines-luau/"
+    "https://www.lovebigisland.com/tours/germaines-luau/",
+    "https://www.openstreetmap.org/way/491343147"
    ],
    "from_home": [
     {
@@ -2796,7 +2851,7 @@
    "category": "luau",
    "kind": "luau",
    "area": "Downtown (Aloha Tower Marketplace)",
-   "address": "",
+   "address": "1 Aloha Tower Drive, Honolulu",
    "lat": 21.3066845,
    "lng": -157.8656242,
    "blurb": "Luau at Aloha Tower Marketplace, the closest to Waikiki (15-20 min). No water view and open to weather.",
@@ -2822,7 +2877,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.lovebigisland.com/tours/ka-moana-luau/"
+    "https://www.lovebigisland.com/tours/ka-moana-luau/",
+    "https://www.openstreetmap.org/way/1554537522"
    ],
    "from_home": [
     {
@@ -3086,7 +3142,7 @@
    "category": "stay",
    "kind": "lodging",
    "area": "Beside Kapiolani Park",
-   "address": "",
+   "address": "Kalākaua Avenue, Honolulu",
    "lat": 21.2628872,
    "lng": -157.8207693,
    "blurb": "Relaxed, quiet hotel over half a mile from the strip.",
@@ -3107,7 +3163,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.shermanstravel.com/advice/waikikis-best-boutique-hotels"
+    "https://www.shermanstravel.com/advice/waikikis-best-boutique-hotels",
+    "https://www.openstreetmap.org/way/374639931"
    ],
    "from_home": [
     {
@@ -3129,7 +3186,7 @@
    "category": "stay",
    "kind": "lodging",
    "area": "Waikiki",
-   "address": "",
+   "address": "2233 Helumoa Road, Honolulu",
    "lat": 21.2781791,
    "lng": -157.8307938,
    "blurb": "Lively, bar-heavy hotel. Reviews date to 2018.",
@@ -3145,7 +3202,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.shermanstravel.com/advice/waikikis-best-boutique-hotels"
+    "https://www.shermanstravel.com/advice/waikikis-best-boutique-hotels",
+    "https://www.openstreetmap.org/way/245567920"
    ],
    "from_home": [
     {
@@ -3205,7 +3263,7 @@
    "category": "stay",
    "kind": "lodging",
    "area": "Waikiki",
-   "address": "",
+   "address": "2556 Lemon Road, Honolulu",
    "lat": 21.2728075,
    "lng": -157.8218705,
    "blurb": "Adults-only hostel.",
@@ -3221,7 +3279,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.expedia.com/Waikiki-Honolulu-Hotels-Adults-Only-Resorts.0-n6048741-0-tAdultsOnlyResorts.Travel-Guide-Filter-Hotels"
+    "https://www.expedia.com/Waikiki-Honolulu-Hotels-Adults-Only-Resorts.0-n6048741-0-tAdultsOnlyResorts.Travel-Guide-Filter-Hotels",
+    "https://www.openstreetmap.org/way/1112081909"
    ],
    "from_home": [
     {
@@ -3596,7 +3655,7 @@
    "category": "getting",
    "kind": "car",
    "area": "Waikiki",
-   "address": "",
+   "address": "Kalia Road, Honolulu",
    "lat": 21.2835051,
    "lng": -157.8344349,
    "blurb": "Public parking lot in Waikiki.",
@@ -3612,7 +3671,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.honolulumagazine.com/?p=427478"
+    "https://www.honolulumagazine.com/?p=427478",
+    "https://www.openstreetmap.org/way/49342743"
    ],
    "from_home": [
     {
@@ -3634,7 +3694,7 @@
    "category": "getting",
    "kind": "car",
    "area": "Waikiki",
-   "address": "",
+   "address": "2201 Kalākaua Avenue, Honolulu",
    "lat": 21.2784599,
    "lng": -157.8292841,
    "blurb": "Shopping center parking with validation.",
@@ -3650,7 +3710,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.honolulumagazine.com/?p=427478"
+    "https://www.honolulumagazine.com/?p=427478",
+    "https://www.openstreetmap.org/way/360158975"
    ],
    "from_home": [
     {
@@ -3710,7 +3771,7 @@
    "category": "getting",
    "kind": "car",
    "area": "Waikiki",
-   "address": "",
+   "address": "151 Kapahulu Avenue, Honolulu",
    "lat": 21.2711641,
    "lng": -157.8189222,
    "blurb": "Metered street parking by the zoo.",
@@ -3726,7 +3787,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.honolulumagazine.com/?p=427478"
+    "https://www.honolulumagazine.com/?p=427478",
+    "https://www.openstreetmap.org/way/41998795"
    ],
    "from_home": [
     {
@@ -3748,7 +3810,7 @@
    "category": "getting",
    "kind": "car",
    "area": "Downtown Honolulu",
-   "address": "",
+   "address": "530 South King Street, Honolulu",
    "lat": 21.3052679,
    "lng": -157.8570082,
    "blurb": "Free public parking for Honolulu City Lights.",
@@ -3764,7 +3826,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://hawaiinewsnow.com/2026/12/03/honolulu-city-lights-open-dec-5/"
+    "https://hawaiinewsnow.com/2026/12/03/honolulu-city-lights-open-dec-5/",
+    "https://www.openstreetmap.org/way/61956010"
    ],
    "from_home": [
     {
@@ -4782,7 +4845,7 @@
    "category": "drink",
    "kind": "tiki",
    "area": "Honolulu",
-   "address": "",
+   "address": "235 Liliʻuokalani Avenue, Honolulu",
    "lat": 21.2759714,
    "lng": -157.8212903,
    "blurb": "Closed tiki bar whose decor now hangs at La Mariana Sailing Club.",
@@ -4798,7 +4861,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.honolulumagazine.com/?p=33607"
+    "https://www.honolulumagazine.com/?p=33607",
+    "https://www.openstreetmap.org/way/317881344"
    ],
    "from_home": [
     {
@@ -4914,8 +4978,13 @@
    "lng": -157.8276707,
    "blurb": "Henry Kapono plays the Barefoot Bar at Duke's Waikiki on Sundays, outside.",
    "check": "Page has no December specifics. Confirm.",
-   "status": "likely",
-   "rows": [],
+   "status": "confirmed",
+   "rows": [
+    [
+     "Schedule",
+     "Sundays 4 to 6 pm at the Barefoot Bar. Outrigger lists it through Dec 27"
+    ]
+   ],
    "hours": "",
    "closed_days": "",
    "days": {
@@ -4927,7 +4996,8 @@
    "website": "https://www.outrigger.com/hawaii/oahu/outrigger-waikiki-beach-resort/food-drink/dukes-on-sunday",
    "book": "",
    "sources": [
-    "https://www.outrigger.com/hawaii/oahu/outrigger-waikiki-beach-resort/food-drink/dukes-on-sunday"
+    "https://www.outrigger.com/hawaii/oahu/outrigger-waikiki-beach-resort/food-drink/dukes-on-sunday",
+    "https://event.outrigger.com/outrigger-waikiki-beach-resort/events/honolulu/dukes-on-sunday-with-henry-kapono"
    ],
    "from_home": [
     {
@@ -4949,7 +5019,7 @@
    "category": "music",
    "kind": "music",
    "area": "Waikiki",
-   "address": "",
+   "address": "2169 Kalia Road, Honolulu",
    "lat": 21.2785012,
    "lng": -157.8325135,
    "blurb": "Restaurant with Hawaiian music nightly 6-9 pm. Free to listen if dining or drinking.",
@@ -4965,7 +5035,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.outrigger.com/stories/2026/may/the-best-live-music-spots-in-waikiki"
+    "https://www.outrigger.com/stories/2026/may/the-best-live-music-spots-in-waikiki",
+    "https://www.openstreetmap.org/node/14008149743"
    ],
    "from_home": [
     {
@@ -4987,7 +5058,7 @@
    "category": "music",
    "kind": "music",
    "area": "Waikiki (Outrigger Waikiki Beachcomber Hotel)",
-   "address": "",
+   "address": "Kalākaua Avenue, Honolulu",
    "lat": 21.2779819,
    "lng": -157.8273866,
    "blurb": "Brewpub with live music daily 8-10:30 pm on a rotating calendar.",
@@ -5003,7 +5074,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.outrigger.com/stories/2026/may/the-best-live-music-spots-in-waikiki"
+    "https://www.outrigger.com/stories/2026/may/the-best-live-music-spots-in-waikiki",
+    "https://www.openstreetmap.org/node/6763326585"
    ],
    "from_home": [
     {
@@ -5025,7 +5097,7 @@
    "category": "music",
    "kind": "music",
    "area": "Waikiki (Outrigger Waikiki Beach Resort)",
-   "address": "",
+   "address": "2335 Kalākaua Avenue, Honolulu",
    "lat": 21.27715,
    "lng": -157.8276707,
    "blurb": "Ticketed club in the Outrigger Waikiki with comedy and R&B shows Dec 19-22.",
@@ -5053,7 +5125,8 @@
    "sources": [
     "https://www.bluenotejazz.com/hawaii/shows/",
     "https://americanarenas.com/venue/blue-note-hawaii/",
-    "https://theater.guide/venue/hawaii-theatre/"
+    "https://theater.guide/venue/hawaii-theatre/",
+    "https://www.openstreetmap.org/node/4257999090"
    ],
    "from_home": [
     {
@@ -5075,7 +5148,7 @@
    "category": "music",
    "kind": "music",
    "area": "Waikiki",
-   "address": "",
+   "address": "2335 Kalākaua Avenue, Honolulu",
    "lat": 21.27715,
    "lng": -157.8276707,
    "blurb": "Comedy show at Blue Note Hawaii.",
@@ -5096,7 +5169,8 @@
    "sources": [
     "https://www.bluenotejazz.com/hawaii/shows/",
     "https://americanarenas.com/venue/blue-note-hawaii/",
-    "https://theater.guide/venue/hawaii-theatre/"
+    "https://theater.guide/venue/hawaii-theatre/",
+    "https://www.openstreetmap.org/node/4257999090"
    ],
    "from_home": [
     {
@@ -5118,7 +5192,7 @@
    "category": "music",
    "kind": "music",
    "area": "Waikiki",
-   "address": "",
+   "address": "2335 Kalākaua Avenue, Honolulu",
    "lat": 21.27715,
    "lng": -157.8276707,
    "blurb": "Comedy show at Blue Note Hawaii.",
@@ -5138,7 +5212,8 @@
    "sources": [
     "https://www.bluenotejazz.com/hawaii/shows/",
     "https://americanarenas.com/venue/blue-note-hawaii/",
-    "https://theater.guide/venue/hawaii-theatre/"
+    "https://theater.guide/venue/hawaii-theatre/",
+    "https://www.openstreetmap.org/node/4257999090"
    ],
    "from_home": [
     {
@@ -5160,7 +5235,7 @@
    "category": "music",
    "kind": "music",
    "area": "Waikiki",
-   "address": "",
+   "address": "2335 Kalākaua Avenue, Honolulu",
    "lat": 21.27715,
    "lng": -157.8276707,
    "blurb": "R&B/soul show at Blue Note Hawaii.",
@@ -5179,7 +5254,8 @@
    "book": "",
    "sources": [
     "https://www.bluenotejazz.com/hawaii/shows/",
-    "https://americanarenas.com/venue/blue-note-hawaii/"
+    "https://americanarenas.com/venue/blue-note-hawaii/",
+    "https://www.openstreetmap.org/node/4257999090"
    ],
    "from_home": [
     {
@@ -5201,7 +5277,7 @@
    "category": "music",
    "kind": "music",
    "area": "Blaisdell Center",
-   "address": "",
+   "address": "777 Ward Avenue, Honolulu",
    "lat": 21.2989457,
    "lng": -157.8514165,
    "blurb": "Rock concert at the Blaisdell Center.",
@@ -5219,7 +5295,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.songkick.com/metro-areas/14752-us-honolulu/2026"
+    "https://www.songkick.com/metro-areas/14752-us-honolulu/2026",
+    "https://www.openstreetmap.org/way/63058429"
    ],
    "from_home": [
     {
@@ -5293,7 +5370,7 @@
    "category": "music",
    "kind": "music",
    "area": "Waikiki (Ilikai)",
-   "address": "",
+   "address": "The Ilikai, 1777 Ala Moana Boulevard, Honolulu",
    "lat": 21.2843576,
    "lng": -157.838452,
    "blurb": "Late-night jazz Fri and Sat 10 pm-midnight through Apr 30, 2027.",
@@ -5311,7 +5388,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.hawaiipublicradio.org/community-calendar/event/late-night-jazz-28-10-2026-18-49-41"
+    "https://www.hawaiipublicradio.org/community-calendar/event/late-night-jazz-28-10-2026-18-49-41",
+    "https://www.openstreetmap.org/way/61720479"
    ],
    "from_home": [
     {
@@ -5363,7 +5441,7 @@
    "category": "music",
    "kind": "music",
    "area": "Chinatown",
-   "address": "",
+   "address": "32 North Hotel Street, Honolulu",
    "lat": 21.3115489,
    "lng": -157.8621998,
    "blurb": "Bar with surf rock mostly on weekend nights (2024 article). The only surf-rock lead.",
@@ -5379,7 +5457,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.hawaiimagazine.com/listen-to-local-live-music-on-oahu-off-the-beaten-path/"
+    "https://www.hawaiimagazine.com/listen-to-local-live-music-on-oahu-off-the-beaten-path/",
+    "https://www.openstreetmap.org/node/6899722487"
    ],
    "from_home": [
     {
@@ -5767,7 +5846,7 @@
    "category": "drink",
    "kind": "drink",
    "area": "Waikiki",
-   "address": "",
+   "address": "311 Lewers Street, Honolulu",
    "lat": 21.2802786,
    "lng": -157.829442,
    "blurb": "A Waikīkī bar for local cover bands.",
@@ -5783,7 +5862,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.fodors.com/world/north-america/usa/hawaii/oahu/things-to-do/nightlife"
+    "https://www.fodors.com/world/north-america/usa/hawaii/oahu/things-to-do/nightlife",
+    "https://www.openstreetmap.org/node/5219366722"
    ],
    "from_home": [
     {
@@ -5977,7 +6057,7 @@
    "category": "drink",
    "kind": "drink",
    "area": "Kaimuki (Waialae Ave)",
-   "address": "",
+   "address": "3605 Waialae Avenue, Honolulu",
    "lat": 21.2824827,
    "lng": -157.7986946,
    "blurb": "Reported closed.",
@@ -5992,7 +6072,9 @@
    "phone": "",
    "website": "",
    "book": "",
-   "sources": [],
+   "sources": [
+    "https://www.openstreetmap.org/way/685024778"
+   ],
    "from_home": [
     {
      "tag": "Bus 13 + 1 · 27 min",
@@ -7474,7 +7556,7 @@
    "category": "food",
    "kind": "food",
    "area": "Kapahulu",
-   "address": "",
+   "address": "614 Kapahulu Avenue, Honolulu",
    "lat": 21.278825,
    "lng": -157.814171,
    "blurb": "Side Street Inn Kapahulu closed in 2026 (Honolulu Magazine closure list).",
@@ -7495,7 +7577,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.honolulumagazine.com/?p=855220"
+    "https://www.honolulumagazine.com/?p=855220",
+    "https://www.openstreetmap.org/node/5156192923"
    ],
    "from_home": [
     {
@@ -7914,6 +7997,169 @@
      "text": "0.4 miles, about 10 minutes on foot",
      "label": "From our Airbnb",
      "tile": "0.4 mi walk"
+    }
+   ],
+   "region": ""
+  },
+  {
+   "id": "kalani-pea-hawaiian-christmas-show",
+   "name": "Kalani Peʻa Hawaiian Christmas Show, Hawaii Theatre",
+   "short": "",
+   "island": "Oahu",
+   "chapter": "oahu",
+   "card": "oahu-music",
+   "category": "music",
+   "kind": "music",
+   "area": "Downtown Honolulu",
+   "address": "1130 Bethel St, Honolulu",
+   "lat": 21.3109813,
+   "lng": -157.8612348,
+   "blurb": "The four-time GRAMMY winner's 5th annual Hawaiian Christmas show: Christmas standards in English and Hawaiian, with hula.",
+   "check": "",
+   "status": "confirmed",
+   "rows": [
+    [
+     "Venue",
+     "Hawaii Theatre, downtown"
+    ],
+    [
+     "Tickets",
+     "Buy from the Hawaii Theatre box office or site"
+    ]
+   ],
+   "hours": "",
+   "closed_days": "",
+   "days": {
+    "2026-12-19": "7 pm"
+   },
+   "price": "",
+   "reservation": "",
+   "phone": "",
+   "website": "https://www.hawaiitheatre.com/events/",
+   "book": "https://www.hawaiitheatre.com/events/",
+   "sources": [
+    "https://www.hawaiitheatre.com/events/",
+    "https://www.govisithawaii.com/waikiki-christmas-events-dining",
+    "https://concerts50.com/venues/usa/honolulu-hi/hawaii-theatre",
+    "https://www.lonetreeartscenter.org/whats-on/kalani-peas-hawaiian-christmas",
+    "https://www.kpcenter.org/event/kalani-peas-hawaiian-christmas/"
+   ],
+   "from_home": [
+    {
+     "tag": "Bus 2L · 26 min",
+     "text": "Bus 2L from Kuhio Ave + Walina St to N Beretania St + Opp Smith St. About 26 minutes door to door on a weekday morning, walks included",
+     "label": "From our Airbnb",
+     "tile": "Bus 2L · 26 min"
+    }
+   ],
+   "region": ""
+  },
+  {
+   "id": "ala-moana-hula-show",
+   "name": "Free hula show, Ala Moana Center",
+   "short": "",
+   "island": "Oahu",
+   "chapter": "oahu",
+   "card": "oahu-music",
+   "category": "xmas",
+   "kind": "christmas",
+   "area": "Waikiki (Royal Grove)",
+   "address": "Centerstage, Ala Moana Center, 1450 Ala Moana Blvd, Honolulu",
+   "lat": 21.2914679,
+   "lng": -157.8437756,
+   "blurb": "A free 20-minute kahiko and ʻauana hula show on Centerstage every day at 3 pm, with a keiki show on Sundays.",
+   "check": "",
+   "status": "confirmed",
+   "rows": [
+    [
+     "Schedule",
+     "3 pm daily on Centerstage. Sundays are the keiki (children's) show."
+    ],
+    [
+     "Holiday",
+     "A holiday roundup lists it daily through Dec 24."
+    ]
+   ],
+   "hours": "Daily 3 pm",
+   "closed_days": "",
+   "days": {
+    "2026-12-19": "3 pm",
+    "2026-12-20": "3 pm",
+    "2026-12-21": "3 pm",
+    "2026-12-22": "3 pm",
+    "2026-12-23": "3 pm"
+   },
+   "price": "Free",
+   "reservation": "",
+   "phone": "",
+   "website": "https://www.alamoanacenter.com/en/events/46997/",
+   "book": "",
+   "sources": [
+    "https://www.alamoanacenter.com/en/events/46997/",
+    "https://www.govisithawaii.com/waikiki-christmas-events-dining",
+    "https://www.openstreetmap.org/way/218572753"
+   ],
+   "from_home": [
+    {
+     "tag": "Bus E · 24 min",
+     "text": "Bus E from Kuhio Ave + Liliuokalani Ave to Ala Moana Bl + Ala Moana Center. About 24 minutes door to door on a weekday morning, walks included, or 42 minutes on foot",
+     "label": "From our Airbnb",
+     "tile": "Bus E · 24 min"
+    }
+   ],
+   "region": ""
+  },
+  {
+   "id": "hukilau-marketplace-christmas",
+   "name": "Christmas at the Hukilau Marketplace, Lāʻie",
+   "short": "",
+   "island": "Oahu",
+   "chapter": "oahu",
+   "card": "oahu-music",
+   "category": "xmas",
+   "kind": "christmas",
+   "area": "Waikiki (Royal Grove)",
+   "address": "55-370 Kamehameha Hwy, Lāʻie",
+   "lat": 21.6380718,
+   "lng": -157.9206684,
+   "blurb": "The Polynesian Cultural Center's marketplace turns into a free Christmas village: lights, a holiday train, live music and Santa.",
+   "check": "The 2026 dates come from a holiday roundup, not the center itself.",
+   "status": "likely",
+   "rows": [
+    [
+     "Schedule",
+     "Nightly 6 to 8 pm, Dec 17 to 23 (2026 holiday roundup). The center's own 2025 dates were Dec 15 to 22."
+    ],
+    [
+     "Where",
+     "At the entrance to the Polynesian Cultural Center on the North Shore"
+    ]
+   ],
+   "hours": "",
+   "closed_days": "",
+   "days": {
+    "2026-12-19": "6-8 pm",
+    "2026-12-20": "6-8 pm",
+    "2026-12-21": "6-8 pm",
+    "2026-12-22": "6-8 pm",
+    "2026-12-23": "6-8 pm"
+   },
+   "price": "Free",
+   "reservation": "",
+   "phone": "",
+   "website": "https://www.polynesia.com",
+   "book": "",
+   "sources": [
+    "https://www.govisithawaii.com/waikiki-christmas-events-dining",
+    "https://www.polynesia.com/press-room/2025/christmas-in-the-hukilau-marketplace-at-the-polynesian-cultural-center",
+    "https://www.openstreetmap.org/node/4193735494"
+   ],
+   "from_home": [
+    {
+     "tag": "Bus E + 60 · 2 hr 13 min",
+     "text": "Bus E from Kuhio Ave + Liliuokalani Ave to Ala Moana Bl + Ala Moana Center, then the 60 from Ala Moana Bl + Ala Moana Center to Kamehameha Hwy + Opp Polynesian Cultural Center. About 2 hours 13 minutes door to door on a weekday morning, walks included",
+     "label": "From our Airbnb",
+     "tile": "Bus E + 60 · 2 hr 13 min"
     }
    ],
    "region": ""
@@ -13221,7 +13467,7 @@
    "category": "see",
    "kind": "museum",
    "area": "Hanalei",
-   "address": "",
+   "address": "5-5393 Kuhio Highway, Hanalei",
    "lat": 22.2012088,
    "lng": -159.5009883,
    "blurb": "Church founded 1834 with green shingles and stained glass, and a mission house built 1837 for Abner and Lucy Wilcox, restored 1921 and on the National Register of Historic Places.",
@@ -13256,7 +13502,8 @@
    "book": "",
    "sources": [
     "https://www.gohawaii.com/islands/kauai/regions/north-shore/waioli-mission-house-church",
-    "https://grovefarm.org/waiolimissionhouse"
+    "https://grovefarm.org/waiolimissionhouse",
+    "https://www.openstreetmap.org/way/464661720"
    ],
    "from_home": [
     {
@@ -14029,7 +14276,7 @@
    "category": "luau",
    "kind": "luau",
    "area": "Hanalei",
-   "address": "",
+   "address": "Aku Road, Hanalei",
    "lat": 22.2033155,
    "lng": -159.4955843,
    "blurb": "Indoor luau at Tahiti Nui with no fixed days. On hiatus as of fall.",
@@ -14044,7 +14291,9 @@
    "phone": "",
    "website": "",
    "book": "",
-   "sources": [],
+   "sources": [
+    "https://www.openstreetmap.org/node/6087488487"
+   ],
    "from_home": [
     {
      "tag": "3.8 mi drive",
@@ -15292,7 +15541,7 @@
    "category": "luau",
    "kind": "luau",
    "area": "Līhuʻe (Kalapaki Bay)",
-   "address": "",
+   "address": "3610 Rice Street, Līhuʻe",
    "lat": 21.961611,
    "lng": -159.348767,
    "blurb": "Thursday-only luau at the Royal Sonesta with open bar, heavy fire dancing and adult pricing for ages 21 and up.",
@@ -15339,7 +15588,8 @@
    "website": "",
    "book": "https://www.lovebigisland.com/tours/drums-dances-of-polynesia-royal-sonesta-kauai/",
    "sources": [
-    "https://www.lovebigisland.com/tours/drums-dances-of-polynesia-royal-sonesta-kauai/"
+    "https://www.lovebigisland.com/tours/drums-dances-of-polynesia-royal-sonesta-kauai/",
+    "https://www.openstreetmap.org/node/9534109696"
    ],
    "from_home": [
     {
@@ -16058,7 +16308,7 @@
    "category": "food",
    "kind": "food",
    "area": "Līhuʻe",
-   "address": "",
+   "address": "Akahi Street, Līhuʻe",
    "lat": 21.9789552,
    "lng": -159.3672304,
    "blurb": "Līhuʻe breakfast spot that is the usual name for macadamia nut pancakes (not confirmed).",
@@ -16078,7 +16328,9 @@
    "phone": "",
    "website": "",
    "book": "",
-   "sources": [],
+   "sources": [
+    "https://www.openstreetmap.org/node/14071292401"
+   ],
    "from_home": [
     {
      "tag": "29 mi drive",
@@ -16525,7 +16777,7 @@
    "category": "food",
    "kind": "food",
    "area": "Poipu",
-   "address": "",
+   "address": "5022 Lawai Road, Kōloa",
    "lat": 21.8812411,
    "lng": -159.4754444,
    "blurb": "Poipu restaurant that earlier work said was closed after the storm.",
@@ -16540,7 +16792,9 @@
    "phone": "",
    "website": "",
    "book": "",
-   "sources": [],
+   "sources": [
+    "https://www.openstreetmap.org/way/952491209"
+   ],
    "from_home": [
     {
      "tag": "41 mi drive",
@@ -19330,7 +19584,7 @@
    "category": "stay",
    "kind": "lodging",
    "area": "Princeville",
-   "address": "",
+   "address": "5520 Ka Haku Road, Princeville",
    "lat": 22.2206616,
    "lng": -159.4972212,
    "blurb": "Luxury eco hotel in Princeville, open since about Sept 28 with no structural damage.",
@@ -19373,7 +19627,8 @@
    "sources": [
     "https://thegardenisland.com/2026/10/01/business/1-hotel-hanalei-bay-reopens-following-hurricane-lowell",
     "https://www.1hotels.com/hanalei-bay/renewal",
-    "https://www.thegardenisland.com/?p=425496"
+    "https://www.thegardenisland.com/?p=425496",
+    "https://www.openstreetmap.org/relation/4464388"
    ],
    "from_home": [
     {
@@ -20286,7 +20541,7 @@
    "category": "stay",
    "kind": "lodging",
    "area": "Poipu",
-   "address": "",
+   "address": "2251 Poipu Road, Kōloa",
    "lat": 21.8751665,
    "lng": -159.4572619,
    "blurb": "Boutique oceanfront hotel that reopened Sept 16. Pool area damaged and beach walkway washed away.",
@@ -20311,7 +20566,8 @@
    "website": "",
    "book": "",
    "sources": [
-    "https://www.hawaiinewsnow.com/2026/09/25/rapid-recovery-koa-kea-resort-reopens-after-hurricane-lowells-storm-surge/"
+    "https://www.hawaiinewsnow.com/2026/09/25/rapid-recovery-koa-kea-resort-reopens-after-hurricane-lowells-storm-surge/",
+    "https://www.openstreetmap.org/way/951558777"
    ],
    "from_home": [
     {
@@ -20795,7 +21051,7 @@
    "category": "see",
    "lat": 21.3685663,
    "lng": -157.9386171,
-   "address": "",
+   "address": "11 Arizona Memorial Drive, Aiea",
    "blurb": "World War II submarine museum, included with the Passport to Pearl Harbor."
   },
   {
@@ -20805,7 +21061,7 @@
    "category": "see",
    "lat": 21.3068147,
    "lng": -157.8587655,
-   "address": "",
+   "address": "364 South King Street, Honolulu",
    "blurb": "The only royal palace on U.S. Soil, covering the Kingdom's history and the 1893 overthrow."
   },
   {
@@ -20835,7 +21091,7 @@
    "category": "see",
    "lat": 21.3333815,
    "lng": -157.8033873,
-   "address": "",
+   "address": "Manoa Road, Honolulu",
    "blurb": "University of Hawaii rainforest botanical garden next to Manoa Falls."
   },
   {
@@ -20865,7 +21121,7 @@
    "category": "see",
    "lat": 21.636374,
    "lng": -158.0548,
-   "address": "",
+   "address": "59-864 Kamehameha Highway, Haleʻiwa",
    "blurb": "Hawaiian cultural botanical valley with a waterfall on the North Shore."
   },
   {
@@ -20875,7 +21131,7 @@
    "category": "see",
    "lat": 21.5208318,
    "lng": -157.8372577,
-   "address": "",
+   "address": "49-560 Kamehameha Highway, Kaneohe",
    "blurb": "Ranch offering movie-set tours, UTVs, ziplines and an ocean voyage."
   },
   {
@@ -20895,7 +21151,7 @@
    "category": "see",
    "lat": 21.3330841,
    "lng": -157.8707112,
-   "address": "",
+   "address": "1525 Bernice Street, Honolulu",
    "blurb": "Museum of Hawaiian history and natural history with a planetarium."
   },
   {
@@ -20905,7 +21161,7 @@
    "category": "see",
    "lat": 21.3041931,
    "lng": -157.84808,
-   "address": "",
+   "address": "900 South Beretania Street, Honolulu",
    "blurb": "Art museum with Asian and Pacific collections."
   },
   {
@@ -20915,7 +21171,7 @@
    "category": "see",
    "lat": 21.3163517,
    "lng": -157.8577925,
-   "address": "",
+   "address": "North Vineyard Boulevard, Honolulu",
    "blurb": "Historic tropical garden near Chinatown."
   },
   {
@@ -20925,7 +21181,7 @@
    "category": "see",
    "lat": 21.2656733,
    "lng": -157.8217238,
-   "address": "",
+   "address": "2777 Kalākaua Avenue, Honolulu",
    "blurb": "Small Hawaii-focused aquarium on the Waikiki shore."
   },
   {
@@ -21015,7 +21271,7 @@
    "category": "see",
    "lat": 21.2822906,
    "lng": -157.6767605,
-   "address": "",
+   "address": "Kalaniana’ole Highway, Honolulu",
    "blurb": "Roadside blowhole and scenic coast. The cove is a swim-at-your-own-risk beach."
   },
   {
@@ -21065,7 +21321,7 @@
    "category": "xmas",
    "lat": 21.2894961,
    "lng": -157.6986427,
-   "address": "",
+   "address": "Hawai’i Kai Drive, Honolulu",
    "blurb": "Christmas boat parade at Hawaii Kai Marina in east Oahu."
   },
   {
@@ -21075,7 +21331,7 @@
    "category": "xmas",
    "lat": 21.2896704,
    "lng": -157.8366057,
-   "address": "",
+   "address": "1801 Kalākaua Avenue, Honolulu",
    "blurb": "Holiday ice show at the Hawaii Convention Center. Family-oriented."
   },
   {
@@ -21095,7 +21351,7 @@
    "category": "xmas",
    "lat": 21.3010921,
    "lng": -157.849815,
-   "address": "",
+   "address": "777 Ward Avenue, Honolulu",
    "blurb": "Hawaii Symphony Orchestra plays the Elf film score live. Family and film fans."
   },
   {
@@ -21115,8 +21371,8 @@
    "category": "xmas",
    "lat": 21.2784599,
    "lng": -157.8292841,
-   "address": "",
-   "blurb": "Free family holiday show."
+   "address": "Royal Hawaiian Center, 2201 Kalākaua Avenue, Honolulu",
+   "blurb": "Free holiday performances and Santa photos at the Royal Hawaiian Center, Wednesdays and Saturdays through Dec 19."
   },
   {
    "id": "rhc-ukulele-lessons",
@@ -21125,7 +21381,7 @@
    "category": "xmas",
    "lat": 21.2784599,
    "lng": -157.8292841,
-   "address": "",
+   "address": "Royal Hawaiian Center, 2201 Kalākaua Avenue, Honolulu",
    "blurb": "Free ukulele lesson."
   },
   {
@@ -21135,7 +21391,7 @@
    "category": "xmas",
    "lat": 21.2784599,
    "lng": -157.8292841,
-   "address": "",
+   "address": "Royal Hawaiian Center, 2201 Kalākaua Avenue, Honolulu",
    "blurb": "Free hula lesson."
   },
   {
@@ -21145,7 +21401,7 @@
    "category": "music",
    "lat": 21.2784599,
    "lng": -157.8292841,
-   "address": "",
+   "address": "Royal Hawaiian Center, 2201 Kalākaua Avenue, Honolulu",
    "blurb": "Free performance by the Kawika Trask Trio."
   },
   {
@@ -21155,7 +21411,7 @@
    "category": "music",
    "lat": 21.2784599,
    "lng": -157.8292841,
-   "address": "",
+   "address": "Royal Hawaiian Center, 2201 Kalākaua Avenue, Honolulu",
    "blurb": "Free performance on Wednesdays, not in the Dec 19-22 window."
   },
   {
@@ -21165,7 +21421,7 @@
    "category": "xmas",
    "lat": 21.2784599,
    "lng": -157.8292841,
-   "address": "",
+   "address": "Royal Hawaiian Center, 2201 Kalākaua Avenue, Honolulu",
    "blurb": "Monthly free stargazing on the center's rooftop lanai."
   },
   {
@@ -21175,8 +21431,8 @@
    "category": "xmas",
    "lat": 21.2795202,
    "lng": -157.830978,
-   "address": "",
-   "blurb": "Free hula and Christmas music. The 2025 edition ran nightly Dec 19-25, 6-7 PM."
+   "address": "Don Ho Street, Honolulu",
+   "blurb": "Free Christmas music and hula, the Seven Days of Christmas Holiday Mele, nightly Dec 19 to 25."
   },
   {
    "id": "kcc-farmers-market",
@@ -21195,7 +21451,7 @@
    "category": "food",
    "lat": 21.2958304,
    "lng": -157.8554274,
-   "address": "",
+   "address": "Halekauwila Street, Honolulu",
    "blurb": "Saturday morning market at Ward Village."
   },
   {
@@ -21205,8 +21461,8 @@
    "category": "music",
    "lat": 21.3109813,
    "lng": -157.8612348,
-   "address": "",
-   "blurb": "Downtown theater with no shows found Dec 19-22."
+   "address": "1130 Bethel St, Honolulu",
+   "blurb": "Restored 1922 downtown theater. Kalani Peʻa's Hawaiian Christmas Show plays Sat Dec 19."
   },
   {
    "id": "waikiki-shell",
@@ -21215,7 +21471,7 @@
    "category": "music",
    "lat": 21.2681868,
    "lng": -157.818564,
-   "address": "",
+   "address": "2805 Monsarrat Avenue, Honolulu",
    "blurb": "Outdoor venue with no December 2026 events found."
   },
   {
@@ -21225,7 +21481,7 @@
    "category": "music",
    "lat": 21.3066845,
    "lng": -157.8656242,
-   "address": "",
+   "address": "1 Aloha Tower Drive, Honolulu",
    "blurb": "Nothing found for the window."
   },
   {
@@ -21235,7 +21491,7 @@
    "category": "luau",
    "lat": 21.2773331,
    "lng": -157.8289679,
-   "address": "",
+   "address": "2259 Kalākaua Avenue, Honolulu",
    "blurb": "Royal Hawaiian Hotel's holiday luau on the Ocean Lawn, the most upscale and walkable option."
   },
   {
@@ -21245,7 +21501,7 @@
    "category": "luau",
    "lat": 21.3351743,
    "lng": -158.0878683,
-   "address": "",
+   "address": "Farrington Highway, Kapolei",
    "blurb": "Big, show-oriented luau with a strong fire-knife finale."
   },
   {
@@ -21255,7 +21511,7 @@
    "category": "luau",
    "lat": 21.2966178,
    "lng": -158.1053905,
-   "address": "",
+   "address": "91-119 Olai Street, Kapolei",
    "blurb": "Classic, casual luau in Kapolei."
   },
   {
@@ -21265,7 +21521,7 @@
    "category": "luau",
    "lat": 21.3066845,
    "lng": -157.8656242,
-   "address": "",
+   "address": "1 Aloha Tower Drive, Honolulu",
    "blurb": "Luau at Aloha Tower Marketplace, the closest to Waikiki (15-20 min). No water view and open to weather."
   },
   {
@@ -21325,7 +21581,7 @@
    "category": "stay",
    "lat": 21.2628872,
    "lng": -157.8207693,
-   "address": "",
+   "address": "Kalākaua Avenue, Honolulu",
    "blurb": "Relaxed, quiet hotel over half a mile from the strip."
   },
   {
@@ -21335,7 +21591,7 @@
    "category": "stay",
    "lat": 21.2781791,
    "lng": -157.8307938,
-   "address": "",
+   "address": "2233 Helumoa Road, Honolulu",
    "blurb": "Lively, bar-heavy hotel. Reviews date to 2018."
   },
   {
@@ -21355,7 +21611,7 @@
    "category": "stay",
    "lat": 21.2728075,
    "lng": -157.8218705,
-   "address": "",
+   "address": "2556 Lemon Road, Honolulu",
    "blurb": "Adults-only hostel."
   },
   {
@@ -21365,7 +21621,7 @@
    "category": "getting",
    "lat": 21.2835051,
    "lng": -157.8344349,
-   "address": "",
+   "address": "Kalia Road, Honolulu",
    "blurb": "Public parking lot in Waikiki."
   },
   {
@@ -21375,7 +21631,7 @@
    "category": "getting",
    "lat": 21.2784599,
    "lng": -157.8292841,
-   "address": "",
+   "address": "2201 Kalākaua Avenue, Honolulu",
    "blurb": "Shopping center parking with validation."
   },
   {
@@ -21395,7 +21651,7 @@
    "category": "getting",
    "lat": 21.2711641,
    "lng": -157.8189222,
-   "address": "",
+   "address": "151 Kapahulu Avenue, Honolulu",
    "blurb": "Metered street parking by the zoo."
   },
   {
@@ -21405,7 +21661,7 @@
    "category": "getting",
    "lat": 21.3052679,
    "lng": -157.8570082,
-   "address": "",
+   "address": "530 South King Street, Honolulu",
    "blurb": "Free public parking for Honolulu City Lights."
   },
   {
@@ -21575,7 +21831,7 @@
    "category": "drink",
    "lat": 21.2759714,
    "lng": -157.8212903,
-   "address": "",
+   "address": "235 Liliʻuokalani Avenue, Honolulu",
    "blurb": "Closed tiki bar whose decor now hangs at La Mariana Sailing Club."
   },
   {
@@ -21605,7 +21861,7 @@
    "category": "music",
    "lat": 21.2785012,
    "lng": -157.8325135,
-   "address": "",
+   "address": "2169 Kalia Road, Honolulu",
    "blurb": "Restaurant with Hawaiian music nightly 6-9 pm. Free to listen if dining or drinking."
   },
   {
@@ -21615,7 +21871,7 @@
    "category": "music",
    "lat": 21.2779819,
    "lng": -157.8273866,
-   "address": "",
+   "address": "Kalākaua Avenue, Honolulu",
    "blurb": "Brewpub with live music daily 8-10:30 pm on a rotating calendar."
   },
   {
@@ -21625,7 +21881,7 @@
    "category": "music",
    "lat": 21.27715,
    "lng": -157.8276707,
-   "address": "",
+   "address": "2335 Kalākaua Avenue, Honolulu",
    "blurb": "Ticketed club in the Outrigger Waikiki with comedy and R&B shows Dec 19-22."
   },
   {
@@ -21635,7 +21891,7 @@
    "category": "music",
    "lat": 21.27715,
    "lng": -157.8276707,
-   "address": "",
+   "address": "2335 Kalākaua Avenue, Honolulu",
    "blurb": "Comedy show at Blue Note Hawaii."
   },
   {
@@ -21645,7 +21901,7 @@
    "category": "music",
    "lat": 21.27715,
    "lng": -157.8276707,
-   "address": "",
+   "address": "2335 Kalākaua Avenue, Honolulu",
    "blurb": "Comedy show at Blue Note Hawaii."
   },
   {
@@ -21655,7 +21911,7 @@
    "category": "music",
    "lat": 21.27715,
    "lng": -157.8276707,
-   "address": "",
+   "address": "2335 Kalākaua Avenue, Honolulu",
    "blurb": "R&B/soul show at Blue Note Hawaii."
   },
   {
@@ -21665,7 +21921,7 @@
    "category": "music",
    "lat": 21.2989457,
    "lng": -157.8514165,
-   "address": "",
+   "address": "777 Ward Avenue, Honolulu",
    "blurb": "Rock concert at the Blaisdell Center."
   },
   {
@@ -21685,7 +21941,7 @@
    "category": "music",
    "lat": 21.2843576,
    "lng": -157.838452,
-   "address": "",
+   "address": "The Ilikai, 1777 Ala Moana Boulevard, Honolulu",
    "blurb": "Late-night jazz Fri and Sat 10 pm-midnight through Apr 30, 2027."
   },
   {
@@ -21695,7 +21951,7 @@
    "category": "music",
    "lat": 21.3115489,
    "lng": -157.8621998,
-   "address": "",
+   "address": "32 North Hotel Street, Honolulu",
    "blurb": "Bar with surf rock mostly on weekend nights (2024 article). The only surf-rock lead."
   },
   {
@@ -21775,7 +22031,7 @@
    "category": "drink",
    "lat": 21.2802786,
    "lng": -157.829442,
-   "address": "",
+   "address": "311 Lewers Street, Honolulu",
    "blurb": "A Waikīkī bar for local cover bands."
   },
   {
@@ -21805,7 +22061,7 @@
    "category": "drink",
    "lat": 21.2824827,
    "lng": -157.7986946,
-   "address": "",
+   "address": "3605 Waialae Avenue, Honolulu",
    "blurb": "Reported closed."
   },
   {
@@ -22115,7 +22371,7 @@
    "category": "food",
    "lat": 21.278825,
    "lng": -157.814171,
-   "address": "",
+   "address": "614 Kapahulu Avenue, Honolulu",
    "blurb": "Side Street Inn Kapahulu closed in 2026 (Honolulu Magazine closure list)."
   },
   {
@@ -22167,6 +22423,36 @@
    "lng": -157.8287272,
    "address": "Royal Hawaiian Center, Bldg B, Level 1, Kiosk B-1, 2201 Kalakaua Ave",
    "blurb": "Shave ice kiosk in the Royal Hawaiian Center, the best option in Waikiki."
+  },
+  {
+   "id": "kalani-pea-hawaiian-christmas-show",
+   "name": "Kalani Peʻa Hawaiian Christmas Show, Hawaii Theatre",
+   "island": "Oahu",
+   "category": "music",
+   "lat": 21.3109813,
+   "lng": -157.8612348,
+   "address": "1130 Bethel St, Honolulu",
+   "blurb": "The four-time GRAMMY winner's 5th annual Hawaiian Christmas show: Christmas standards in English and Hawaiian, with hula."
+  },
+  {
+   "id": "ala-moana-hula-show",
+   "name": "Free hula show, Ala Moana Center",
+   "island": "Oahu",
+   "category": "xmas",
+   "lat": 21.2914679,
+   "lng": -157.8437756,
+   "address": "Centerstage, Ala Moana Center, 1450 Ala Moana Blvd, Honolulu",
+   "blurb": "A free 20-minute kahiko and ʻauana hula show on Centerstage every day at 3 pm, with a keiki show on Sundays."
+  },
+  {
+   "id": "hukilau-marketplace-christmas",
+   "name": "Christmas at the Hukilau Marketplace, Lāʻie",
+   "island": "Oahu",
+   "category": "xmas",
+   "lat": 21.6380718,
+   "lng": -157.9206684,
+   "address": "55-370 Kamehameha Hwy, Lāʻie",
+   "blurb": "The Polynesian Cultural Center's marketplace turns into a free Christmas village: lights, a holiday train, live music and Santa."
   },
   {
    "id": "savers-honolulu",
@@ -22595,7 +22881,7 @@
    "category": "see",
    "lat": 22.2012088,
    "lng": -159.5009883,
-   "address": "",
+   "address": "5-5393 Kuhio Highway, Hanalei",
    "blurb": "Church founded 1834 with green shingles and stained glass, and a mission house built 1837 for Abner and Lucy Wilcox, restored 1921 and on the National Register of Historic Places."
   },
   {
@@ -22695,7 +22981,7 @@
    "category": "luau",
    "lat": 22.2033155,
    "lng": -159.4955843,
-   "address": "",
+   "address": "Aku Road, Hanalei",
    "blurb": "Indoor luau at Tahiti Nui with no fixed days. On hiatus as of fall."
   },
   {
@@ -22895,7 +23181,7 @@
    "category": "luau",
    "lat": 21.961611,
    "lng": -159.348767,
-   "address": "",
+   "address": "3610 Rice Street, Līhuʻe",
    "blurb": "Thursday-only luau at the Royal Sonesta with open bar, heavy fire dancing and adult pricing for ages 21 and up."
   },
   {
@@ -23015,7 +23301,7 @@
    "category": "food",
    "lat": 21.9789552,
    "lng": -159.3672304,
-   "address": "",
+   "address": "Akahi Street, Līhuʻe",
    "blurb": "Līhuʻe breakfast spot that is the usual name for macadamia nut pancakes (not confirmed)."
   },
   {
@@ -23115,7 +23401,7 @@
    "category": "food",
    "lat": 21.8812411,
    "lng": -159.4754444,
-   "address": "",
+   "address": "5022 Lawai Road, Kōloa",
    "blurb": "Poipu restaurant that earlier work said was closed after the storm."
   },
   {
@@ -23585,7 +23871,7 @@
    "category": "stay",
    "lat": 22.2206616,
    "lng": -159.4972212,
-   "address": "",
+   "address": "5520 Ka Haku Road, Princeville",
    "blurb": "Luxury eco hotel in Princeville, open since about Sept 28 with no structural damage."
   },
   {
@@ -23715,7 +24001,7 @@
    "category": "stay",
    "lat": 21.8751665,
    "lng": -159.4572619,
-   "address": "",
+   "address": "2251 Poipu Road, Kōloa",
    "blurb": "Boutique oceanfront hotel that reopened Sept 16. Pool area damaged and beach walkway washed away."
   },
   {
