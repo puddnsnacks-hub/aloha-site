@@ -153,9 +153,14 @@ WSP.shell = (function () {
     const s = stars(); const view = $('#scene-stars'); const note = $('#stars-note'); if (!view) return;
     const original = WSP.shell.order || (WSP.shell.order = $$('main section.w').map(x => x.id));
     original.forEach(id => { const el = document.getElementById(id); if (!el) return; if (!el.dataset.home) el.dataset.home = el.parentElement.id || ''; if (s.includes(id)) view.insertBefore(el, note); else if (el.parentElement === view) { const home = document.getElementById(el.dataset.home); if (home) home.appendChild(el); } });
-    note.innerHTML = s.length
-      ? `<p>Every card you favorite lands here, in one place. Tap the star up top again and everything goes back where it was.</p>`
-      : `<p>Nothing starred yet. Tap the star on any card and it lands here.</p>`;
+    /* starred rows (places, list entries, Christmas-week rows) gather in their own card at the top (Snacks, Dec 16) */
+    const rowsHTML = WSP.subStarsHTML ? WSP.subStarsHTML() : ''; let box = $('#starred-items');
+    if (rowsHTML) { if (!box) { box = document.createElement('section'); box.className = 'w w--full starred-items'; box.id = 'starred-items'; box.setAttribute('aria-labelledby', 'starred-items-h'); }
+      box.innerHTML = rowsHTML; const head = $('.scene-head', view); head ? head.after(box) : view.prepend(box); }
+    else if (box) box.remove();
+    note.innerHTML = (s.length || rowsHTML)
+      ? `<p>Every card and row you star lands here, in one place. Tap the star up top again and everything goes back where it was.</p>`
+      : `<p>Nothing starred yet. Tap the star on any card, or next to any row inside one, and it lands here.</p>`;
   }
   function setStarsOnly(on, opts = {}) {
     starsOnly = on; const btn = $('#star-filter'); if (btn) btn.setAttribute('aria-pressed', String(on));
@@ -323,5 +328,6 @@ WSP.shell = (function () {
     wireTop();
     if (!store.get('welcomed', 0) && welcome) showWelcome();
   }
-  return { init, setOpen, lockMap, showWelcome, go, chapterOf, setStarsOnly, closeAll };
+  function refreshStars() { if (starsOnly) collectStarred(); }
+  return { init, setOpen, lockMap, showWelcome, go, chapterOf, setStarsOnly, closeAll, refreshStars };
 })();

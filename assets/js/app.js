@@ -33,6 +33,15 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
   WSP.motion = () => (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth');
 (function () {
   const I = WSP.icons.ui, TZ = 'Pacific/Honolulu';
+  /* ---------- starred rows (Snacks, Dec 16: "make it so sub items can be added to the starred list") ----------
+     p: a place, e: a list entry, k: a Christmas-week row. Kept per browser, next to the card stars. */
+  const SUB = { get() { try { return JSON.parse(localStorage.getItem('aloha-sub-stars')) || []; } catch (e) { return []; } },
+    set(v) { try { localStorage.setItem('aloha-sub-stars', JSON.stringify(v)); } catch (e) {} } };
+  const subOn = (key) => SUB.get().includes(key);
+  const starBtn = (key, name) => `<button class="sub-star" type="button" data-star="${esc(key)}" aria-pressed="${subOn(key)}" aria-label="${subOn(key) ? 'Unstar' : 'Star'} ${esc(name)}" title="${subOn(key) ? 'Remove from starred' : 'Add to starred'}">${STAR5}</button>`;
+  const starPill = (key) => `<button class="link-pill sub-star-pill" type="button" data-star="${esc(key)}" aria-pressed="${subOn(key)}">${STAR5}<span>${subOn(key) ? 'Starred' : 'Star this'}</span></button>`;
+  const SUBNAME = {}, KWROW = {};
+  const STAR5 = '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="fav-box" d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.25 6.5L12 17.3l-5.85 3.15 1.25-6.5L2.6 9.4l6.55-.85z"/></svg>';
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const body = (name) => $(`[data-widget="${name}"] .body`);
@@ -83,7 +92,7 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
   function tile(o) {
     const img = o.art ? `<span class="tile-img tile-garn" style="--c:var(--wsp-cat-${esc(o.cat || 'landmark')})">${o.art}</span>` : o.img ? `<img class="tile-img" src="${esc(o.img)}" alt="" loading="lazy" onerror="this.classList.add('is-gone')">` : `<span class="tile-img tile-cat" style="--c:var(--wsp-cat-${esc(o.cat || 'landmark')})"></span>`;
     const bare = o.bare || (!o.art && !o.img);   /* no picture: no placeholder block */
-    return `<li class="tile${bare ? ' tile--bare' : ''}" ${o.attrs || ''}>${bare ? '' : img}<div class="tile-t"><h3>${esc(o.name)}</h3>${o.line ? `<p class="tile-line">${o.line}</p>` : ''}${o.away ? `<p class="tile-away">${o.away}</p>` : ''}</div><button class="btn btn--sm tile-more" type="button" aria-label="Read more: ${esc(o.name)}" ${o.open}>Read more</button></li>`;
+    return `<li class="tile${bare ? ' tile--bare' : ''}" ${o.attrs || ''}>${bare ? '' : img}<div class="tile-t"><h3>${esc(o.name)}</h3>${o.line ? `<p class="tile-line">${o.line}</p>` : ''}${o.away ? `<p class="tile-away">${o.away}</p>` : ''}</div>${o.star || ''}<button class="btn btn--sm tile-more" type="button" aria-label="Read more: ${esc(o.name)}" ${o.open}>Read more</button></li>`;
   }
   function placeRow(loc, opts = {}) {
     const cat = loc.category || 'landmark';
@@ -284,7 +293,7 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
   }
   let backStack = null; let lastEntry = null;
   WSP.sheet.openLocation = (loc) => openPlace(loc.id);   /* the map's Details link opens the same sheet */
-  function openPlace(id, back) { const p = P[id]; if (!p) return; WSP.sheet.openHTML(placeHTML(p, back && back.title)); backStack = back || null; lastEntry = null; }
+  function openPlace(id, back) { const p = P[id]; if (!p) return; WSP.sheet.openHTML(placeHTML(p, back && back.title)); sheetStar('p:' + id); backStack = back || null; lastEntry = null; }
   document.addEventListener('click', (e) => {
     const s = e.target.closest('[data-place]'); if (s) { e.preventDefault(); const t = s.closest('#sheet') && backStack ? backStack : null; openPlace(s.dataset.place, t); return; }
     if (e.target.closest('[data-back]') && backStack) { e.preventDefault(); const b = backStack; backStack = null; WSP.sheet.openHTML(b.html); lastEntry = b; return; }
@@ -294,7 +303,7 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
   function placeTile(p, showIsland) {
     const line = [showIsland ? ISL[p.island] : '', p.area && p.area !== (ISL[p.island] || p.island) ? p.area : ''].filter(Boolean).join(' · ');
     const st = p.status === 'closed' ? ' · Closed' : '';
-    return tile({ bare: true, cat: p.category, name: p.name, line: esc(line + st), away: (p.from_home || []).map(h => esc(h.tile)).join('<br>'), open: `data-place="${esc(p.id)}"`, attrs: `data-id="${esc(p.id)}"${p.check && p.status !== 'closed' ? ' data-check' : ''}${p.status === 'closed' ? ' data-closed' : ''}` });
+    return tile({ bare: true, cat: p.category, name: p.name, line: esc(line + st), away: (p.from_home || []).map(h => esc(h.tile)).join('<br>'), star: (SUBNAME['p:' + p.id] = p.name, starBtn('p:' + p.id, p.name)), open: `data-place="${esc(p.id)}"`, attrs: `data-id="${esc(p.id)}"${p.check && p.status !== 'closed' ? ' data-check' : ''}${p.status === 'closed' ? ' data-closed' : ''}` });
   }
   /* a card of places, grouped: one tab per group, or one list when there is a single group */
   function renderGroups(cardId, groups, lead) {
@@ -319,11 +328,29 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
     const today = todayISO(); const tb = bd.querySelector(`#day-${today.slice(8)}`);
     if (today >= '2026-12-19' && today <= '2026-12-29' && tb) tb.click();
   }
+  function sheetStar(key) { const t = document.querySelector('#sheet #sheet-title'); if (!t || document.querySelector('#sheet .sub-star-pill')) return;
+    const after = t.nextElementSibling && t.nextElementSibling.classList.contains('sheet-status') ? t.nextElementSibling : t; after.insertAdjacentHTML('afterend', `<p class="sheet-star">${starPill(key)}</p>`); }
+  function subRow(key) { const [kind, ...r] = key.split(':'); const id = r.join(':');
+    if (kind === 'p' && P[id]) return placeTile(P[id], true);
+    if (kind === 'e' && ENT[id]) return `<ol class="ents">${entRow(id)}</ol>`;
+    if (kind === 'k' && KWROW[id] && KWROW.build) return `<ol class="ents">${KWROW.build(...KWROW[id])}</ol>`;
+    return ''; }
+  /* the Starred page: the starred rows on top, in the order they were starred, then the starred cards */
+  WSP.subStarsHTML = () => { const keys = SUB.get(); const rows = keys.map(k => [k, subRow(k)]).filter(x => x[1]);
+    if (!rows.length) return '';
+    const places = rows.filter(x => x[0].startsWith('p:')).map(x => x[1]), lists = rows.filter(x => !x[0].startsWith('p:')).map(x => x[1]);
+    return `<header><div class="t"><span class="eyebrow">Starred</span><h2 id="starred-items-h">Picked out</h2></div></header><div class="body">${places.length ? `<ul class="tiles">${places.join('')}</ul>` : ''}${lists.join('')}</div>`; };
+  document.addEventListener('click', (ev) => { const b = ev.target.closest('[data-star]'); if (!b) return; ev.preventDefault(); ev.stopPropagation();
+    const key = b.dataset.star; let s = SUB.get(); const on = !s.includes(key); s = on ? [...s, key] : s.filter(x => x !== key); SUB.set(s);
+    document.querySelectorAll(`[data-star="${CSS.escape(key)}"]`).forEach(x => { x.setAttribute('aria-pressed', String(on));
+      if (x.classList.contains('sub-star')) { x.title = on ? 'Remove from starred' : 'Add to starred'; x.setAttribute('aria-label', (on ? 'Unstar ' : 'Star ') + (SUBNAME[key] || '')); }
+      const t = x.querySelector('span'); if (t && x.classList.contains('sub-star-pill')) t.textContent = on ? 'Starred' : 'Star this'; });
+    if (WSP.shell.refreshStars) WSP.shell.refreshStars(); }, true);
   /* ---------- entries: every row in every list opens its own details page ---------- */
   let ENT = {};
   const entRow = (id) => { const e = ENT[id]; if (!e) return '';
     const lead = e.time || e.by || '';
-    return `<li class="${e.key ? 'key' : ''}${e.date && gone(e.date) ? ' is-gone' : ''}"><button class="ent" type="button" data-ent="${esc(id)}">${lead ? `<span class="ent-t num">${esc(lead)}</span>` : ''}<span class="ent-x"><b>${esc(e.label)}</b>${e.text ? ` <span>${esc(e.text)}</span>` : ''}</span><span class="ent-go" aria-hidden="true">›</span></button></li>`; };
+    return `<li class="${e.key ? 'key' : ''}${e.date && gone(e.date) ? ' is-gone' : ''}"><button class="ent" type="button" data-ent="${esc(id)}">${lead ? `<span class="ent-t num">${esc(lead)}</span>` : ''}<span class="ent-x"><b>${esc(e.label)}</b>${e.text ? ` <span>${esc(e.text)}</span>` : ''}</span><span class="ent-go" aria-hidden="true">›</span></button>${(SUBNAME['e:' + id] = e.label, starBtn('e:' + id, e.label))}</li>`; };
   const entList = (ids, cls) => `<ol class="ents${cls ? ' ' + cls : ''}">${arr(ids).map(entRow).join('')}</ol>`;
   function entryHTML(e, back) {
     const rows = arr(e.rows).filter(r => r && r[1]);
@@ -340,7 +367,7 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
       ${arr(e.places).length ? `<h4 class="isle-h">${arr(e.places).length > 1 ? 'The places' : 'The place'}</h4><div class="links">${arr(e.places).map(pillFor).join('')}</div>` : ''}
       ${srcList(e.sources)}`;
   }
-  function openEntry(id, back) { const e = ENT[id]; if (!e) return; const html = entryHTML(e, back && back.title); WSP.sheet.openHTML(html); backStack = back || null; lastEntry = { title: e.label, html: entryHTML(e) }; }
+  function openEntry(id, back) { const e = ENT[id]; if (!e) return; const html = entryHTML(e, back && back.title); WSP.sheet.openHTML(html); sheetStar('e:' + id); backStack = back || null; lastEntry = { title: e.label, html: entryHTML(e) }; }
   document.addEventListener('click', (ev) => {
     const b = ev.target.closest('[data-ent]'); if (!b) return;
     ev.preventDefault(); openEntry(b.dataset.ent, b.closest('#sheet') && lastEntry ? lastEntry : null);
@@ -385,7 +412,7 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
 
   /* ---------- Christmas week from the November check: one tab per day, a status badge per place per day ---------- */
   const KW = {};
-  document.addEventListener('click', (ev) => { const b = ev.target.closest('[data-kw]'); if (!b || !KW[b.dataset.kw]) return; ev.preventDefault(); WSP.sheet.openHTML(KW[b.dataset.kw]); backStack = null; lastEntry = null; }, true);
+  document.addEventListener('click', (ev) => { const b = ev.target.closest('[data-kw]'); if (!b || !KW[b.dataset.kw]) return; ev.preventDefault(); WSP.sheet.openHTML(KW[b.dataset.kw]); sheetStar('k:' + b.dataset.kw); backStack = null; lastEntry = null; }, true);
   function renderKauaiWeek(k) {
     const bd = body('xmas-week'); if (!bd) return;
     if (!k || !arr(k.items).length) return pending('xmas-week');
@@ -403,8 +430,9 @@ document.addEventListener('click', (e) => { const a = e.target.closest && e.targ
       ${links(it)}
       ${kwSrc(it.sources)}</div>`;
     /* the row: badge, name, area and the day's note; the whole entry opens as its own page */
-    const entry = (it, on) => { const key = (it.id || it.name) + '|' + on.date; KW[key] = full(it, on);
-      return `<li class="kw kw--row" data-kind="${esc(it.kind)}" data-status="${esc(on.status)}"><button class="ent" type="button" data-kw="${esc(key)}"><span class="ent-x">${badge(on.status)} <b>${esc(it.name)}</b> <span class="kw-area">${esc(it.area)}</span>${on.note ? `<br><span>${esc(on.note)}</span>` : ''}</span><span class="ent-go" aria-hidden="true">›</span></button></li>`; };
+    const entry = (it, on) => { const key = (it.id || it.name) + '|' + on.date; KW[key] = full(it, on); KWROW[key] = [it, on];
+      return `<li class="kw kw--row" data-kind="${esc(it.kind)}" data-status="${esc(on.status)}"><button class="ent" type="button" data-kw="${esc(key)}"><span class="ent-x">${badge(on.status)} <b>${esc(it.name)}</b> <span class="kw-area">${esc(it.area)}</span>${on.note ? `<br><span>${esc(on.note)}</span>` : ''}</span><span class="ent-go" aria-hidden="true">›</span></button>${(SUBNAME['k:' + key] = it.name, starBtn('k:' + key, it.name))}</li>`; };
+    KWROW.build = entry;
     const kinds = arr(k.kinds);
     const dayPanel = (d) => {
       const rows = arr(k.items).map(it => ({ it, on: arr(it.on).find(o => o.date === d.date) })).filter(r => r.on);

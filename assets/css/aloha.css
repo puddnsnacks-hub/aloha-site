@@ -588,3 +588,29 @@ html[data-look="quiet"] .tile-away { font: 400 14px/1.3 "Q Chakra", "Chakra Petc
 
 /* thrift and vintage pins (Snacks, Dec 14) */
 :root { --wsp-cat-shop: var(--wsp-teal-20); --wsp-cat-shop-ink: var(--wsp-ink-90); }
+
+/* starred rows: a small star on every place tile and list row, and a Star pill on each details page (Snacks, Dec 16) */
+.sub-star { all: unset; box-sizing: border-box; cursor: pointer; display: inline-grid; place-items: center; width: 44px; height: 44px; flex: none; color: var(--wsp-ink-90); }
+.sub-star svg { width: 26px; height: 26px; overflow: visible; }
+.sub-star .fav-halo { display: none; }
+.sub-star .fav-box { fill: none; stroke: currentColor; stroke-width: 6px; }
+.sub-star[aria-pressed="true"] .fav-box { fill: var(--wsp-gold-40); stroke: var(--wsp-ink-90); }
+.sub-star:focus-visible, .sub-star-pill:focus-visible { outline: 3px solid var(--wsp-pink-60); outline-offset: 2px; }
+.tile { position: relative; }
+.tile > .sub-star { position: absolute; top: 2px; right: 2px; }
+.tile:has(> .sub-star) .tile-t { padding-right: 40px; }
+.ents li:has(> .sub-star) { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+.sub-star-pill svg { width: 20px; height: 20px; margin-right: 6px; vertical-align: -4px; }
+.sub-star-pill .fav-halo { display: none; }
+.sub-star-pill .fav-box { fill: none; stroke: currentColor; stroke-width: 7px; }
+.sub-star-pill[aria-pressed="true"] .fav-box { fill: var(--wsp-gold-40); }
+.sheet-star { margin: 8px 0 4px; }
+.starred-items { order: -1; }
+/* the row stars keep an outline until starred, whatever the global svg rules say */
+.sub-star svg, .sub-star-pill svg { fill: none !important; transform: none !important; }
+.sub-star svg { width: 26px !important; height: 26px !important; }
+.sub-star-pill svg { width: 20px !important; height: 20px !important; }
+.sub-star .fav-box, .sub-star-pill .fav-box { fill: transparent !important; stroke: currentColor !important; stroke-width: 1.8px !important; stroke-linejoin: round; }
+.sub-star[aria-pressed="true"] .fav-box, .sub-star-pill[aria-pressed="true"] .fav-box { fill: var(--wsp-gold-40) !important; }
+.sub-star .fav-halo, .sub-star-pill .fav-halo { display: none !important; }
+.tile:has(> .sub-star) .tile-t { padding-right: 44px !important; }

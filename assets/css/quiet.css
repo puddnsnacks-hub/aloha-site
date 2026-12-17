@@ -246,3 +246,8 @@ html[data-look="quiet"] .tile-line { font: 300 15px/1.4 "Q Readex", sans-serif !
 
 /* thrift and vintage pins (Snacks, Dec 14) */
 html[data-look="quiet"] { --wsp-cat-shop: #c9a0ff; --wsp-cat-shop-ink: var(--q-sunken); }
+
+/* starred rows (Snacks, Dec 16) */
+html[data-look="quiet"] .sub-star { color: var(--q-text) !important; background: none !important; box-shadow: none !important; transform: none !important; }
+html[data-look="quiet"] .sub-star .fav-box, html[data-look="quiet"] .sub-star-pill .fav-box { stroke-width: 1.6px !important; }
+html[data-look="quiet"] .sub-star[aria-pressed="true"] .fav-box, html[data-look="quiet"] .sub-star-pill[aria-pressed="true"] .fav-box { fill: var(--q-gold) !important; stroke: var(--q-gold) !important; }
