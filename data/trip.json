@@ -9582,9 +9582,10 @@
   ],
   "kauai-stay": [
    [
-    "Our place",
+    "Our places",
     [
-     "our-place-princeville"
+     "our-place-princeville",
+     "our-place-pee-road"
     ]
    ],
    [
@@ -9834,7 +9835,7 @@
  },
  "leads": {
   "oahu-thrift": "The church shops keep short hours, so build the day around them. Holy Nativity closes for the year after Saturday, Dec 19.",
-  "kauai-stay": "Sleep on the north shore the night of Dec 22, so Waipā is 10 to 15 minutes away in the morning instead of 50 to 80. The research suggests three nights north, then the east side, with the last night within 20 minutes of the airport.",
+  "kauai-stay": "Princeville from Dec 22 to 25 puts Waipā 10 to 15 minutes away on the morning of Dec 23 instead of 50 to 80. Then Peʻe Road in Poʻipū, on the south shore, for the rest of the stay.",
   "napali-boats": "Prices are per adult before tax. Every December schedule is the captain's call on the morning.",
   "oahu-food": "Monday is the day most of these take off. Ono Seafood, La Mer and Alan Wong's are among the places closed Dec 21.",
   "xmas-dinners": "1 Kitchen at the 1 Hotel Hanalei Bay is the one Christmas dinner with dates on its own page."
@@ -9994,6 +9995,7 @@
    "koa-kea",
    "north-shore-vacation-rentals",
    "our-place-princeville",
+   "our-place-pee-road",
    "plantation-hale-suites",
    "poipu-plantation",
    "pono-kai-resort",
