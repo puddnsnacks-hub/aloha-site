@@ -20670,6 +20670,61 @@
     "https://www.kauai.gov/Government/Departments-Agencies/Transportation/Bus-Fares"
    ],
    "region": "Around the island"
+  },
+  {
+   "id": "makai-music-art-festival",
+   "name": "Makai Music and Art Festival",
+   "short": "",
+   "island": "Kauai",
+   "chapter": "christmas",
+   "card": "xmas-events",
+   "category": "xmas",
+   "kind": "event",
+   "area": "Princeville",
+   "address": "Princeville Makai Golf Club, 4080 Lei O Papa Rd, Princeville",
+   "lat": 22.2212783,
+   "lng": -159.4837776,
+   "blurb": "Free live music and more than 20 local vendors every Wednesday afternoon at the Makai Golf Club, with food from the Makai Grill.",
+   "check": "",
+   "status": "confirmed",
+   "rows": [
+    [
+     "Venue",
+     "Princeville Makai Golf Club. The pro shop and grill sit at Lei O Papa Rd and Ka Haku Rd, with the main parking lot across Lei O Papa Rd."
+    ]
+   ],
+   "hours": "Wednesdays 1-5 pm",
+   "closed_days": "",
+   "days": {
+    "2026-12-23": "1-5 pm"
+   },
+   "price": "Free",
+   "reservation": "",
+   "phone": "(808) 826-1912",
+   "website": "https://www.makaigolf.com/",
+   "book": "",
+   "sources": [
+    "https://kauaiconnect.com/events/month/2026-12/",
+    "https://www.thecraftmap.com/fair/makai-music-art-festival-princeville-hi",
+    "https://www.thecraftmap.com/fairs/hawaii/princeville",
+    "https://dlnr.hawaii.gov/shpd/files/2023/10/Makai-Golf-Course-at-Princeville.pdf",
+    "https://www.openstreetmap.org/relation/13014232"
+   ],
+   "from_home": [
+    {
+     "tag": "1.1 mi walk",
+     "text": "1.1 miles, about 23 minutes on foot",
+     "label": "From our Princeville place",
+     "tile": "Princeville 1.1 mi walk"
+    },
+    {
+     "tag": "43 mi drive",
+     "text": "43 miles, about 1 hour 19 minutes by car without traffic",
+     "label": "From our Peʻe Road place",
+     "tile": "Poʻipū 43 mi drive"
+    }
+   ],
+   "region": "North shore"
   }
  ],
  "pins": [
@@ -23712,6 +23767,16 @@
    "lng": -159.3500201,
    "address": "",
    "blurb": "Main national brands operate at the airport, with off-airport and Turo options. Book a cancellable rate."
+  },
+  {
+   "id": "makai-music-art-festival",
+   "name": "Makai Music and Art Festival",
+   "island": "Kauai",
+   "category": "xmas",
+   "lat": 22.2212783,
+   "lng": -159.4837776,
+   "address": "Princeville Makai Golf Club, 4080 Lei O Papa Rd, Princeville",
+   "blurb": "Free live music and more than 20 local vendors every Wednesday afternoon at the Makai Golf Club, with food from the Makai Grill."
   }
  ],
  "cats": [

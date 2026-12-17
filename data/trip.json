@@ -8643,37 +8643,6 @@
     ]
    },
    {
-    "id": "kw-makai-festival",
-    "name": "Makai Music and Art Festival",
-    "kind": "event",
-    "area": "Kauaʻi",
-    "address": "Location not listed",
-    "lat": null,
-    "lng": null,
-    "place": "",
-    "tel": "",
-    "phone": "",
-    "book": "",
-    "site": "https://kauaiconnect.com/events/month/2026-12/",
-    "time": "1 to 5 p.m.",
-    "price": "Free",
-    "blurb": "A free afternoon music and art festival on Dec 23, listed on the island calendar without a venue.",
-    "menu": "",
-    "dietary": "",
-    "check": "Find the location before you drive.",
-    "basis": "2026 calendar listing",
-    "on": [
-     {
-      "date": "2026-12-23",
-      "status": "confirmed",
-      "note": "On a 2026 island calendar, 1 to 5 p.m., free. The venue isn't listed."
-     }
-    ],
-    "sources": [
-     "https://kauaiconnect.com/events/month/2026-12/"
-    ]
-   },
-   {
     "id": "kw-kanikapila",
     "name": "Kanikapila",
     "kind": "event",
@@ -9676,7 +9645,8 @@
     "Events",
     [
      "kukui-grove-light-show",
-     "hanapepe-art-night"
+     "hanapepe-art-night",
+     "makai-music-art-festival"
     ]
    ]
   ],
@@ -10415,7 +10385,8 @@
   ],
   "xmas-events": [
    "hanapepe-art-night",
-   "kukui-grove-light-show"
+   "kukui-grove-light-show",
+   "makai-music-art-festival"
   ]
  }
 }
